@@ -1,0 +1,719 @@
+{
+  "source_file": "I_color_contrast.md",
+  "rules": [
+    {
+      "id": "I-01",
+      "title": "孤立効果はCTAの唯一性で効かせる",
+      "rule": "CTAの強さは色そのものではなく「周囲と違うのはそれだけ」という状態から生まれる。主CTAの色・形はページ内の他要素で使い回さない。",
+      "specifics": [
+        "von Restorff（1933）の記憶実験: 同質なリスト中で1つだけ異なる項目が想起されやすい",
+        "主CTA色はリンク色・見出し装飾・アイコン・図版ハイライトにも使わない",
+        "効くのは相対的な孤立。周囲のノイズが多いと効果は打ち消される。余白で孤立を作る",
+        "「CVが2倍」等の数値は出典不明の体験談で、CTAへの効果量を切り出した対照実験は見当たらない"
+      ],
+      "why": "異物は前注意的に目に入る。同じ色が他にあると異物でなくなり探索コストが上がる。",
+      "evidence": "consensus",
+      "btob": "core",
+      "btob_note": "資料請求・デモ予約・問い合わせなど副CTAが多いBtoBでは、孤立色を主CV1種だけに割り当て、副CTAはアウトライン化する。",
+      "caution": "特定の色相が最強という主張は俗説（B-14）。色選びより他所で使っていないかの監査が先。",
+      "sources": [
+        {
+          "label": "Convertize",
+          "url": "https://www.convertize.com/von-restorff-effect"
+        },
+        {
+          "label": "Attention Insight",
+          "url": "https://attentioninsight.com/the-cognitive-science-of-visual-hierarchy-why-your-users-eyes-skip-your-cta/"
+        },
+        {
+          "label": "UX Planet",
+          "url": "https://uxplanet.org/memorable-ui-elements-are-those-that-stand-out-from-the-rest-851841264c5"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "本文未取得（WebFetch不可の環境）。検索抜粋で1933年の実験・乱用注意を確認。",
+        "url": "https://www.convertize.com/von-restorff-effect",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-02",
+      "title": "階層は色相でなく明度・彩度差で作る",
+      "rule": "強弱を決めるのは要素と周囲の明度・彩度の差。同じ明度の別色相を並べても階層は生まれない。主CTAはページで最も彩度が高いか最も明度差が大きい要素にする。",
+      "specifics": [
+        "NN/g: 階層は明度と彩度の差から生まれ、色相自体からではない",
+        "CXL: CVを動かすのは色相ではなくページ内でどれだけ際立つか（コントラスト）",
+        "EyeQuant: 色の影響はページの視覚階層への影響次第"
+      ],
+      "why": "周辺視野やぼかした状態では色相差は弱く明暗差が残る。色覚多様性やグレースケールでも明度差は保たれる。",
+      "evidence": "consensus",
+      "btob": "core",
+      "btob_note": "コーポレートカラーが青系でCTAも青系にしたい場合、色相でなく明度・彩度を大きく変えて差をつける。",
+      "caution": "赤基調のページに赤CTAは目立たない。色の効果は常にそのページの他の色との相対で決まる。",
+      "sources": [
+        {
+          "label": "NN/g Contrast",
+          "url": "https://www.nngroup.com/videos/visual-principle-contrast/"
+        },
+        {
+          "label": "CXL",
+          "url": "https://cxl.com/blog/which-color-converts-the-best/"
+        },
+        {
+          "label": "EyeQuant",
+          "url": "https://www.eyequant.com/blog/button-color-on-websites"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.nngroup.com/videos/visual-principle-contrast/",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-03",
+      "title": "強弱はサイズ・明度・彩度・余白の4軸",
+      "rule": "視覚的重みはサイズ・明度・彩度・余白で決まる。重要度の段階ごとに複数軸を同じ方向に揃えて変え、段階は3つ程度に絞る。",
+      "specifics": [
+        "NN/g: 階層の道具は色とコントラスト・スケール・グルーピング。大きいほど注意を引く",
+        "段階例: L1主CTA・主見出し（大・最高彩度/最大明度差・広い余白）／L2セクション見出し・実績数字（中・メイン色/濃色）／L3本文・注記（黒〜濃グレーで4.5:1以上）",
+        "「3段階」は本調査の整理による経験則",
+        "全部を強調すると全部が弱くなる"
+      ],
+      "why": "複数軸が同じ方向を指すと、縮小・ぼかしでも順位が崩れない。",
+      "evidence": "heuristic",
+      "btob": "core",
+      "btob_note": "PCの広い画面では余白で孤立させやすく、落ち着いたBtoBトーンのまま主CTAを立てられる。",
+      "caution": "NN/gは意図どおりに読まれるかをターゲットユーザーで確認するよう勧めている。",
+      "sources": [
+        {
+          "label": "NN/g Visual Hierarchy",
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
+        },
+        {
+          "label": "NN/g Scale",
+          "url": "https://www.nngroup.com/videos/scale-visual-principle/"
+        },
+        {
+          "label": "NN/g Principles of Visual Design",
+          "url": "https://www.nngroup.com/articles/principles-visual-design/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-04",
+      "title": "薄いグレー文字で弱めない",
+      "rule": "優先度の低い要素を淡いグレーにして弱めない。弱めたいなら情報量を減らすか、サイズ・位置で下げる。",
+      "specifics": [
+        "NN/g（Low-Contrast Text Is Not the Answer）: 低コントラスト文字は流行だが判読できず、見つけられず、アクセシブルでない",
+        "大手がやっているから検証済みと誤解して広がる（NN/g）",
+        "注記・フォームラベル・フッターも4.5:1以上を維持"
+      ],
+      "why": "知覚できない要素は使えない。明るい環境やモニタ設定差で淡いグレーは消える。",
+      "evidence": "consensus",
+      "btob": "core",
+      "btob_note": "料金注記・契約条件・実績の注釈など小さいが読まれるべき情報が多いBtoBでは特に避ける。",
+      "caution": "disabled状態はWCAGの対象外だが、LPで無効ボタン自体を出さない方がよい。",
+      "sources": [
+        {
+          "label": "NN/g Low Contrast",
+          "url": "https://www.nngroup.com/articles/low-contrast/"
+        },
+        {
+          "label": "NN/g Alternatives to Low-Contrast Text",
+          "url": "https://www.nngroup.com/videos/alternatives-low-contrast-text/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.nngroup.com/articles/low-contrast/",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-05",
+      "title": "文字コントラスト4.5:1・3:1・7:1",
+      "rule": "文字と背景のコントラスト比はWCAG 2.x AAで通常文字4.5:1以上、大きな文字3:1以上。長く読ませる本文はAAAの7:1を狙う。",
+      "specifics": [
+        "通常文字4.5:1以上（1.4.3 AA）",
+        "大きな文字3:1以上。大きな文字＝18pt（約24px）以上、または14pt（約18.5px）以上の太字",
+        "AAA（1.4.6）: 通常7:1、大きな文字4.5:1。web.devは弱視・色覚多様性のため7:1を推奨",
+        "丸め禁止: 4.47:1は不合格（WebAIM）",
+        "デジタル庁デザインシステムはJIS X 8341-3:2016とWCAG 2.2に準拠と明記"
+      ],
+      "why": "4.5:1は約20/40相当の視力低下を補う水準として設定されている。",
+      "evidence": "law",
+      "btob": "core",
+      "btob_note": "官公庁・大企業・公共調達ではJIS X 8341-3準拠を求められることがあり、LPもAAを最低ラインにしておく。",
+      "caution": "ロゴ・装飾テキストは対象外だが、画像で作った見出しバナーは対象。",
+      "sources": [
+        {
+          "label": "W3C 1.4.3",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+        },
+        {
+          "label": "web.dev",
+          "url": "https://web.dev/articles/color-and-contrast-accessibility"
+        },
+        {
+          "label": "WebAIM",
+          "url": "https://webaim.org/articles/contrast/"
+        },
+        {
+          "label": "MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_WCAG/Perceivable/Color_contrast"
+        },
+        {
+          "label": "デジタル庁",
+          "url": "https://www.digital.go.jp/policies/servicedesign/designsystem"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "w3.org・web.devはWebFetch不可（ENOTFOUND）。閾値はWebAIM・MDN・Stanford・EU出版局の検索抜粋で一致を確認。",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-06",
+      "title": "非テキスト3:1（枠・入力欄・図表）",
+      "rule": "ボタン境界・入力欄の枠・チェックボックス・意味を持つアイコンやグラフは隣接色に対して3:1以上（WCAG 1.4.11 AA）。影ではなく枠線でコントラストを確保する。",
+      "specifics": [
+        "白背景の薄いグレー枠（#E0E0E0程度）は3:1未満になりやすい",
+        "アウトラインの副CTAは枠線と背景で3:1以上",
+        "グラフの系列色は隣接系列・背景と3:1以上、または色以外の手がかりを併用",
+        "デジタル庁DADS: ドロップシャドウではコントラスト比を確保できないため、コントラストを確保するボーダーを引く"
+      ],
+      "why": "そこに操作部品があると認識できなければ操作されない。",
+      "evidence": "law",
+      "btob": "core",
+      "btob_note": "資料請求フォームが主CVのBtoBでは、入力欄の枠の薄さをEFOの一部として監査する。",
+      "caution": "塗りボタンで文字が4.5:1を満たす場合、塗りと背景の3:1を必須としない解釈もある。迷ったら満たす。",
+      "sources": [
+        {
+          "label": "W3C 1.4.11",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+        },
+        {
+          "label": "デジタル庁 DADS資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/79b783f4-5265-4044-a374-f8f6ccd6e5da/d3abed7f/20260806_meeting_How-to-use-DADS_outline_04.pdf"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-07",
+      "title": "APCAは補助、合否はWCAG 2.x",
+      "rule": "APCA（WCAG 3候補）は暗色域・中間明度で知覚に近いとされるが正式基準ではない。合否はWCAG 2.xで判定し、APCAは暗色帯や中間明度CTAの補助チェックに使う。",
+      "specifics": [
+        "Myndex: 本文カラムLc75以上（18px/400以上）、流暢な本文はLc90推奨、非本文Lc60、大見出しLc45。必要Lcはサイズ・ウェイトで変わる",
+        "目安: Lc45≒3:1、Lc75≒7:1（作者）。二次解説ではLc60≒4.5:1とする例もあり資料で揺れる",
+        "作者の主張: WCAG 2.xは黒に近い暗色で過大評価（不当合格）、白文字で過小評価（不当不合格）。オレンジ系の例でWCAG 2.97:1不合格、APCA Lc61で可読",
+        "W3CはWCAG 3草案を権威あるものとして扱わないよう注記"
+      ],
+      "why": "白文字＋オレンジCTAやダーク帯上の暗色文字など、LPで頻出する組み合わせの数値と実感のズレを説明できる。",
+      "evidence": "heuristic",
+      "btob": "adapt",
+      "btob_note": "ダーク帯で、WCAG 2.xで合格でもAPCAで低い暗色×暗色（濃紺地に濃グレー文字等）を避ける判断に使う。",
+      "caution": "調達要件で問われるのはWCAG 2.x/JIS。APCA合格でもWCAG 2.x不合格なら不合格扱い。",
+      "sources": [
+        {
+          "label": "Myndex APCA introduction",
+          "url": "https://github.com/Myndex/apca-introduction"
+        },
+        {
+          "label": "Why APCA",
+          "url": "https://www.github.com/Myndex/SAPC-APCA/blob/master/documentation/WhyAPCA.md"
+        },
+        {
+          "label": "W3C WCAG3 How-to",
+          "url": "https://www.w3.org/WAI/GL/WCAG3/2022/how-tos/visual-contrast-of-text"
+        },
+        {
+          "label": "Dan Hollick",
+          "url": "https://typefully.com/DanHollick/wcag-3-and-apca-sle13GMW2Brp"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://github.com/Myndex/apca-introduction",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-08",
+      "title": "背景明度の切替で区切りとリズム",
+      "rule": "白→淡色→白→濃色帯のように背景明度を段階的に切り替え、罫線なしでセクションの区切りと読み進めるリズムを作る。淡色の振れ幅は小さくする。",
+      "specifics": [
+        "Anthony Hobday: ページ途中で背景色を切り替える。白いスクリーンショットが白背景に溶ける場面で有効。変化は通常ドラマチックである必要はない",
+        "型: 基本は白、機能・比較・FAQなど密な情報は淡色、実績・事例・最終CTAは濃色帯",
+        "淡色同士を連続させると区切りが消える",
+        "濃色帯は1ページ2〜3回まで（経験則）"
+      ],
+      "why": "背景の変化はゲシュタルトの共通領域として働き、見出しを読まずに話の切り替わりが分かる。",
+      "evidence": "heuristic",
+      "btob": "core",
+      "btob_note": "白基調の管理画面スクショを載せるセクションは淡色背景が定石。PCでは背景帯を全幅、中身は最大幅で揃える。",
+      "caution": "背景を切り替えるたびにリンク色・文字色・ボタン色のコントラストを再確認する。",
+      "sources": [
+        {
+          "label": "Anthony Hobday",
+          "url": "https://anthonyhobday.com/sideprojects/visualtechniques/techniques/background/change-background-to-contrast-content"
+        },
+        {
+          "label": "Anthony Hobday Visual concepts",
+          "url": "https://anthonyhobday.com/sideprojects/visualconcepts/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "本文未取得（WebFetch不可の環境のため試行せず）。検索抜粋で主張を確認。",
+        "url": "https://anthonyhobday.com/sideprojects/visualtechniques/techniques/background/change-background-to-contrast-content",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-09",
+      "title": "ダーク帯は山場に限定し長文は置かない",
+      "rule": "濃色帯は実績数字・事例要約・最終CTAなどページの山場に限定する。長文の説明は明るい背景に置き、濃色は真っ黒でなく濃いグレー・ブランド色の最暗部にする。",
+      "specifics": [
+        "NN/gの文献レビュー: 通常視力では明るい背景（ポジティブ極性）の方が一般に読みやすく、文字が小さいほど差が出る",
+        "Material: ダーク面は#121212推奨（純黒ではない）。アクセント色は彩度を落とす。主色を低不透明度（例8%）で重ねてブランド色味を出す",
+        "ダーク帯の文字は4.5:1以上、暗色×暗色はAPCAでも確認"
+      ],
+      "why": "明るいページ中の暗い帯は明度の孤立を起こし、スクロール中でも重要ブロックと知覚される。",
+      "evidence": "consensus",
+      "btob": "core",
+      "btob_note": "BtoBでは実績帯（導入社数・継続率など）と末尾の資料請求/デモ予約帯がダーク帯の定位置。濃色はコーポレートカラーの最暗部を使う。",
+      "caution": "白内障など一部の低視力者には暗い背景が有利との指摘もある。問題はダーク帯ではなくダーク帯上の長文。",
+      "sources": [
+        {
+          "label": "NN/g Dark Mode",
+          "url": "https://www.nngroup.com/articles/dark-mode/"
+        },
+        {
+          "label": "Material Dark theme",
+          "url": "https://m2.material.io/design/color/dark-theme"
+        },
+        {
+          "label": "Google Codelab",
+          "url": "https://codelabs.developers.google.com/codelabs/design-material-darktheme"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.nngroup.com/articles/dark-mode/",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-10",
+      "title": "数字はサイズと濃色で強調",
+      "rule": "実績数字は大きさと太さで強調し、色はメイン色/濃色（ダーク帯上なら白）にする。CTAのアクセント色を数字に使うと主CTAの孤立が崩れる。",
+      "specifics": [
+        "数字は本文の2〜4倍、単位は数字の40〜60%に縮める（経験則）",
+        "数字の直下に何の数字か・母数・時点の注記を4.5:1以上で置く",
+        "1ブロックの数字は3〜4個程度。最も訴求したい1つだけ大きくする選択肢もある"
+      ],
+      "why": "数字は具体性で信頼を作るが、色まで強いとCTAと視線を奪い合う。アクセント色は押す場所の記号として温存する。",
+      "evidence": "heuristic",
+      "btob": "core",
+      "btob_note": "BtoBの数字は決裁資料に転記される前提で、注記とセットで強調する。数字だけ大きく注記が薄いのは信頼を損なう。",
+      "caution": "料金表のおすすめプランも、CTAボタンと同じ色は避け、枠・ラベルで区別する。",
+      "sources": [
+        {
+          "label": "Red Hat ブランドカラー",
+          "url": "https://www.redhat.com/ja/about/brand/standards/color"
+        },
+        {
+          "label": "国内LP支援会社の実績表示例",
+          "url": "https://stock-sun.com/service/lp-consulting/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "stock-sunは403のため未取得。数字を大きく掲示する実例は検索抜粋で確認したが、サイズ比・色の使い分けの記述はない。",
+        "url": "https://stock-sun.com/service/lp-consulting/",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-11",
+      "title": "アクセント・塗りボタンは1領域に1つ",
+      "rule": "アクセント色の塗りボタンは1画面（1セクション）に1つ。使うほど1つあたりの誘目性が落ち、どこを押すべきか分からなくなる。",
+      "specifics": [
+        "Baymard: 主ボタンへの注目には固有のスタイル・目立ち・一貫した配置・説明的マイクロコピーが必要で、ECサイトの48%がいずれかを欠く（色単独の数字ではない）",
+        "英国赤十字DS: 主ボタンはページ/セクションに1つ",
+        "UW Medicine: 同じ視覚領域に複数の塗りボタンを置かない",
+        "Red Hat: 1構成で使う二次色は1〜2色まで",
+        "副ボタンはアウトライン・淡い塗り・グレースケールで差をつける（Balsamiq）"
+      ],
+      "why": "孤立効果は他に同じものがないことに依存し、強調の総量が増えると相対差が縮む。",
+      "evidence": "data",
+      "btob": "core",
+      "btob_note": "資料請求・デモ予約・問い合わせ・料金を見るを全部同色の塗りにしない。主CV1種だけ塗り、他はアウトライン/テキストリンク。",
+      "caution": "Baymardの48%はEC・チェックアウト文脈。",
+      "sources": [
+        {
+          "label": "Baymard",
+          "url": "https://baymard.com/blog/button-design"
+        },
+        {
+          "label": "British Red Cross DS",
+          "url": "https://design.redcross.org.uk/components/buttons"
+        },
+        {
+          "label": "UW Medicine",
+          "url": "https://depts.washington.edu/uwmmktg/uwmedicineorg-style-guide/buttons"
+        },
+        {
+          "label": "Red Hat",
+          "url": "https://www.redhat.com/ja/about/brand/standards/color"
+        },
+        {
+          "label": "Balsamiq",
+          "url": "https://balsamiq.com/blog/button-design-best-practices/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "本文未取得（同セッションで他ドメインがENOTFOUNDのため試行停止）。48%と対象4要素は検索抜粋で確認。",
+        "url": "https://baymard.com/blog/button-design",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-12",
+      "title": "色覚多様性: 色だけで区別させない",
+      "rule": "必須/任意・エラー・グラフ系列・比較表の○×を色の違いだけで伝えない。明度差・形・ラベルを併用し、P型・D型シミュレーションで確認する。",
+      "specifics": [
+        "日本人男性の約5%（約20人に1人）、女性約0.2%が色弱とされる",
+        "男性ではP型約1.5%、D型約3.5%（自治体CUDガイド）",
+        "P型は赤、D型は緑の感じ方に影響。赤と緑の組み合わせは避ける",
+        "WCAG 1.4.1: 色だけで情報を伝えない。色だけで区別するリンクは周囲文字と3:1以上＋ホバー/フォーカスで追加手がかり",
+        "シミュレーション画像は見分けにくさの再現で、実際の見え方の完全再現ではない"
+      ],
+      "why": "明度差は色覚タイプに関係なく保たれる。男性比率の高い決裁層では該当者が一定数いる。",
+      "evidence": "data",
+      "btob": "core",
+      "btob_note": "比較表の○×を緑/赤だけで示す、自社/他社を赤/緑で塗る、エラーを赤枠だけで示す、はBtoB LPの頻出ミス。アイコン・文言を併記する。",
+      "caution": "女性の割合は資料により0.2%と0.002%で食い違う（0.2%が一般的）。",
+      "sources": [
+        {
+          "label": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1171627/"
+        },
+        {
+          "label": "福島県CUDガイド",
+          "url": "https://www.pref.fukushima.lg.jp/sec/16005c/ud-cudguide08.html"
+        },
+        {
+          "label": "鳥取県CUD資料",
+          "url": "https://www.pref.tottori.lg.jp/secure/954753/CUD01_08.pdf"
+        },
+        {
+          "label": "山梨県CUDガイド",
+          "url": "https://www.pref.yamanashi.jp/documents/52487/yamanashicudg.pdf"
+        },
+        {
+          "label": "W3C 1.4.1",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.pref.tottori.lg.jp/secure/954753/CUD01_08.pdf",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-13",
+      "title": "ぼかし・グレースケールで階層を検品",
+      "rule": "完成前にスクリーンショットをぼかす/グレースケールにして、主見出し→主CTA→実績の順に目が行くか確認する。色を付ける前にモノクロで階層が成立しているべき。",
+      "specifics": [
+        "NN/g: squint testで注意を引く要素を特定し視覚階層を評価する",
+        "Creative Bloq: スクリーンショットに5〜10pxのガウスぼかし（CSS filter: blur()でも可）",
+        "Polypane: 主たる焦点が明確か、関連要素がぼかしても関連して見えるか",
+        "Dribbble: 色なしで設計し、コントラストだけで階層が強くなければ色を足す前に直す",
+        "filter: grayscale(1)は明度差の有無＝色覚多様性の簡易確認にもなる"
+      ],
+      "why": "ぼかしは周辺視野・流し見を近似し、色相に頼った強調を無効化する。",
+      "evidence": "consensus",
+      "btob": "core",
+      "btob_note": "PCの1画面（1440×900程度）単位でスクショ→ぼかし→主CTAが3秒で分かるかを社内レビューの定例チェックにする。",
+      "caution": "ぼかしテストは階層の検査で可読性は測れない。コントラスト比の測定と併用する。",
+      "sources": [
+        {
+          "label": "NN/g Squint Test",
+          "url": "https://www.nngroup.com/videos/squint-test/"
+        },
+        {
+          "label": "Polypane",
+          "url": "https://polypane.app/blog/debug-your-visual-hierarchy-with-the-squint-test/"
+        },
+        {
+          "label": "Creative Bloq",
+          "url": "https://creativebloq.com/netmag/quick-trick-test-your-sites-visual-hierarchy-121413515"
+        },
+        {
+          "label": "Dribbble",
+          "url": "https://dribbble.com/shots/3424644-Blur-Test"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.nngroup.com/videos/squint-test/",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-14",
+      "title": "ブランド色と機能色を分離する",
+      "rule": "エラー・警告・成功・情報の機能色はブランド色・CTA色と別トークンで定義し混ぜない。ブランドが赤系ならCTA赤とエラー赤の衝突に注意する。",
+      "specifics": [
+        "Material: primary/secondaryとは別にerror役割を持ち、各色に「on」色（上に載る文字色）を対で定義",
+        "エラー色はコントラストを満たし、警告・成功と区別できること（Wear Material 3）",
+        "successはMaterial標準ロールではなく、多くのデザインシステムがカスタム追加",
+        "黄色の警告文字は白背景でほぼ4.5:1を満たさない"
+      ],
+      "why": "色の意味が一貫すると学習コストが下がる。CTAと同色のエラーは押すべきか避けるべきか迷わせる。",
+      "evidence": "consensus",
+      "btob": "core",
+      "btob_note": "BtoB LPは製品UIスクショを載せるため、スクショ内の機能色（赤アラート等）がLPのアクセントと競合しないか確認。フォームのエラー色はLP全体で統一。",
+      "caution": "機能色もそれぞれ文字4.5:1・アイコン/枠3:1を満たす必要がある。",
+      "sources": [
+        {
+          "label": "Material Color system",
+          "url": "https://material.io/color"
+        },
+        {
+          "label": "Android Wear Color roles",
+          "url": "https://developer.android.com/design/ui/wear/guides/styles/color/roles-tokens"
+        },
+        {
+          "label": "Dubai Design System",
+          "url": "https://designsystem.dubai.ae/foundations/colors"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://developer.android.com/design/ui/wear/guides/styles/color/roles-tokens",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-15",
+      "title": "ホバー/フォーカスは色だけ・同色にしない",
+      "rule": "ホバー・フォーカスで状態変化が明確に分かるようにする。フォーカスリングは隣接色に3:1以上、ホバーは明度変化に加えて下線・影・境界などの手がかりを添える。",
+      "specifics": [
+        "WCAG 2.4.7（AA）フォーカス可視、1.4.11（AA）フォーカス表示は隣接色に3:1以上",
+        "WCAG 2.4.13 Focus Appearance（AAA, 2.2）: 2 CSS px厚の外周以上の面積、フォーカス時/非時の同ピクセル間で3:1以上",
+        "落とし穴: ブランド青のボタンにブランド青のリング＝1:1で見えない（Sara Soueidan）",
+        "互いに9:1以上の2色リングなら、どの単色背景でも片方が3:1を満たす（W3C技法C40）",
+        "outline: noneでフォーカスを消すCSSリセットを監査する"
+      ],
+      "why": "PCではホバーが押せることの確認行為になり、キーボード操作者にはフォーカス表示が唯一の現在地。",
+      "evidence": "law",
+      "btob": "core",
+      "btob_note": "PCメインのBtoB LPではホバー設計がCVボタンの押せる感に直結する。フォームのフォーカス状態も同様に設計。",
+      "caution": "2.4.13はAAAで必須ではないが実装コストは低い。ホバーの具体ルールは経験則。",
+      "sources": [
+        {
+          "label": "W3C 2.4.13",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance"
+        },
+        {
+          "label": "Sara Soueidan",
+          "url": "https://sarasoueidan.com/blog/focus-indicators/"
+        },
+        {
+          "label": "Level Access",
+          "url": "https://www.levelaccess.com/blog/focus-indicators-wcag-requirements-and-best-practices/"
+        },
+        {
+          "label": "DAISY KB",
+          "url": "https://kb.daisy.org/publishing/docs/wcag/focus-appearance.html"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-16",
+      "title": "BtoB SaaSの基調色は読み手で選ぶ",
+      "rule": "開発者向け・技術系SaaSはダーク基調が多く、一般業務向けBtoBは白基調＋濃色帯が主流。決裁者か開発者かで基調を選ぶ。",
+      "specifics": [
+        "SaaSFrameのDevOps/Developer Experience: Vercel・Supabase・Resend・Evervault・Linearなどダーク基調が多数",
+        "ダークはトグルではなくブランドアイデンティティとして設計される傾向",
+        "実績の横帯（データバンド）は多くのSaaSテンプレートに組み込み",
+        "国内BtoBは白＋青系が主流（C-02参照）"
+      ],
+      "why": "ダーク基調は開発者に自分たち向けのシグナルになる。決裁者・非技術職には明るい背景が読みやすく資料転記にも向く。",
+      "evidence": "heuristic",
+      "btob": "adapt",
+      "btob_note": "国内の一般業務BtoB（人事・経理・営業支援等）は白基調で、ダークは実績帯・最終CTA帯に限定するのが安全。",
+      "caution": "海外先進SaaSの見た目の模倣は国内決裁者には読みにくい・軽いと受け取られる可能性がある。CVR比較データはない。",
+      "sources": [
+        {
+          "label": "SaaSFrame DevOps",
+          "url": "https://www.saasframe.io/landing-page-examples/devops"
+        },
+        {
+          "label": "SaaSFrame Developer experience",
+          "url": "https://www.saasframe.io/landing-page-examples/developer-experience"
+        },
+        {
+          "label": "AdminLTE",
+          "url": "https://adminlte.io/blog/saas-landing-page-design-examples/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.saasframe.io/landing-page-examples/devops",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    },
+    {
+      "id": "I-17",
+      "title": "帯・写真上のCTAは二重のコントラスト",
+      "rule": "淡色帯・ダーク帯・写真背景上のCTAは、ボタン塗りと背景の3:1以上と、ボタン文字と塗りの4.5:1以上を両方満たし、その帯で最も目立つ要素にする。",
+      "specifics": [
+        "CTAはページ配色に対してコントラストのある明るい色にする（Zoho等の一般原則）",
+        "CTAが周囲に溶け込むと見落とされる。最終CTA帯には余計な要素を置かない",
+        "白文字＋オレンジ/黄緑など中間明度ボタンはWCAG 2.xで不合格になりやすい。文字を濃色にするか塗りを暗くする",
+        "写真背景には暗いオーバーレイで明度を一定にする（Hobday: Darkened background for text contrast）",
+        "on-light / on-dark のボタン配色をトークンで用意する"
+      ],
+      "why": "白背景で合格したボタン配色が、帯の上では埋もれたり逆転したりする。",
+      "evidence": "consensus",
+      "btob": "core",
+      "btob_note": "末尾の資料請求帯を濃紺で作る場合、白背景用と同じボタンを流用せずon-dark版を用意する。",
+      "caution": "帯ごとに主CTAの色を変えすぎると同じ行動と認識されにくい。形・文言・アイコンは統一する。",
+      "sources": [
+        {
+          "label": "Zoho LP",
+          "url": "https://www.zoho.com/landingpage/cta-button-tips.html"
+        },
+        {
+          "label": "HubSpot",
+          "url": "https://blog.hubspot.com/marketing/landing-page-best-practices"
+        },
+        {
+          "label": "Anthony Hobday",
+          "url": "https://anthonyhobday.com/sideprojects/visualtechniques"
+        },
+        {
+          "label": "W3C 1.4.11",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "url": "https://www.zoho.com/landingpage/cta-button-tips.html",
+        "date": "2026-12-02"
+      },
+      "category": "color",
+      "verify": true
+    }
+  ],
+  "debates": [
+    {
+      "topic": "APCAとWCAG 2.xのどちらで判定するか",
+      "positions": [
+        "APCA推進: WCAG 2.xは暗色域を過大評価・白文字を過小評価し中間明度の白黒切替点を誤る（Myndex）",
+        "慎重: APCAは未承認草案でW3Cも権威として扱うなと注記。両方式とも2色モデルでページ背景を考慮しない（W3Cメーリングリスト）"
+      ],
+      "takeaway": "合否はWCAG 2.x AA（調達要件もこちら）。APCAは暗色帯・中間明度CTAの補助チェックに使う。"
+    },
+    {
+      "topic": "ダーク基調かライト基調か",
+      "positions": [
+        "ダーク: 開発者向けSaaSの標準になりつつあり先進性のシグナル（SaaSFrame）",
+        "ライト: 通常視力では明るい背景が読みやすく小さい文字ほど差が出る（NN/g）"
+      ],
+      "takeaway": "国内BtoB・決裁者向けはライト基調＋ダーク帯をアクセントに。ダーク上の長文は避ける。"
+    },
+    {
+      "topic": "CTAを1つに絞るか副CTAを置くか",
+      "positions": [
+        "単一: 主ボタンはページ/セクションに1つ（英国赤十字DS、UW Medicine）",
+        "併置: 行動準備ができていない訪問者向けの副CTAが有効な場合がある（LP実務記事）"
+      ],
+      "takeaway": "BtoBは副CTAを置くが、塗り・アクセント色は主CTAだけにして視覚的に1つに見せる。"
+    },
+    {
+      "topic": "ボタンの色相は効くのか",
+      "positions": [
+        "色相: 赤vs緑などのA/Bで差が出た事例（HubSpot）",
+        "コントラスト: 差の正体は目立ちの変化で色相そのものではない（CXL、EyeQuant）"
+      ],
+      "takeaway": "色相のA/Bより、明度差・孤立・余白・サイズの改善を優先する。"
+    },
+    {
+      "topic": "ぼかしテストで十分か",
+      "positions": [
+        "推奨: 階層を素早く検品できる（NN/g、Polypane）",
+        "限界: 階層の検査で可読性やコントラスト比の合否は分からない"
+      ],
+      "takeaway": "ぼかし（階層）＋コントラスト測定（可読性）＋色覚シミュレーション（色依存）の3点セットで検品する。"
+    }
+  ]
+}
