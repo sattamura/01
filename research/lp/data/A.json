@@ -17,10 +17,22 @@
       "btob_note": "BtoBでは目的（資料請求・問い合わせ・デモ申込など）とCV定義、決裁関与者を含むターゲットを先に固め、そこから構成を起こす。",
       "caution": "LPを直しても広告のキーワード・ターゲティング、価格・条件、問い合わせ後の追客体制は変わらず、原因がそちらにあると構成改善は空振りする（ISSOH）。",
       "sources": [
-        {"label": "ISSOH", "url": "https://www.issoh.co.jp/service/web/lp/"},
-        {"label": "LPO大全（ppc-master）", "url": "https://ppc-master.jp/wp-content/uploads/2023/09/lpo_taizen-1.pdf"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/4908762/788273"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-production-points/"}
+        {
+          "label": "ISSOH",
+          "url": "https://www.issoh.co.jp/service/web/lp/"
+        },
+        {
+          "label": "LPO大全（ppc-master）",
+          "url": "https://ppc-master.jp/wp-content/uploads/2023/09/lpo_taizen-1.pdf"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/4908762/788273"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-production-points/"
+        }
       ]
     },
     {
@@ -32,19 +44,39 @@
         "顕在層（指名検索・比較検討中）: BEAF・PREP的な結論先出し型。短め、FV完結型も候補",
         "潜在層（SNS・ネイティブ広告流入）: PASONA・記事LPなど問題提起と共感から入る型。長め",
         "【一般知識・未検証】シュワルツ『Breakthrough Advertising』の5段階の認知レベル（Most aware〜Unaware）で、認知が低いほど冒頭を商品から遠ざけ悩みやストーリーから始める対応づけが実務で広く使われる。国内ソースでの直接の裏付けなし",
-        "同じ商材でも流入元（検索広告とSNS広告）でLPを分けるのが基本"
+        "同じ商材でも流入元（検索広告とSNS広告）でLPを分けるのが基本",
+        "（本文確認）WACUL（AIアナリストブログ）: BtoBのLPは潜在・顕在の2種類に分け、潜在向けはSNS広告のリンク先を想定しフォーム一体型でCVのハードルを下げる。顕在向けはリスティング広告のリンク先が多く、CTAは問い合わせ・資料請求"
       ],
       "why": "読み手が持っている問い（どれが良いか／そもそも問題があるのか）に答える順番でないと、FVで「自分向けではない」と判断され離脱する。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBではリスティング（比較検討中の担当者）向けは結論先出し・短め、課題未認識層向けは課題提起から入る別LPとして分ける。",
       "caution": "顕在／潜在の区分は定説だが、シュワルツとの対応は国内出典のない経験則。1本のLPで両方の層を狙うと両方に中途半端になりやすい。",
       "sources": [
-        {"label": "技術評論社 書籍サンプル", "url": "https://gihyo.jp/assets/files/book/2023/978-4-297-13489-1/9784297134891-01.pdf"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/article_lp/"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/14020"}
-      ]
+        {
+          "label": "技術評論社 書籍サンプル",
+          "url": "https://gihyo.jp/assets/files/book/2023/978-4-297-13489-1/9784297134891-01.pdf"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/article_lp/"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/14020"
+        },
+        {
+          "label": "WACUL AIアナリストブログ",
+          "url": "https://wacul-ai.com/blog/creative/landing-page/btob-lp-composition/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "「潜在・顕在の2種類に分けてアプローチを変える」「潜在＝SNS広告、顕在＝リスティング広告の遷移先」をWACULのBtoB LP解説で確認。netshop 14020はBEAF（Benefit先出し）の解説のみで層別の記述はなく、技術評論社PDF・StockSunは到達不可のため、顕在層＝短め・潜在層＝長めの対応は未照合。",
+        "url": "https://wacul-ai.com/blog/creative/landing-page/btob-lp-composition/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "A-03",
@@ -63,10 +95,22 @@
       "btob_note": "BtoBでも競合SaaS・サービスのLPを並べて空いているポジションを探し、訴求軸を1つずつ検証する。",
       "caution": "どの訴求軸が最も効くかを一般化したデータはなく、商材ごとにテストで決めるしかない。画像差し替えの効果は個別事例。",
       "sources": [
-        {"label": "renue", "url": "https://renue.co.jp/posts/usp-toha"},
-        {"label": "StockSun", "url": "https://stock-sun.com/?p=21335"},
-        {"label": "LPO大全（ppc-master）", "url": "https://ppc-master.jp/cms2025/wp-content/uploads/2026/04/【公式】LPO大全.pdf"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/3709106/587022"}
+        {
+          "label": "renue",
+          "url": "https://renue.co.jp/posts/usp-toha"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/?p=21335"
+        },
+        {
+          "label": "LPO大全（ppc-master）",
+          "url": "https://ppc-master.jp/cms2025/wp-content/uploads/2026/04/【公式】LPO大全.pdf"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/3709106/587022"
+        }
       ]
     },
     {
@@ -87,10 +131,22 @@
       "btob_note": "BtoBでは「放置した場合の業務コスト・機会損失」を事実ベースで示す程度に抑え、煽りではなく課題の明確化として使う。",
       "caution": "Agitationのやりすぎは不安を煽る表現となり、ブランド毀損や景表法・薬機法のリスクがある。CVRへの効果を示す公開データはなし。",
       "sources": [
-        {"label": "ダイヤモンド・オンライン", "url": "https://diamond.jp/articles/-/288207"},
-        {"label": "ビジネス+IT", "url": "https://www.sbbit.jp/article/cont1/38231"},
-        {"label": "ECのミカタ", "url": "https://ecnomikata.com/column/16641/"},
-        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/writing-type/"}
+        {
+          "label": "ダイヤモンド・オンライン",
+          "url": "https://diamond.jp/articles/-/288207"
+        },
+        {
+          "label": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/38231"
+        },
+        {
+          "label": "ECのミカタ",
+          "url": "https://ecnomikata.com/column/16641/"
+        },
+        {
+          "label": "サングローブ",
+          "url": "https://www.sungrove.co.jp/writing-type/"
+        }
       ]
     },
     {
@@ -109,11 +165,26 @@
       "btob_note": "BtoBではEvidenceに導入事例・導入社数、Contentsに機能・プラン、Offerに無料トライアルや資料・デモを当てはめてワイヤーの骨格にする。",
       "caution": "著者自身が「穴埋め式ではない」と述べている。ここでのAffinityは「親近感・正当化」で新PASONAのAgitationとは別物。効果データはなし。",
       "sources": [
-        {"label": "ダイヤモンド・オンライン", "url": "https://diamond.jp/articles/-/318996"},
-        {"label": "ダイヤモンド・オンライン", "url": "https://diamond.jp/articles/-/318997"},
-        {"label": "ダイヤモンド・オンライン", "url": "https://diamond.jp/articles/-/317379"},
-        {"label": "ダイヤモンド社『コピーライティング技術大全』", "url": "https://www.diamond.co.jp/book/9784478111772.html"},
-        {"label": "PASBECONAテンプレート", "url": "https://docs.google.com/document/d/1d4psAc9kgE3LP0Xf-BfJUUqnYKJsQM5QXiKKwikWS9E/export?format=pdf"}
+        {
+          "label": "ダイヤモンド・オンライン",
+          "url": "https://diamond.jp/articles/-/318996"
+        },
+        {
+          "label": "ダイヤモンド・オンライン",
+          "url": "https://diamond.jp/articles/-/318997"
+        },
+        {
+          "label": "ダイヤモンド・オンライン",
+          "url": "https://diamond.jp/articles/-/317379"
+        },
+        {
+          "label": "ダイヤモンド社『コピーライティング技術大全』",
+          "url": "https://www.diamond.co.jp/book/9784478111772.html"
+        },
+        {
+          "label": "PASBECONAテンプレート",
+          "url": "https://docs.google.com/document/d/1d4psAc9kgE3LP0Xf-BfJUUqnYKJsQM5QXiKKwikWS9E/export?format=pdf"
+        }
       ]
     },
     {
@@ -134,10 +205,22 @@
       "btob_note": "BtoBは比較・検討（社内稟議を含む）の段階が長いので、比較表・料金・FAQ・セキュリティ等の検討材料をLP内に揃えることが特に重要。",
       "caution": "モデル定義は定説だがLPへの読み替えは経験則。衝動買い型の低単価商材ではMemoryや比較の段階がほぼない。",
       "sources": [
-        {"label": "BOXIL Magazine", "url": "https://boxil.jp/mag/a2995/"},
-        {"label": "お名前.com", "url": "https://www.onamae.com/business/article/334841/"},
-        {"label": "マイナビエージェント", "url": "https://mynavi-agent.jp/dainishinsotsu/canvas/2023/08/post-1040.html"},
-        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/aisas-model/"}
+        {
+          "label": "BOXIL Magazine",
+          "url": "https://boxil.jp/mag/a2995/"
+        },
+        {
+          "label": "お名前.com",
+          "url": "https://www.onamae.com/business/article/334841/"
+        },
+        {
+          "label": "マイナビエージェント",
+          "url": "https://mynavi-agent.jp/dainishinsotsu/canvas/2023/08/post-1040.html"
+        },
+        {
+          "label": "サングローブ",
+          "url": "https://www.sungrove.co.jp/aisas-model/"
+        }
       ]
     },
     {
@@ -146,19 +229,31 @@
       "title": "QUESTフォーミュラ",
       "rule": "冒頭で読み手を絞り込み、共感・教育・欲求喚起を経て行動へ移らせる5段階のセールスレター型。教育が必要な商材に向く。",
       "specifics": [
-        "【一般知識・未検証】Qualify（「〜な方へ」）→ Understand（理解・共感）→ Educate（解決策と商品の説明）→ Stimulate（ベネフィットや未来像で欲求を高める）→ Transition（行動へ移らせる）",
-        "【一般知識・未検証】提唱者は米国のコピーライター、マイケル・フォーティンとされる"
+        "【原典確認済み】Qualify（「〜な方へ」）→ Understand（理解・共感）→ Educate（解決策と商品の説明）→ Stimulate（ベネフィットや未来像で欲求を高める）→ Transition（行動へ移らせる）",
+        "【一般知識・未検証】提唱者は米国のコピーライター、マイケル・フォーティン（Michel Fortin）とされる（サングローブ本文に記載なし、検索でも一次資料未確認）"
       ],
       "why": "冒頭で対象者を絞ると該当者が「自分ごと」と感じ（カクテルパーティー効果）、対象外は早めに離脱して残った読者の精読率が上がる。",
       "evidence": "heuristic",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "Educateが長くなる高単価・無形商材・BtoBに向くと元資料自身が述べている。冒頭のQualifyで業種・規模・職種を絞る使い方が合う。",
       "caution": "国内の型一覧に名称は出るが要素の定義は本文未確認。社外資料に使う前に原典確認が必要。低単価の衝動買い商材には冗長。",
       "sources": [
-        {"label": "サングローブ（名称の列挙のみ確認）", "url": "https://www.sungrove.co.jp/writing-type/"},
-        {"label": "サングローブ（名称の列挙のみ確認）", "url": "https://www.sungrove.co.jp/saleswriting/"}
-      ]
+        {
+          "label": "サングローブ（名称の列挙のみ確認）",
+          "url": "https://www.sungrove.co.jp/writing-type/"
+        },
+        {
+          "label": "サングローブ（名称の列挙のみ確認）",
+          "url": "https://www.sungrove.co.jp/saleswriting/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "サングローブ本文でQualify（絞込）・Understand（理解）・Educate（教育）・Stimulate（刺激）・Transition（行動）の構成を確認（本文は「6要素」と誤記）。提唱者名の記述はなく未確認のまま。",
+        "url": "https://www.sungrove.co.jp/writing-type/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "A-08",
@@ -177,10 +272,22 @@
       "btob_note": "元はEC商品ページ向けだが、比較検討中のBtoB担当者向けLPでは「導入効果→導入実績→競合比較→機能・仕様一覧」の順に読み替えて使える。",
       "caution": "悩みを自覚していない潜在層には冒頭のBenefitが響かず、PASONA系や記事LPのほうが合う。",
       "sources": [
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/522"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/523"},
-        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/e/2011/07/12/9659"},
-        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/writing-type/"}
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/522"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/523"
+        },
+        {
+          "label": "Web担当者Forum",
+          "url": "https://webtan.impress.co.jp/e/2011/07/12/9659"
+        },
+        {
+          "label": "サングローブ",
+          "url": "https://www.sungrove.co.jp/writing-type/"
+        }
       ]
     },
     {
@@ -199,9 +306,18 @@
       "btob_note": "PCで見出しを拾い読みするBtoB担当者に合う。各特長ブロックを「結論見出し＋理由＋導入事例や数値」で統一する。",
       "caution": "説明向けの型で、共感やあぶりたての要素がないため、LP全体の骨格には単独では不足する。",
       "sources": [
-        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/prep/"},
-        {"label": "カオナビ", "url": "https://www.kaonavi.jp/dictionary/prep_ho/"},
-        {"label": "ライフハッカー", "url": "https://www.lifehacker.jp/2020/02/207182how_to_write_good_papers.html"}
+        {
+          "label": "サングローブ",
+          "url": "https://www.sungrove.co.jp/prep/"
+        },
+        {
+          "label": "カオナビ",
+          "url": "https://www.kaonavi.jp/dictionary/prep_ho/"
+        },
+        {
+          "label": "ライフハッカー",
+          "url": "https://www.lifehacker.jp/2020/02/207182how_to_write_good_papers.html"
+        }
       ]
     },
     {
@@ -210,17 +326,27 @@
       "title": "CREMAの法則",
       "rule": "結論を先に出し、理由と根拠で補強し、方法を示して行動を促すPREPの拡張型。導入メリットからCTAへつなげやすい。",
       "specifics": [
-        "【一般知識・未検証】Conclusion（結論）→ Reason（理由）→ Evidence（根拠・証拠）→ Method（方法・具体策）→ Action（行動喚起）とする解説が一般的。今回の検索では各要素の定義を確認できず"
+        "【原典確認済み】Conclusion（結論）→ Reason（理由）→ Evidence（証拠）→ Method（手段）→ Action（行動）の5要素（サングローブ）",
+        "（本文確認）サングローブ: 公的機関のデータなど明確な証拠を理由に挙げて説得力を持たせる型。信ぴょう性が重要で証拠集めに手間がかかるのが短所"
       ],
       "why": "PREPの論理に証拠と行動を加えているため、BtoBやサービスLPの「導入メリット」セクションからCTAへつなげやすい。",
       "evidence": "heuristic",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "元資料がBtoB・サービスLPでの使い方に言及している。導入メリット→根拠（事例・数値）→導入の進め方→資料請求CTAの流れに使う。",
       "caution": "要素名の展開がサイトによって異なる可能性があり、資料に使う前に原典確認が必要。",
       "sources": [
-        {"label": "サングローブ（名称の列挙のみ確認）", "url": "https://www.sungrove.co.jp/writing-type/"}
-      ]
+        {
+          "label": "サングローブ（名称の列挙のみ確認）",
+          "url": "https://www.sungrove.co.jp/writing-type/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "サングローブ本文で5要素の定義（Conclusion・Reason・Evidence・Method・Action）を確認。",
+        "url": "https://www.sungrove.co.jp/writing-type/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "A-11",
@@ -241,12 +367,30 @@
       "btob_note": "元資料もBtoBでは導入事例を前に出す例を挙げている。BtoBでは導入企業ロゴ・事例を前寄せし、料金・導入の流れ・FAQを検討材料として厚くする。",
       "caution": "公的な標準はなく各社の整理にすぎない。業界・ターゲットに合わせて順番を入れ替える（価格が強みなら料金を前に出す等）。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-configuration/"},
-        {"label": "アイミツ", "url": "https://imitsu.jp/matome/hp-design/landingpage-constitution"},
-        {"label": "ミエルカヒートマップ", "url": "https://mieru-ca.com/heatmap/blog/cv-up-lp/"},
-        {"label": "web-kanji", "url": "https://web-kanji.com/posts/landing-page-how-to-make"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/3709106/587022"},
-        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/firstview/"}
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-configuration/"
+        },
+        {
+          "label": "アイミツ",
+          "url": "https://imitsu.jp/matome/hp-design/landingpage-constitution"
+        },
+        {
+          "label": "ミエルカヒートマップ",
+          "url": "https://mieru-ca.com/heatmap/blog/cv-up-lp/"
+        },
+        {
+          "label": "web-kanji",
+          "url": "https://web-kanji.com/posts/landing-page-how-to-make"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/3709106/587022"
+        },
+        {
+          "label": "KWM",
+          "url": "https://www.kwm.co.jp/blog/firstview/"
+        }
       ]
     },
     {
@@ -267,10 +411,22 @@
       "btob_note": "BtoB・PCではFV内に「対象（業種・職種）＋解決内容＋資料請求等のCTA」を収め、社内用語・自社製品名だけのコピーを避ける。",
       "caution": "「3秒」は出典研究のない経験則。FV離脱率を一般化した国内統計はなく、自社のヒートマップ（Clarity等）でスクロール到達率を計測して判断する。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-first-view/"},
-        {"label": "Canva", "url": "https://www.canva.com/ja_jp/learn/what-is-first-view/"},
-        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/firstview/"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lpo/"}
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-first-view/"
+        },
+        {
+          "label": "Canva",
+          "url": "https://www.canva.com/ja_jp/learn/what-is-first-view/"
+        },
+        {
+          "label": "KWM",
+          "url": "https://www.kwm.co.jp/blog/firstview/"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lpo/"
+        }
       ]
     },
     {
@@ -289,10 +445,22 @@
       "btob_note": "BtoBでは「お客様の声」を企業名・役職入りの導入事例や定量効果に置き換え、各ベネフィットの直後に対応する事例を添える。",
       "caution": "体験談は「個人の感想です」の打消し表示だけでは不十分とされる場合があり（景表法）、2023年10月からステマ規制の対象でもある。",
       "sources": [
-        {"label": "ダイヤモンド・オンライン", "url": "https://diamond.jp/articles/-/318996"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/522"},
-        {"label": "アイミツ", "url": "https://imitsu.jp/matome/hp-design/landingpage-constitution"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/6054805/749708"}
+        {
+          "label": "ダイヤモンド・オンライン",
+          "url": "https://diamond.jp/articles/-/318996"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/522"
+        },
+        {
+          "label": "アイミツ",
+          "url": "https://imitsu.jp/matome/hp-design/landingpage-constitution"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/6054805/749708"
+        }
       ]
     },
     {
@@ -312,10 +480,22 @@
       "btob_note": "元資料はBtoB（資料請求など）では「無料」「1分で完了」など行動ハードルを下げる訴求が中心になるとする。BtoBでは導入リスク（費用・手間・失敗）を分解し、無料トライアルやサポート体制で解消する形に読み替える。",
       "caution": "実態のない「今だけ」「残りわずか」は有利誤認（景表法）のリスクがある。",
       "sources": [
-        {"label": "PASBECONAテンプレート", "url": "https://docs.google.com/document/d/1d4psAc9kgE3LP0Xf-BfJUUqnYKJsQM5QXiKKwikWS9E/export?format=pdf"},
-        {"label": "livedoorニュース", "url": "https://news.livedoor.com/article/detail/30548413/"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/4908762/788273"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/5021131/754054"}
+        {
+          "label": "PASBECONAテンプレート",
+          "url": "https://docs.google.com/document/d/1d4psAc9kgE3LP0Xf-BfJUUqnYKJsQM5QXiKKwikWS9E/export?format=pdf"
+        },
+        {
+          "label": "livedoorニュース",
+          "url": "https://news.livedoor.com/article/detail/30548413/"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/4908762/788273"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/5021131/754054"
+        }
       ]
     },
     {
@@ -324,17 +504,26 @@
       "title": "緊急性・限定はCTA近くに",
       "rule": "希少性・緊急性の訴求はCTAの近くに置き、先延ばしを防ぐ。ただし実態のある限定に限る。",
       "specifics": [
-        "海外の1件の実験（CXL紹介）で、限定表示とカウントダウンによりCV147%増"
+        "海外の1件の実験（CXL紹介）で、CTA文言を「download this contract now」にし、その隣に限定オファー表示とカウントダウンを置いた版がCV147%増"
       ],
       "why": "希少性や緊急性が決断の先延ばしを防ぐ。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "b2c",
       "btob_note": "元資料はBtoB（資料請求など）では緊急性の訴求は弱いとしている。BtoBでは実在するセミナー日程や期間限定キャンペーンなど事実に基づく場合のみ参考にとどめる。",
       "caution": "147%増は海外の単一実験。実態のない「今だけ」「残りわずか」や終わらないカウントダウンは有利誤認（景表法）のリスクがある。",
       "sources": [
-        {"label": "CXL", "url": "https://cxl.com/creating-urgency/"}
-      ]
+        {
+          "label": "CXL",
+          "url": "https://cxl.com/creating-urgency/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "CXL本文で、CTA横に限定オファー表示とカウントダウンを置いた版がCV147%増と確認。同記事は偽のカウントダウン・リセットするタイマーは信頼を損ない消費者保護規制に抵触しうるとも明記。",
+        "url": "https://cxl.com/creating-urgency/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "A-16",
@@ -352,9 +541,18 @@
       "btob_note": "BtoBでは営業・CSの問い合わせ履歴から、費用・契約期間・導入工数・既存システム連携・セキュリティなど稟議で問われる質問を優先して載せる。",
       "caution": "質問の数に定説はない。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-configuration/"},
-        {"label": "アイミツ", "url": "https://imitsu.jp/matome/hp-design/landingpage-constitution"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/4908762/788273"}
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-configuration/"
+        },
+        {
+          "label": "アイミツ",
+          "url": "https://imitsu.jp/matome/hp-design/landingpage-constitution"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/4908762/788273"
+        }
       ]
     },
     {
@@ -373,9 +571,18 @@
       "btob_note": "PCのBtoB広告LPでもグローバルナビやコーポレートサイトへのリンクは外し、ストーリーの流れを1カラムで組む。",
       "caution": "SEO流入やブランドサイトの一部としてLPを置く場合は、ナビゲーションがあったほうがよいケースもある。",
       "sources": [
-        {"label": "LINEヤフー for Business", "url": "https://www.lycbiz.com/jp/column/ly-ads/marketing/landing-page/"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-configuration/"},
-        {"label": "ISSOH", "url": "https://www.issoh.co.jp/service/web/lp/"}
+        {
+          "label": "LINEヤフー for Business",
+          "url": "https://www.lycbiz.com/jp/column/ly-ads/marketing/landing-page/"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-configuration/"
+        },
+        {
+          "label": "ISSOH",
+          "url": "https://www.issoh.co.jp/service/web/lp/"
+        }
       ]
     },
     {
@@ -384,21 +591,40 @@
       "title": "LPの長さは商材と流入元で決める",
       "rule": "長ければ良い／短ければ良いではない。D2C通販の新規獲得なら縦長、BtoBのリード獲得ならFV完結型も検討する。",
       "specifics": [
-        "縦長有利（売れるネット広告社）: 1,200回以上のA/Bテストに基づき、広告経由の新規獲得では縦長LPのROASが高いと主張。FV・申込みアイコン・クロージング・フォームを共通にし縦長版だけ7つの商品訴求段落を追加。「7段階アプローチで引上率最大1.5倍」。ただし「やみくもに長くすればよいわけではない」とも",
-        "長さ無関係・FV完結有利（WACUL、2019年）: BtoBのLP 30件を分析。縦ピクセル数とCVRの相関係数は約−0.23で明確な傾向なし。FV内でコンテンツが完結しているサイトはCVRが1.64倍。PC閲覧でFVを縦768pxと定義"
+        "縦長有利（売れるネット広告社）: 1,200回以上のA/Bテスト（原典確認済み）に基づき、広告経由の新規獲得では縦長LPのROASが高いと主張。FV・申込みアイコン・クロージング・フォームを共通にし縦長版だけ7つの商品訴求段落を追加。「7段階アプローチで引上率最大1.5倍」。ただし「やみくもに長くすればよいわけではない」とも",
+        "長さ無関係・FV完結有利（WACUL、2019年）: BtoBのLP 30件を分析。縦ピクセル数とCVRの相関係数は約−0.23で明確な傾向なし。FV内でコンテンツが完結しているサイトはCVRが1.64倍。PC閲覧でFVを縦768pxと定義",
+        "（本文確認）売れるネット広告社の同テストでは、CVR（お試し申込率）自体は短いLPのほうが高く、縦長が勝ったのはその後の本商品定期コースへの引上率。ROASはLTVで見るべきという主張"
       ],
       "why": "通販の新規客は商品を知らず納得に情報量が必要。BtoBの資料請求はFVで要点が分かれば十分で、早く行動させたほうが良い。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "WACULの調査はBtoB・PC（FV縦768px）が対象で本テーマに直結する。PCのFV内で要点とCTAを完結させ、詳細はその下に置く設計を基本にする。",
       "caution": "売れるネット広告社は自社主張でテスト詳細非公開、WACULはn=30の相関分析。対象も指標（ROASとCVR）も違い直接比較できない。使い分けは元資料筆者の解釈。",
       "sources": [
-        {"label": "ECのミカタ（売れるネット広告社）", "url": "https://ecnomikata.com/column/36458/"},
-        {"label": "MarkeZine（売れるネット広告社）", "url": "https://markezine.jp/article/detail/60433"},
-        {"label": "Web担当者Forum（WACUL）", "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"},
-        {"label": "ECのミカタ（WACUL）", "url": "https://ecnomikata.com/ecnews/24023/"}
-      ]
+        {
+          "label": "ECのミカタ（売れるネット広告社）",
+          "url": "https://ecnomikata.com/column/36458/"
+        },
+        {
+          "label": "MarkeZine（売れるネット広告社）",
+          "url": "https://markezine.jp/article/detail/60433"
+        },
+        {
+          "label": "Web担当者Forum（WACUL）",
+          "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"
+        },
+        {
+          "label": "ECのミカタ（WACUL）",
+          "url": "https://ecnomikata.com/ecnews/24023/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "ECのミカタ・MarkeZineで1,200回以上のA/Bテスト、7つの商品訴求ブロック／段落、引上率最大1.5倍、「やみくもに長くすればいいわけではない」を確認。WACULはECのミカタで「縦の長さとCVRは無関係」「FV完結でCVR 1.64倍」を確認。30件・相関係数約−0.23・768pxはWeb担当者Forum（403）にのみあり直接照合できず。",
+        "url": "https://ecnomikata.com/column/36458/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "A-19",
@@ -417,9 +643,18 @@
       "btob_note": "BtoBでは「資料をダウンロード（無料）」のように行動と入手物を明示したCTAを各ブロックの区切りに置く。スマホ向けの固定フッターCTAはPCでは別途検討が必要。",
       "caution": "回数は経験則。スマホの追従型CTAは別テーマ「UI/CTA」で要確認。",
       "sources": [
-        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/firstview/"},
-        {"label": "LINEヤフー for Business", "url": "https://www.lycbiz.com/jp/column/ly-ads/marketing/landing-page/"},
-        {"label": "LPOチェックリスト（sienca）", "url": "https://sienca.jp/?p=28617"}
+        {
+          "label": "KWM",
+          "url": "https://www.kwm.co.jp/blog/firstview/"
+        },
+        {
+          "label": "LINEヤフー for Business",
+          "url": "https://www.lycbiz.com/jp/column/ly-ads/marketing/landing-page/"
+        },
+        {
+          "label": "LPOチェックリスト（sienca）",
+          "url": "https://sienca.jp/?p=28617"
+        }
       ]
     },
     {
@@ -428,18 +663,27 @@
       "title": "スワイプ型LP",
       "rule": "1画面1メッセージでスワイプさせる形式。ストーリーの順序設計がCVRを左右する。",
       "specifics": [
-        "構成の良いスワイプ型は縦スクロール型と同等以上のCVRを記録した例がある",
+        "構成の良いスワイプ型は縦スクロール型以上のCVRを記録した例がある（筆者はスワイプ型LPツール提供側）",
         "順序の悪いシナリオではCVRが下がる例もある"
       ],
       "why": "SNSのストーリーズ形式に慣れたユーザーに合い、1画面1論点で理解が段階的に進む。",
       "evidence": "heuristic",
-      "verify": true,
+      "verify": false,
       "btob": "b2c",
       "btob_note": "SNS慣れしたスマホユーザー向けの形式で、元資料も情報量が多い高単価商材やBtoBには不向きな可能性を指摘。PCメインのBtoBでは参考程度。",
       "caution": "事例ベースで条件非公開。",
       "sources": [
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/14474"}
-      ]
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/14474"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "ネットショップ担当者フォーラム本文で「良いシナリオ構成のスワイプ型LPは縦スクロール型以上に高いCVR」「順序の悪いシナリオはCVRが下がる」を確認。事例は女性用下着・化粧品のBtoC。",
+        "url": "https://netshop.impress.co.jp/node/14474",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "A-21",
@@ -458,10 +702,22 @@
       "btob_note": "BtoBでは機能的ベネフィット（工数削減・コスト削減を数値で）を主軸に、担当者の安心（情緒的）や社内評価（自己表現）を補助に使う。",
       "caution": "比較検討中の顕在層には数値スペックが決め手になり、仕様を省くと比較サイトへ離脱される。健康食品・化粧品では薬機法の効能効果標ぼうに注意。",
       "sources": [
-        {"label": "CREX", "url": "https://crexgroup.com/ja/marketing/strategy-analysis/sell-the-hole-not-the-drill/"},
-        {"label": "カオナビ", "url": "https://www.kaonavi.jp/dictionary/benefit/"},
-        {"label": "All About", "url": "https://news.allabout.co.jp/articles/o/74754/"},
-        {"label": "DIME", "url": "https://dime.jp/genre/1995229/"}
+        {
+          "label": "CREX",
+          "url": "https://crexgroup.com/ja/marketing/strategy-analysis/sell-the-hole-not-the-drill/"
+        },
+        {
+          "label": "カオナビ",
+          "url": "https://www.kaonavi.jp/dictionary/benefit/"
+        },
+        {
+          "label": "All About",
+          "url": "https://news.allabout.co.jp/articles/o/74754/"
+        },
+        {
+          "label": "DIME",
+          "url": "https://dime.jp/genre/1995229/"
+        }
       ]
     },
     {
@@ -472,24 +728,48 @@
       "specifics": [
         "流れ: 見出し（悩みや意外な事実）→ 導入リード → 悩み・課題の深掘り → 原因の解説（教育）→ 解決策の一般論 → 商品紹介 → 口コミ・根拠 → 特典・限定 → CTA（商品LPや購入ページへ）",
         "見出しからいきなり商品説明に入らない",
-        "美容D2C化粧水で記事LP経由の最終CVR 2.43%、直接遷移 2.26%（StockSun自社事例）",
-        "化粧品会社でネイティブ広告経由のCVRが2.87倍の事例（ネットショップ担当者フォーラム）",
+        "美容D2C化粧水で記事LP経由の最終CVR 2.43%、直接遷移 2.26%（StockSun自社事例・403で未照合）",
+        "化粧品通販会社で、記事広告・LP・申込フォームを1ページにまとめた「申込フォーム一体型記事広告」（画面移動を9回→3回に削減）によりネイティブ広告経由のCVRが最大2.87倍（売れるネット広告社の事例、ネットショップ担当者フォーラム）",
         "制作には最低でも数週間かかる"
       ],
       "why": "広告を避ける層にも記事として届き、教育段階を挟むことで通常LPに来た時点で購入意欲が上がっている（2段階LP）。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "adapt",
       "btob_note": "事例はBtoCの美容・化粧品。BtoBでは課題解説記事やホワイトペーパー誘導として「教育→解決策→資料請求」の2段階導線に読み替える。",
       "caution": "CVR数値は単一事例で条件・母数非公開。2023年10月以降はステマ規制の対象で「広告」「PR」表記が必要。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/article_lp/"},
-        {"label": "アイミツ", "url": "https://imitsu.jp/matome/hp-design/7842380782502619"},
-        {"label": "アイミツ", "url": "https://imitsu.jp/matome/hp-design/2832590634498191"},
-        {"label": "StockSun 事例", "url": "https://stock-sun.com/example/ad/article-lp-cvr-improvement-beauty-d2c/"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/6061"},
-        {"label": "ショップオーナーサポート", "url": "https://www.shopowner-support.net/customer_attraction_information/web/tie-up-advertisements-production/article-lp-necessity/"}
-      ]
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/article_lp/"
+        },
+        {
+          "label": "アイミツ",
+          "url": "https://imitsu.jp/matome/hp-design/7842380782502619"
+        },
+        {
+          "label": "アイミツ",
+          "url": "https://imitsu.jp/matome/hp-design/2832590634498191"
+        },
+        {
+          "label": "StockSun 事例",
+          "url": "https://stock-sun.com/example/ad/article-lp-cvr-improvement-beauty-d2c/"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/6061"
+        },
+        {
+          "label": "ショップオーナーサポート",
+          "url": "https://www.shopowner-support.net/customer_attraction_information/web/tie-up-advertisements-production/article-lp-necessity/"
+        }
+      ],
+      "check": {
+        "status": "corrected",
+        "note": "旧記述「化粧品会社でネイティブ広告経由のCVRが2.87倍」は、本文では「最大2.87倍」で、記事LPそのものではなく申込フォーム一体型にして画面遷移を減らした効果。StockSun・アイミツ・ショップオーナーサポートは到達不可で未照合。",
+        "url": "https://netshop.impress.co.jp/node/6061",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "A-23",
@@ -508,9 +788,18 @@
       "btob_note": "BtoBでも記事型LP・タイアップ記事・導入事例風コンテンツは対象になりうるため、広告表記を前提に設計する。",
       "caution": "表示の位置・大きさ・色の具体基準は運用基準の原文で確認する。「第三者の体験談風」「編集部が選んだランキング風」は特に危険。",
       "sources": [
-        {"label": "消費者庁", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/11429"},
-        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/e/2023/07/11/45094"}
+        {
+          "label": "消費者庁",
+          "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/11429"
+        },
+        {
+          "label": "Web担当者Forum",
+          "url": "https://webtan.impress.co.jp/e/2023/07/11/45094"
+        }
       ]
     },
     {
@@ -530,11 +819,26 @@
       "btob_note": "BtoBでは「決断」段階を特典・限定ではなく導入支援・トライアル・料金の明確さで担い、同じ段階順でセクションを並べる。",
       "caution": "対応表は元資料筆者による統合。ストーリーが効く心理学的根拠を国内LP文脈で示した資料はなく、A/Bテストで改善し続ける前提。",
       "sources": [
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/5021131/765009"},
-        {"label": "ココナラブログ", "url": "https://coconala.com/blogs/4649977/552381"},
-        {"label": "ダイヤモンド・オンライン", "url": "https://diamond.jp/articles/-/346814"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/14474"},
-        {"label": "ミエルカヒートマップ", "url": "https://mieru-ca.com/heatmap/blog/cv-up-lp/"}
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/5021131/765009"
+        },
+        {
+          "label": "ココナラブログ",
+          "url": "https://coconala.com/blogs/4649977/552381"
+        },
+        {
+          "label": "ダイヤモンド・オンライン",
+          "url": "https://diamond.jp/articles/-/346814"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/14474"
+        },
+        {
+          "label": "ミエルカヒートマップ",
+          "url": "https://mieru-ca.com/heatmap/blog/cv-up-lp/"
+        }
       ]
     },
     {
@@ -552,8 +856,17 @@
       "btob_note": "業種・CV種別を区別しない目安なので、BtoBでは資料請求・問い合わせなどCV定義別に自社実績で基準を作り直す。",
       "caution": "調査方法不明の数値であり、基準値として社外資料に使う前に原典確認が必要。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/article_lp/"}
-      ]
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/article_lp/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "唯一の出典 stock-sun.com が自動アクセスを403で拒否。同数値の一次資料も見つからず。",
+        "url": "https://stock-sun.com/column/article_lp/",
+        "date": "2026-12-02"
+      }
     }
   ],
   "debates": [

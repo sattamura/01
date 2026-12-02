@@ -52,12 +52,13 @@
       "title": "権威性（監修・受賞・資格）",
       "rule": "専門家の監修、資格、公的機関・メディアの評価で「判断を委ねられる相手」であることを示す。監修者は氏名・肩書・顔写真、受賞は主催者・年・部門、掲載は媒体名・掲載日を明記する。",
       "specifics": [
-        "「医師の○%が推奨」等の高評価%表示はNo.1表示報告書（2024）で同じ枠組みの審査対象。回答者の選定（専門家か、商品を知っているか）が問われる",
-        "薬機法66条2項：医師等が効能効果を保証したと誤解されるおそれのある記事は禁止。医薬品等適正広告基準でも医薬関係者の推薦は原則不可（「監修」の表示範囲は要原典確認）"
+        "「医師の○%が推奨」等の高評価%表示はNo.1表示報告書（2024年9月26日）で同じ枠組みの審査対象。回答者の選定（専門家か、商品を知っているか）が問われる【原典確認済み】",
+        "薬機法66条2項：医師等が効能効果を保証したと誤解されるおそれのある記事は禁止。医薬品等適正広告基準でも医薬関係者の推薦は原則不可（「監修」の表示範囲は要原典確認）",
+        "（本文確認）報告書第4は、医師であることを自己申告でしか確認していない、医師の専門分野が商品評価に必要な知見と対応していない、調査会社から根拠のない商品情報を与えられて回答した、のいずれかなら合理的根拠なしとする"
       ],
       "why": "権威者の判断は認知コストを下げる近道（ヒューリスティック）として働く。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでは業界団体・有識者の監修、認証取得、公的機関との取組、受賞を権威として使う。「専門家の○%が推奨」型の%表示は調査方法の妥当性を確保できる場合に限る。",
       "caution": "古い実績を最新のように見せる、主催者が実質的に自社関係者である場合は優良誤認やステマの論点になる。",
@@ -65,7 +66,13 @@
         {"label": "消費者庁 No.1表示に関する実態調査報告書", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_02.pdf"},
         {"label": "compliance-ad.jp", "url": "https://compliance-ad.jp/control/2024/"},
         {"label": "東京都 医薬品等適正広告基準", "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/02koukokukijyun-pdf-1"}
-      ]
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "No.1表示報告書（令和6年9月26日）第4で、高評価％表示（例「医師の90％が推奨」）もNo.1表示と同じ合理的根拠の考え方で判断し、専門家の選定に特に留意すべきと記載を確認。薬機法66条2項・適正広告基準の部分は東京都サイトに接続できず未確認（要原典確認のまま）。",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_02.pdf",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-04",
@@ -117,18 +124,26 @@
       "rule": "先に価値を渡して行動を促す。無料資料・診断・サンプル・特典として実装し、ファネル段階に合わせて心理施策は1〜2個に絞る。",
       "specifics": [
         "認知段階のLPは「無料情報提供」（返報性）、購入段階は「レビュー」（社会的証明）と段階別に絞る運用が推奨",
-        "プレゼント特典は景表法の景品規制の対象。総付景品の上限は取引価額1,000円未満なら200円、1,000円以上なら取引価額の2/10（要原典確認）"
+        "プレゼント特典は景表法の景品規制の対象。総付景品の上限は取引価額1,000円未満なら200円、1,000円以上なら取引価額の2/10【原典確認済み】",
+        "（本文確認）購入の申込み順・来店の先着順で提供する金品も総付景品に当たる（消費者庁 景品規制ページ）"
       ],
       "why": "受けた恩を返さないと不快に感じる社会規範が働く。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBではホワイトペーパー、診断、無料トライアル、無料相談が返報性の核。認知段階のLPは資料DL等の低ハードルCVを主オファーにする。",
       "caution": "「無料」をうたって実際は定期購入の入口になっている設計は特商法の定期購入規制とダークパターンの典型例。",
       "sources": [
         {"label": "koukoku.jp（行動心理学×マーケティング完全ガイド）", "url": "https://www.koukoku.jp/service/suketto/marketer/marketing/"},
-        {"label": "Web担当者Forum（心理学26選）", "url": "https://webtan.impress.co.jp/u/2019/11/18/34584"}
-      ]
+        {"label": "Web担当者Forum（心理学26選）", "url": "https://webtan.impress.co.jp/u/2019/11/18/34584"},
+        {"label": "消費者庁 景品規制の概要", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/premium_regulation"}
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "消費者庁の景品規制ページで総付景品の限度額（1,000円未満は200円、1,000円以上は取引価額の10分の2）を確認。ファネル段階別の運用（koukoku.jp）は接続できず、webtanは403のため未確認。",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/premium_regulation",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-07",
@@ -275,12 +290,13 @@
         "氏名・顔写真・役職・会社名を明記した声は匿名より信憑性が高い（実務ソース）",
         "「顔・属性・具体的変化がわかる声を3件」程度が推奨（件数は経験則）",
         "掲載許諾は書面で取得。ターゲットと同じ属性の人を選び、Before/Afterの状態を書く",
-        "「個人の感想です」「効果を保証するものではありません」は打消しにならない。打消し表示報告書（2017年7月）は効果が出た人の割合等を明瞭に示すべきとする（詳細文言は要原典確認）",
-        "体験談は景表法上の合理的根拠にならず、効果の主張には別途客観的な実証資料が必要"
+        "「個人の感想です」「効果を保証するものではありません」は打消しにならない。打消し表示報告書（2017年7月14日公表）は、調査の被験者数とその属性、体験談と同じ効果が得られた人の割合、得られなかった人の割合等を明瞭に表示すべきとする【原典確認済み】",
+        "体験談は景表法上の合理的根拠にならず、効果の主張には別途客観的な実証資料が必要",
+        "（本文確認）食事療法・運動療法の併用が必要な場合や、特定条件の人（例：BMI25以上）にしか効果がない場合は、その旨を明瞭に表示する必要がある"
       ],
       "why": "類似性による社会的証明とウィンザー効果。写真付き情報は信憑性が高く評価されやすい。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでは導入事例（会社名・担当者役職・顔写真・課題→施策→定量成果）が最重要の信頼コンテンツ。同業種・同規模の事例を選び、成果数値には測定条件を付す。",
       "caution": "謝礼付き・事業者作文の声で明示がないものはステマの論点。医療機関の治療効果体験談は禁止、医薬品・化粧品の承認範囲外効能の暗示は薬機法違反（BtoC業種）。",
@@ -288,8 +304,15 @@
         {"label": "KWM（信用・信頼コンテンツ）", "url": "https://www.kwm.co.jp/blog/lp-trust-contents/"},
         {"label": "ココナラ", "url": "https://coconala.com/blogs/3851/757482"},
         {"label": "contentsquare（推薦文ガイド）", "url": "https://contentsquare.com/ja-ja/blog/testimonials-guide/"},
-        {"label": "seahawkmedia（推薦ページデザイン）", "url": "https://seahawkmedia.com/ja/"}
-      ]
+        {"label": "seahawkmedia（推薦ページデザイン）", "url": "https://seahawkmedia.com/ja/"},
+        {"label": "消費者庁 打消し表示の留意点（実態調査報告書のまとめ）", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180607_0004.pdf"}
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "消費者庁「打消し表示に関する表示方法及び表示内容に関する留意点」第4で、「個人の感想です」等に気付いても「大体の人に効果がある」という認識はほとんど変わらないこと、被験者数・属性・効果が得られた／得られなかった割合を明瞭に表示すべきことを確認。KWM・ココナラで掲載許可の取得、実名・顔写真が匿名より信頼されることを確認（3件は記載なし、経験則のまま）。",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180607_0004.pdf",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-15",
@@ -312,7 +335,12 @@
         {"label": "国民生活センター 美容医療広告", "url": "https://www.kokusen.go.jp/news/data/n-20180524_1.html"},
         {"label": "神戸市 医療広告規制事例解説", "url": "https://www.city.kobe.lg.jp/documents/60037/iryoukoukokukiseinojireikaisetushodai5ban.pdf"},
         {"label": "京都府 化粧品広告資料", "url": "https://www.pref.kyoto.jp/yakumu/documents/1201507857850.pdf"}
-      ]
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "出典の厚労省（www.mhlw.go.jp）・国民生活センター・神戸市・京都府はこの環境のネットワーク許可外でDNS解決できず、本文を読めなかった。",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-16",
@@ -382,18 +410,26 @@
       "rule": "保証で購入の心理的ハードルを下げる。条件（期間、開封の有無、定期回数の縛り、申請手順）があれば強調表示の近くに明瞭に表示する。",
       "specifics": [
         "条件が実質的に満たせない設計は有利誤認となりうる",
-        "通販では返品特約（返品の可否・条件）の表示が特商法で必要（要原典確認）"
+        "通販では返品特約（返品の可否・条件）の表示が特商法で必要（15条の3。施行規則で「見やすい箇所に明瞭に判読できるよう」表示）【原典確認済み】",
+        "（本文確認）返品特約は広告だけでなく最終確認画面の各商品の説明箇所にも表示する。極めて小さな文字や認識しづらい箇所への表示は不可（返品特約ガイドライン）"
       ],
       "why": "損失回避の裏返しで「損しない」保証が知覚リスクを下げる。",
       "evidence": "heuristic",
-      "verify": true,
+      "verify": false,
       "btob": "adapt",
       "btob_note": "BtoBでは全額返金より、無料トライアル・最低契約期間なし・解約自由・導入成果保証などに読み替える。条件はCTA近くに明記する。",
       "caution": "効果の国内定量データはない。国民生活センターには「いつでも解約可能」表示が実際は条件付きだった相談事例がある。",
       "sources": [
         {"label": "国民生活センター 特商法改正（最終確認画面）", "url": "https://www.kokusen.go.jp/news/data/n-20220609_1.html"},
-        {"label": "消費者庁 実態調査報告書一覧（打消し表示）", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey"}
-      ]
+        {"label": "消費者庁 実態調査報告書一覧（打消し表示）", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey"},
+        {"label": "消費者庁 通信販売における返品特約の表示についてのガイドライン", "url": "https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf"}
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "消費者庁「通信販売における返品特約の表示についてのガイドライン」で、15条の3により返品特約を広告に表示する必要があり、施行規則で見やすく明瞭な表示が求められることを確認。国民生活センターはネットワーク許可外で未読。",
+        "url": "https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-20",
@@ -423,14 +459,15 @@
       "title": "景表法 優良誤認・有利誤認",
       "rule": "品質を著しく優良と示す表示（5条1号）、価格・取引条件を著しく有利と示す表示（5条2号）は禁止。故意・過失がなくても措置命令の対象。",
       "specifics": [
-        "課徴金は対象売上の3%。2024年改正で繰り返し違反に加算（1.5倍、加算率は要原典確認）",
+        "課徴金は対象売上の3%。2024年改正で、違反行為から遡り10年以内に課徴金納付命令を受けた事業者は1.5倍（4.5%）に加算（8条5項・6項）【原典確認済み】",
         "2024年10月1日施行：故意の優良誤認・有利誤認に直罰（100万円以下の罰金、48条）、法人に両罰規定、確約手続導入",
-        "措置命令件数：2024年26件、2025年13件、2026年は9月30日時点で7件",
-        "不実証広告規制（7条2項）：期限内（通常15日、要原典確認）に合理的根拠が出なければ優良誤認とみなす。要件は①客観的に実証された内容、②表示内容と実証内容の適切な対応"
+        "国の措置命令件数：2024年度26件、2025年度13件、2026年度は8月31日時点で6件【原典確認済み】",
+        "不実証広告規制（7条2項）：期限内（資料提出を求めた日から原則15日後、正当な事由があれば延長可）に合理的根拠が出なければ優良誤認とみなす（課徴金では推定、8条3項）。要件は①客観的に実証された内容、②表示内容と実証内容の適切な対応【原典確認済み】",
+        "（本文確認）確約計画の認定件数は2024年度1件、2025年度8件（消費者庁 景表法運用状況、2026年8月31日現在）"
       ],
       "why": "一般消費者の自主的・合理的な選択を守るため。",
       "evidence": "law",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoB LPでも一般消費者が閲覧しうる表示は対象として扱う（読み替え判断）。工数削減率・CV改善率などの効果数値は実証資料と対応させて掲載する。",
       "caution": "措置命令件数の減少は確約手続での処理増の可能性があり、規制緩和と解釈するのは早計。",
@@ -439,8 +476,17 @@
         {"label": "消費者庁 不実証広告規制", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/misleading_representation/not_demonstrated_ad"},
         {"label": "不実証広告ガイドライン（日本法令外国語訳DB）", "url": "https://www.japaneselawtranslation.go.jp/ja/notices/view/123"},
         {"label": "消費者庁 景表法運用状況", "url": "https://www.caa.go.jp/notice/assets/information_other_260930_01.pdf"},
-        {"label": "Moneyizm", "url": "https://www.all-senmonka.jp/moneyizm/management/80296"}
-      ]
+        {"label": "Moneyizm", "url": "https://www.all-senmonka.jp/moneyizm/management/80296"},
+        {"label": "消費者庁 令和5年改正景品表示法（概要）", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/assets/representation_cms216_241001_01.pdf"},
+        {"label": "消費者庁 不実証広告ガイドライン", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/100121premiums_34.pdf"},
+        {"label": "消費者庁 改正景表法 新旧対照表", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/assets/representation_cms216_240418_08.pdf"}
+      ],
+      "check": {
+        "status": "corrected",
+        "note": "旧値「措置命令 2024年26件、2025年13件、2026年は9月30日時点で7件」→運用状況資料は年度集計で「令和8年8月31日現在」、2026年度は6件。1.5倍加算（3%→4.5%）、48条の直罰100万円以下、49条の両罰、15日の提出期限は改正概要・新旧対照表・不実証広告ガイドラインで確認。",
+        "url": "https://www.caa.go.jp/notice/assets/information_other_260930_01.pdf",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-22",
@@ -527,21 +573,28 @@
       "title": "二重価格表示の要件",
       "rule": "比較対照価格は「最近相当期間にわたって販売されていた価格」に限る。将来価格やメーカー希望小売価格との比較は実在・確実な予定が必要。",
       "specifics": [
-        "目安：直近8週間の過半で販売実績、その期間が通算2週間以上、最後の販売から2週間以内（2週間要件は要原典確認）",
+        "目安：セール開始から遡る8週間（販売期間が8週間未満ならその期間）の過半で販売実績があり、かつ、その価格での販売が通算2週間以上で、最後の販売日から2週間以上たっていないこと【原典確認済み】",
         "将来の販売価格（「セール後は○円」）を比較対照にするには、その価格で実際に販売する確実な予定が必要。実績が伴わなければ有利誤認",
         "メーカー希望小売価格との比較は実在する希望価格に限る"
       ],
       "why": "アンカリング効果が強いぶん、架空の比較価格は有利誤認に直結する。",
       "evidence": "law",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBの「通常価格→キャンペーン価格」「初期費用○円→0円」「定価→特別価格」表示にも適用されると扱う。通常価格の販売実績を記録しておく。",
       "caution": "セール価格の比較では二重価格の落とし穴が多い（ジャパネットたかたの事例）。",
       "sources": [
         {"label": "消費者庁 二重価格表示", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price"},
         {"label": "ECのミカタ（二重価格方針案）", "url": "https://ecnomikata.com/ecnews/27947/"},
-        {"label": "commercepick（二重価格）", "url": "https://www.commercepick.com/?p=73279"}
-      ]
+        {"label": "commercepick（二重価格）", "url": "https://www.commercepick.com/?p=73279"},
+        {"label": "消費者庁 価格表示ガイドライン", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/100121premiums_35.pdf"}
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "価格表示ガイドライン第4の2(1)ア(ウ)で8週間・過半・通算2週間・最後の販売から2週間の基準を確認。二重価格ページで将来価格・希望小売価格の考え方も確認。",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/100121premiums_35.pdf",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-26",
@@ -567,7 +620,12 @@
         {"label": "東京都 医薬品等適正広告基準", "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/kijyun_2"},
         {"label": "京都府 化粧品広告資料", "url": "https://www.pref.kyoto.jp/yakumu/documents/1201507857850.pdf"},
         {"label": "厚労科研 適正広告基準改定", "url": "https://mhlw-grants.niph.go.jp/system/files/2018/183041/201824001A_upload/201824001A0006.pdf"}
-      ]
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "出典の東京都（hokeniryo.metro.tokyo.lg.jp）・京都府・厚労科研はこの環境のネットワーク許可外で接続できず、本文を読めなかった。",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-27",
@@ -613,7 +671,12 @@
         {"label": "厚労省 医療広告 事例解説書", "url": "https://www.mhlw.go.jp/content/001439423.pdf"},
         {"label": "国民生活センター 美容医療広告", "url": "https://www.kokusen.go.jp/news/data/n-20180524_1.html"},
         {"label": "神戸市 医療広告規制事例解説", "url": "https://www.city.kobe.lg.jp/documents/60037/iryoukoukokukiseinojireikaisetushodai5ban.pdf"}
-      ]
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "出典の厚労省（www.mhlw.go.jp）・国民生活センター・神戸市はこの環境のネットワーク許可外でDNS解決できず、本文を読めなかった。",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-29",
@@ -623,13 +686,14 @@
       "specifics": [
         "表示事項：分量、販売価格・対価、支払の時期・方法、引渡・提供時期、申込期間（期限がある場合）、申込みの撤回・解除（定期購入なら各回の分量・金額、支払総額、契約期間、解約条件）",
         "定期購入なのに「お試し」「トライアル」だけを強調する等の誤認表示は禁止",
-        "誤認して申し込んだ消費者に取消権。罰則は3年以下の懲役または300万円以下の罰金、法人1億円以下（罰則の数値は要原典確認）",
+        "誤認して申し込んだ消費者に取消権（15条の4）。12条の6第1項違反（表示しない・不実の表示）の罰則は3年以下の懲役（2025年6月以降は拘禁刑）または300万円以下の罰金・併科（70条）、法人は1億円以下の罰金（74条）【原典確認済み】",
         "消費者庁「通信販売の申込み段階における表示についてのガイドライン」あり",
-        "初回価格だけを大きく出して支払総額を見えにくくする設計は違法リスクが高い"
+        "初回価格だけを大きく出して支払総額を見えにくくする設計は違法リスクが高い",
+        "（本文確認）定期購入では各回の分量・代金に加えて引渡し回数と支払総額を表示する。5か月分の契約で1か月分の分量だけを示すのは分量の不表示（申込み段階ガイドライン）"
       ],
       "why": "定期購入トラブルを防ぎ、申込み内容を確定前に確認させるため。",
       "evidence": "law",
-      "verify": true,
+      "verify": false,
       "btob": "b2c",
       "btob_note": "消費者向け通販・定期購入の規制で、BtoB LPでは参考のみ。ただし確定前に料金・契約期間・解約条件を集約表示する考え方は、BtoB SaaSのオンライン申込フォームでも信頼形成に有効な読み替えとして使える。",
       "caution": "期間限定販売は最終確認画面に販売期間の表示が必要で、緊急性訴求と連動する。",
@@ -638,8 +702,16 @@
         {"label": "ネットショップ担当者フォーラム（特商法）", "url": "https://netshop.impress.co.jp/node/9583"},
         {"label": "Web担当者Forum（特商法）", "url": "https://webtan.impress.co.jp/n/2022/05/10/42652"},
         {"label": "A8.net 特商法改正資料", "url": "https://support.a8.net/ec/doc/tokushoho_202206.pdf"},
-        {"label": "埼玉県 定期購入啓発", "url": "https://www.pref.saitama.lg.jp/documents/221387/tool03_teikikonyu.pdf"}
-      ]
+        {"label": "埼玉県 定期購入啓発", "url": "https://www.pref.saitama.lg.jp/documents/221387/tool03_teikikonyu.pdf"},
+        {"label": "消費者庁 特商法改正 新旧対照条文", "url": "https://www.caa.go.jp/policies/policy/consumer_transaction/amendment/2021/assets/consumer_transaction_cms202_210616_04.pdf"},
+        {"label": "消費者庁 通信販売の申込み段階における表示についてのガイドライン", "url": "https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_2401119_03.pdf"}
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "消費者庁の新旧対照条文で70条2号（3年以下の懲役又は300万円以下の罰金、併科可）と74条（法人1億円以下）、15条の4の取消権を確認。申込み段階ガイドラインで表示事項と「お試し」強調の問題を確認。国民生活センターは許可外で未読。",
+        "url": "https://www.caa.go.jp/policies/policy/consumer_transaction/amendment/2021/assets/consumer_transaction_cms202_210616_04.pdf",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "D-30",
@@ -647,15 +719,16 @@
       "title": "ダークパターンの回避",
       "rule": "消費者を欺く・意思決定を不当に誘導するUIは使わない。日本に包括的な単独法はないが、景表法・特商法・消費者契約法で個別に対処され、消費者庁が実態調査を続けている。",
       "specifics": [
-        "消費者庁は2024年5〜9月に国内主要ECサイトを調査し2025年に公表。最多は「事前選択」（チェック済みオプション等）、複数手法の組み合わせも多い（「102サイト」「28小分類」は要原典確認）",
+        "消費者庁（国際消費者政策研究センター）は、消費生活相談情報と売上高から選んだ計102サイトを2024年5〜9月中心に調査し、2025年3月付で公表。最多は「事前選択」（75サイト）、次いで「偽りの階層表示」（69サイト）、「お客様の声」「強制登録」。複数分類の組み合わせも多い。2026年6月の意識調査はこの類型を基に28種類のダークパターンを使った【原典確認済み】",
         "分類に「社会的証明」（アクティビティメッセージ、お客様の声、No.1・高満足度）と「緊急性」（在庫わずか、カウントダウン・期間限定）を含む",
         "「○人が閲覧中」「○分前に購入されました」等のアクティビティ通知は社会的証明型。虚偽なら景表法・特商法上のリスク",
         "2026年の消費者庁資料は契約・解約両フェーズで心理的誘導（契約促進、解約妨害）を確認",
-        "要注意のCVR施策：カウントダウン、残り在庫、購入通知、事前チェックのオプション、断りを恥じらわせる文言（confirmshaming）"
+        "要注意のCVR施策：カウントダウン、残り在庫、購入通知、事前チェックのオプション、断りを恥じらわせる文言（confirmshaming）",
+        "（本文確認）2026年6月公表の意識調査では、28種類のいずれかを見たことがある人は76.2%、過去12か月に経験した人は37.5%（1,200人）"
       ],
       "why": "定番のCVR施策が規制当局から「ダークパターン候補」とみなされている。",
       "evidence": "law",
-      "verify": true,
+      "verify": false,
       "btob": "adapt",
       "btob_note": "BtoBではフォームのメルマガ・営業連絡同意の事前チェック、資料DL後の断り文言、無料トライアルの自動有料移行や解約導線に読み替えて点検する。",
       "caution": "事実に基づく在庫表示・期限表示そのものは違法ではなく、問題は虚偽と誤認させる見せ方。",
@@ -664,8 +737,15 @@
         {"label": "消費者庁 ダークパターン調査資料", "url": "https://www.caa.go.jp/policies/future/icprc/research_002/assets/caa_futurer_cms201_260618_02.pdf"},
         {"label": "commercepick（ダークパターン）", "url": "https://www.commercepick.com/?p=64172"},
         {"label": "ScanNetSecurity（ダークパターン）", "url": "https://scan.netsecurity.ne.jp/article/2025/04/14/52666.html"},
-        {"label": "消費者委員会 デジタル技術ワーキング資料", "url": "https://www.cao.go.jp/consumer/kabusoshiki/digital_technology/doc/006_240820_shiryou1.pdf"}
-      ]
+        {"label": "消費者委員会 デジタル技術ワーキング資料", "url": "https://www.cao.go.jp/consumer/kabusoshiki/digital_technology/doc/006_240820_shiryou1.pdf"},
+        {"label": "消費者庁 いわゆる「ダークパターン」に関する取引の実態調査（RDP）", "url": "https://www.caa.go.jp/policies/future/icprc/research_010/assets/caa_futurer101_0407_01.pdf"}
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "2025年3月付RDPで102サイト・2024年5〜9月中心・事前選択最多（75サイト）・組み合わせの多さを確認。2026年6月の意識調査概要で28種類（社会的証明：アクティビティメッセージ、お客様の声、No.1表示/高満足度、緊急性：在庫わずか、カウントダウンタイマー/期間限定）と契約・解約両フェーズの検証を確認。RDPは研究者個人の見解で消費者庁の公式見解ではない。",
+        "url": "https://www.caa.go.jp/policies/future/icprc/research_010/assets/caa_futurer101_0407_01.pdf",
+        "date": "2026-12-02"
+      }
     }
   ],
   "debates": [

@@ -19,12 +19,30 @@
       "btob_note": "BtoBは「問い合わせ」「資料請求」「無料DL」などCV定義ごとに分けて自社基準を持つ。外部ベンチマークならBtoB問い合わせ1〜2%（母数非公開）やUnbounceのSaaS 3.8%を参考値にとどめる。",
       "caution": "国内の目安は母数非公開の経験則。Unbounceの値はUnbounceで作られたLPに偏っており、Meltwaterの業界別表は元データの出所が確認できなかった。",
       "sources": [
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/15417/"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/cvr-benchmark-improvement-10/"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-listingad/"},
-        {"label": "Unbounce", "url": "https://unbounce.com/conversion-benchmark-report/"},
-        {"label": "Unbounce", "url": "https://unbounce.com/industry/methodology/"},
-        {"label": "Meltwater", "url": "https://www.meltwater.com/jp/blog/cvr"}
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/15417/"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/cvr-benchmark-improvement-10/"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-listingad/"
+        },
+        {
+          "label": "Unbounce",
+          "url": "https://unbounce.com/conversion-benchmark-report/"
+        },
+        {
+          "label": "Unbounce",
+          "url": "https://unbounce.com/industry/methodology/"
+        },
+        {
+          "label": "Meltwater",
+          "url": "https://www.meltwater.com/jp/blog/cvr"
+        }
       ]
     },
     {
@@ -44,10 +62,22 @@
       "btob_note": "NN/gの数値は一般Webページ対象なので、PC閲覧が中心のBtoB LPにはむしろ当てはめやすい。FVと2画面目までに課題・解決策・CTAを収める。",
       "caution": "広告流入の縦長スマホLPに限った数値ではない。スマホの記事LPではFVの役割が「離脱させずにスクロールさせる」ことになる。",
       "sources": [
-        {"label": "NN/g", "url": "https://www.nngroup.com/articles/scrolling-and-attention/"},
-        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/firstview/"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-first-view/"},
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"}
+        {
+          "label": "NN/g",
+          "url": "https://www.nngroup.com/articles/scrolling-and-attention/"
+        },
+        {
+          "label": "KWM",
+          "url": "https://www.kwm.co.jp/blog/firstview/"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-first-view/"
+        },
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17284/"
+        }
       ]
     },
     {
@@ -65,9 +95,18 @@
       "btob": "core",
       "btob_note": "BtoBでも社内説明や提案資料で俗説の数値を使わず、自社LPのスクロール到達率で議論する。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-first-view/"},
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"},
-        {"label": "NN/g", "url": "https://www.nngroup.com/articles/scrolling-and-attention/"}
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-first-view/"
+        },
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17284/"
+        },
+        {
+          "label": "NN/g",
+          "url": "https://www.nngroup.com/articles/scrolling-and-attention/"
+        }
       ]
     },
     {
@@ -76,24 +115,50 @@
       "title": "フォーム離脱率は業種別・定義を揃えて比較",
       "rule": "フォーム到達者の相当数が完了しないが、離脱率は業種と入力負荷で大きく違う。全業種平均ではなく同業種・同じ分母定義で比べる。",
       "specifics": [
-        "ショーケース（Form Assist、累計6,000件超の改善実績、2026年8月公表）: 業種別離脱率は約20〜70%（最大70%）。入力項目数・審査の有無が影響し、金融・保険など入力負荷の高いフォームほど高い（要原典確認）",
+        "ショーケース（Form Assist、累計6,000件超の改善実績、2026年8月6日公表）: 業種別離脱率は約20〜70%（最大70%）。入力項目数・審査の有無が影響し、金融・保険など入力負荷の高いフォームほど高い（原典確認済み）",
         "Baymard（2024）: 決済フローの平均は5.1ステップ・11.3項目（2019年12.7→2021年11.8→減少傾向）",
-        "Baymard: 「決済が長い・複雑」を理由に17%が離脱経験あり。カート放棄率の平均は70.19%",
-        "EFOツールは「直帰（触れずに離脱）」「準直帰（触れたが未入力）」「途中離脱」を分けて計測する"
+        "Baymard: 「決済が長い・複雑」を理由に17%が離脱経験あり。カート放棄率の平均は70.22%（2006〜2025年公表の50調査の単純平均）",
+        "EFOツールは「直帰（触れずに離脱）」「準直帰（触れたが未入力）」「途中離脱」を分けて計測する",
+        "（本文確認）ショーケースの業種別年間平均離脱率の目安: 生命保険（資料請求）約70%、消費者金融約45%、銀行ローン約35%、クレジットカード約25%、証券約20%。離脱率＝（到達数−完了数）÷到達数"
       ],
       "why": "入力は「労力×不安（個人情報）」のコストで、確定直前に負荷が最大になる。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBの問い合わせ・資料請求フォームも、直帰・準直帰・途中離脱を分けて計測し、自社の過去値と比較する。Baymardの値はEC決済フローなので参考にとどめる。",
       "caution": "「離脱率」の分母（フォーム到達者か入力開始者か）が出典ごとに違う。ショーケース・Baymardともにベンダーの自社データ。",
       "sources": [
-        {"label": "ショーケース（PR TIMES）", "url": "https://prtimes.jp/main/html/rd/p/000000569.000003483.html"},
-        {"label": "ショーケース", "url": "https://efo.showcase-tv.com/column/efo/abandonment-rate"},
-        {"label": "お名前.com", "url": "https://www.onamae.com/business/article/45263/"},
-        {"label": "Baymard", "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"},
-        {"label": "Baymard", "url": "https://baymard.com/learn/reduce-cart-abandonment"}
-      ]
+        {
+          "label": "ショーケース（PR TIMES）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000569.000003483.html"
+        },
+        {
+          "label": "ショーケース",
+          "url": "https://efo.showcase-tv.com/column/efo/abandonment-rate"
+        },
+        {
+          "label": "お名前.com",
+          "url": "https://www.onamae.com/business/article/45263/"
+        },
+        {
+          "label": "Baymard",
+          "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"
+        },
+        {
+          "label": "Baymard",
+          "url": "https://baymard.com/learn/reduce-cart-abandonment"
+        },
+        {
+          "label": "Baymard（カート放棄率）",
+          "url": "https://baymard.com/lists/cart-abandonment-rate"
+        }
+      ],
+      "check": {
+        "status": "corrected",
+        "note": "ショーケースの約20〜70%・6,000件超、Baymardの5.1ステップ・11.3項目（2019年12.7→2021年11.8）・17%を確認。カート放棄率は旧値70.19%→現行ページで70.22%（50調査平均）に更新されていた。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000569.000003483.html",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "E-05",
@@ -110,8 +175,14 @@
       "btob": "core",
       "btob_note": "BtoBフォームの目標値は俗説の平均ではなく、自社の計測値や同業種データで設定する。",
       "sources": [
-        {"label": "ショーケース", "url": "https://efo.showcase-tv.com/column/efo/abandonment-rate"},
-        {"label": "お名前.com", "url": "https://www.onamae.com/business/article/45263/"}
+        {
+          "label": "ショーケース",
+          "url": "https://efo.showcase-tv.com/column/efo/abandonment-rate"
+        },
+        {
+          "label": "お名前.com",
+          "url": "https://www.onamae.com/business/article/45263/"
+        }
       ]
     },
     {
@@ -122,22 +193,48 @@
       "specifics": [
         "EFOの打ち手の確度は「項目を減らす」→「入力を代行する」→「エラーをその場で示す」の順（国内複数ソースの定説）",
         "Baymard: 「ステップ数より項目数のほうがユーザビリティに大きく影響する」",
-        "Expedia: 任意項目「会社名」1つを削除して年1,200万ドルの利益改善（同社VPの発言、二次報道）",
-        "国内記事で「15項目→5項目で完了率約160%向上」と引用されるが、元研究は確認できず（要原典確認）"
+        "Expedia: 任意項目「会社名」1つを削除して年1,200万ドルの利益改善（同社VPの発言、二次報道。The Mary Sue・ZDNetとも到達不可で未照合）",
+        "国内記事で「15項目→5項目で完了率約160%向上」と引用されるが、元研究は確認できず（要原典確認）",
+        "（本文確認）WACUL（2019年、BtoBの資料請求・無料トライアルフォーム）: 入力項目数と通過率の相関係数−0.757、1項目減るごとに通過率約2ポイント向上。21件の通過率は平均20.37%・最大34.40%。必須でない項目はフォーム完了後のアンケートやインサイドセールスで取得（完了後アンケート回答率約6割）"
       ],
       "why": "入力の手間と個人情報を渡す不安の両方が減る。見た目の負荷も小さく、入力を始めやすい。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでも原則は同じだが、営業部門の要望で項目が増えがちなので、各項目が商談に本当に必要かを棚卸しする。削減の判断はE-07の商談化率と合わせて行う。",
       "caution": "紛らわしい項目（Expediaの「会社名」）は任意であっても誤入力やエラーの原因になる。",
       "sources": [
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"},
-        {"label": "ミエルカ", "url": "https://mieru-ca.com/heatmap/blog/efo-cvr-improve/"},
-        {"label": "Baymard", "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"},
-        {"label": "The Mary Sue", "url": "https://themarysue.com/expedia-12-million-field-delete"},
-        {"label": "jinrai", "url": "https://jinrai.co.jp/blog/contact-form-improvement/"}
-      ]
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17288/"
+        },
+        {
+          "label": "ミエルカ",
+          "url": "https://mieru-ca.com/heatmap/blog/efo-cvr-improve/"
+        },
+        {
+          "label": "Baymard",
+          "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"
+        },
+        {
+          "label": "The Mary Sue",
+          "url": "https://themarysue.com/expedia-12-million-field-delete"
+        },
+        {
+          "label": "jinrai",
+          "url": "https://jinrai.co.jp/blog/contact-form-improvement/"
+        },
+        {
+          "label": "MarkeZine（WACUL BtoBフォーム調査）",
+          "url": "https://markezine.jp/news/detail/31320"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "Baymard本文で「ステップ数より項目数のほうがユーザビリティに大きく影響」「多くのサイトは8項目で足りる」を確認。ミエルカも不要項目削除を施策に挙げる。一創は403、Expedia・jinraiは到達不可で、「15→5項目で約160%」は一次研究未特定のまま。",
+        "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "E-07",
@@ -155,8 +252,14 @@
       "btob": "core",
       "btob_note": "BtoB固有の論点。フォームのABテストでは評価指標に商談化率・受注率を含め、営業部門とKPIを合意してから項目を決める。",
       "sources": [
-        {"label": "jinrai", "url": "https://jinrai.co.jp/blog/contact-form-improvement/"},
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"}
+        {
+          "label": "jinrai",
+          "url": "https://jinrai.co.jp/blog/contact-form-improvement/"
+        },
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17288/"
+        }
       ]
     },
     {
@@ -176,9 +279,18 @@
       "btob_note": "BtoBでは会社名・氏名・メール・電話など営業に必要な項目を必須の上限とし、その他は削除か「任意」を明示。電話番号を任意にするかは架電型営業かどうかで決める。",
       "caution": "電話番号を任意にするとCVは増えても、架電型の営業では接続率が下がる。",
       "sources": [
-        {"label": "jinrai", "url": "https://jinrai.co.jp/blog/contact-form-improvement/"},
-        {"label": "sienca", "url": "https://sienca.jp/blog/cro/efo-tool"},
-        {"label": "ITreview（EFO CUBE）", "url": "https://www.itreview.jp/products/efo-cube/profile"}
+        {
+          "label": "jinrai",
+          "url": "https://jinrai.co.jp/blog/contact-form-improvement/"
+        },
+        {
+          "label": "sienca",
+          "url": "https://sienca.jp/blog/cro/efo-tool"
+        },
+        {
+          "label": "ITreview（EFO CUBE）",
+          "url": "https://www.itreview.jp/products/efo-cube/profile"
+        }
       ]
     },
     {
@@ -187,23 +299,41 @@
       "title": "入力補助で入力をシステムに代行",
       "rule": "住所自動入力・autocomplete・キーボード切替・全半角自動変換で入力を代行させる。項目削減の次に効く。",
       "specifics": [
-        "住所補助でCVR約16.8%改善の事例（ショーケース、要原典確認）",
-        "autofill利用で「フォーム入力が最大30%速くなる」（Googleの発言とされ、Cloud Four 2016経由の二次引用）",
+        "住所などのオートコンプリートでCVR約16.8%改善（ショーケース、Form Assistの自社データ、原典確認済み）",
+        "autofill利用で「フォーム入力が最大30%速くなる」（Googleの発言とされ、Cloud Four 2016経由の二次引用。Cloud Four・Google Developersとも到達不可で未照合）",
         "web.dev: autocomplete=\"email\"、new-password/current-password等の適切な値を指定するとブラウザが最適な候補を出せる",
         "国内の定番: 郵便番号→住所補完、type=\"tel\"/inputmodeで数字キーボード切替、全角/半角の自動変換、ふりがな自動入力"
       ],
       "why": "打鍵数が減り、入力の誤りも減る。スマホでは特に効果が大きい。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "PCでもブラウザのautofillが効くため、autocomplete属性（organization、email、tel等）の指定はBtoBフォームでもそのまま有効。郵便番号補完は事業所の住所に対応しているか確認する。",
       "caution": "autocomplete=\"off\"のまま放置しているフォームが多い。郵便番号補完は事業所番号や大口番号への対応を確認する。",
       "sources": [
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"},
-        {"label": "web.dev", "url": "https://web.dev/learn/forms/autofill"},
-        {"label": "Cloud Four", "url": "https://cloudfour.com/thinks/autofill-what-web-devs-should-know-but-dont/"},
-        {"label": "ASPIC（Gyro-n EFO）", "url": "https://www.aspicjapan.org/asu/service/16749"}
-      ]
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17288/"
+        },
+        {
+          "label": "web.dev",
+          "url": "https://web.dev/learn/forms/autofill"
+        },
+        {
+          "label": "Cloud Four",
+          "url": "https://cloudfour.com/thinks/autofill-what-web-devs-should-know-but-dont/"
+        },
+        {
+          "label": "ASPIC（Gyro-n EFO）",
+          "url": "https://www.aspicjapan.org/asu/service/16749"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "PR TIMESとショーケースのコラムで住所等オートコンプリートによるCVR約16.8%改善を、web.devでautocomplete=\"email\"・new-password・current-passwordの記述を確認。30%の数値は未照合。",
+        "url": "https://efo.showcase-tv.com/column/efo/abandonment-rate",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "E-10",
@@ -222,9 +352,18 @@
       "btob_note": "BtoBフォームにもそのまま適用。会社メールアドレスや電話番号の形式チェックはblur時に行い、エラー文はその項目の近くに出す。",
       "caution": "入力途中（打っている最中）にエラーを出すのは逆効果。",
       "sources": [
-        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/n/2018/10/29/30837"},
-        {"label": "ASPIC（Gyro-n EFO）", "url": "https://www.aspicjapan.org/asu/service/16749"},
-        {"label": "マネーフォワード Admina", "url": "https://admina.moneyforward.com/jp/database/gyro-n-efo"}
+        {
+          "label": "Web担当者Forum",
+          "url": "https://webtan.impress.co.jp/n/2018/10/29/30837"
+        },
+        {
+          "label": "ASPIC（Gyro-n EFO）",
+          "url": "https://www.aspicjapan.org/asu/service/16749"
+        },
+        {
+          "label": "マネーフォワード Admina",
+          "url": "https://admina.moneyforward.com/jp/database/gyro-n-efo"
+        }
       ]
     },
     {
@@ -244,8 +383,14 @@
       "btob_note": "BtoBで項目が多い（デモ申込・見積など）場合、1ステップ目に答えやすい質問（課題や検討状況の選択）、2ステップ目に連絡先を置く形に読み替えられる。項目が少ない資料請求は1画面のままにする。",
       "caution": "分割しても総項目数が同じなら本質的な負荷は変わらない。進捗バーなしの分割はゴールが見えず逆効果になることがある。",
       "sources": [
-        {"label": "HubSpot", "url": "https://blog.hubspot.com/marketing/multi-step-forms"},
-        {"label": "Baymard", "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"}
+        {
+          "label": "HubSpot",
+          "url": "https://blog.hubspot.com/marketing/multi-step-forms"
+        },
+        {
+          "label": "Baymard",
+          "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"
+        }
       ]
     },
     {
@@ -265,10 +410,22 @@
       "btob_note": "元資料でもBtoBや比較検討型商材での効果は不明とされる。PCで項目全体を見渡したいBtoBの意思決定者には、通常フォームを基本にし、使う場合はA/Bで検証する。",
       "caution": "項目が全部見えず「あと何問か」が分からないため、項目が多いとかえって離脱しやすい。",
       "sources": [
-        {"label": "起業ログ（BOTCHAN EFO）", "url": "https://kigyolog.com/tool.php?id=2011"},
-        {"label": "CommChat", "url": "https://docs.channel.io/commchat-help/ja/articles/CommChat%E6%B4%BB%E7%94%A8%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E9%9B%86-d68ec85f"},
-        {"label": "mustang", "url": "https://mustang.vc/blog/2026/02/25/"},
-        {"label": "BOTCHAN", "url": "https://botchan.chat/wp-content/uploads/2020/11/botchan_cvrchecklist.pdf"}
+        {
+          "label": "起業ログ（BOTCHAN EFO）",
+          "url": "https://kigyolog.com/tool.php?id=2011"
+        },
+        {
+          "label": "CommChat",
+          "url": "https://docs.channel.io/commchat-help/ja/articles/CommChat%E6%B4%BB%E7%94%A8%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E9%9B%86-d68ec85f"
+        },
+        {
+          "label": "mustang",
+          "url": "https://mustang.vc/blog/2026/02/25/"
+        },
+        {
+          "label": "BOTCHAN",
+          "url": "https://botchan.chat/wp-content/uploads/2020/11/botchan_cvrchecklist.pdf"
+        }
       ]
     },
     {
@@ -287,9 +444,18 @@
       "btob_note": "BtoBでは資料DLなど項目が少ないフォームをLP内（PCならFV右側やページ末尾）に埋め込む形に読み替えられる。切替の効果はA/Bで単独に測る。",
       "caution": "どこまで入力したかの計測が別ページ型より難しくなるので、EFOツールやイベント計測を整える。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-form/"},
-        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/49050"},
-        {"label": "ASPIC", "url": "https://www.aspicjapan.org/asu/article/39814"}
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-form/"
+        },
+        {
+          "label": "MarkeZine",
+          "url": "https://markezine.jp/article/detail/49050"
+        },
+        {
+          "label": "ASPIC",
+          "url": "https://www.aspicjapan.org/asu/article/39814"
+        }
       ]
     },
     {
@@ -309,9 +475,18 @@
       "btob_note": "BtoB・PCで使うなら、クーポンではなく資料やチェックリスト等の代替オファーを、1訪問1回まで・訪問直後は出さない条件で提示する。「戻る」の乗っ取りはしない。",
       "caution": "「戻る」ボタンを乗っ取る実装はブラウザの仕様や広告媒体の審査に抵触するおそれがある。",
       "sources": [
-        {"label": "Lステップ（lme.jp）", "url": "https://lme.jp/media/system/pop-up-tool/"},
-        {"label": "メディアレーダー", "url": "https://media-radar.jp/detail34688.html"},
-        {"label": "BOXIL", "url": "https://boxil.jp/mag/?p=25221"}
+        {
+          "label": "Lステップ（lme.jp）",
+          "url": "https://lme.jp/media/system/pop-up-tool/"
+        },
+        {
+          "label": "メディアレーダー",
+          "url": "https://media-radar.jp/detail34688.html"
+        },
+        {
+          "label": "BOXIL",
+          "url": "https://boxil.jp/mag/?p=25221"
+        }
       ]
     },
     {
@@ -333,10 +508,22 @@
       "btob_note": "BtoB LPでもまずセクション到達率とフォーム到達・完了率を見て、最大の落差区間を特定する。フォームは検討度の高い人が集まる場所なので、問い合わせフォームの離脱が大きければEFOを優先する。",
       "caution": "広告のターゲティングや価格がずれている場合はLPを直しても改善しない。改善インパクトを数値で比べたデータはない。",
       "sources": [
-        {"label": "Web担当者Forum（電通デジタル）", "url": "https://webtan.impress.co.jp/e/2021/10/28/41817"},
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"},
-        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/improvements-in-lpo/"},
-        {"label": "ミエルカ", "url": "https://mieru-ca.com/heatmap/blog/cv-up-lp/"}
+        {
+          "label": "Web担当者Forum（電通デジタル）",
+          "url": "https://webtan.impress.co.jp/e/2021/10/28/41817"
+        },
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17284/"
+        },
+        {
+          "label": "KWM",
+          "url": "https://www.kwm.co.jp/blog/improvements-in-lpo/"
+        },
+        {
+          "label": "ミエルカ",
+          "url": "https://mieru-ca.com/heatmap/blog/cv-up-lp/"
+        }
       ]
     },
     {
@@ -358,11 +545,26 @@
       "btob_note": "BtoB LPはCVRが低く流入も少ないことが多いため、計算すると数か月かかるケースが多い。事前に計算して、現実的でなければE-17の代替策を選ぶ。",
       "caution": "期間ルールは複数ソースの定説。季節・キャンペーン・報道など外部要因でも結果がぶれる。",
       "sources": [
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17286/"},
-        {"label": "start-link", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"},
-        {"label": "CIO", "url": "https://www.cio.com/article/4106193/"},
-        {"label": "Sitecore", "url": "https://doc.sitecore.com/sai/ja/users/sitecoreai/test-metrics-and-calculations.html"},
-        {"label": "Mixpanel", "url": "https://mixpanel.com/ja/platform/experiments/sample-size-calculator/"}
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17286/"
+        },
+        {
+          "label": "start-link",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"
+        },
+        {
+          "label": "CIO",
+          "url": "https://www.cio.com/article/4106193/"
+        },
+        {
+          "label": "Sitecore",
+          "url": "https://doc.sitecore.com/sai/ja/users/sitecoreai/test-metrics-and-calculations.html"
+        },
+        {
+          "label": "Mixpanel",
+          "url": "https://mixpanel.com/ja/platform/experiments/sample-size-calculator/"
+        }
       ]
     },
     {
@@ -383,9 +585,18 @@
       "btob_note": "流入が少ないBtoB LPの標準的な進め方。手前指標で判定する場合でも、最終的に商談化率への影響を後追いで確認する。",
       "caution": "厳密さとスピードのトレードオフであり、緩めた分だけ誤判定のリスクを負う。",
       "sources": [
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17286/"},
-        {"label": "start-link", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lpo-abtest/"}
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17286/"
+        },
+        {
+          "label": "start-link",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lpo-abtest/"
+        }
       ]
     },
     {
@@ -404,9 +615,18 @@
       "btob_note": "流入が十分なBtoB LPでは1要素ずつ検証する。流入が少なければE-17の丸ごと別案テストを優先する。広告×記事LPの組み合わせテストはD2C向けの手法。",
       "caution": "流入が少ない場合は1要素ずつより、訴求の方向性が違う丸ごと別案で大きな差を狙うほうが早い。",
       "sources": [
-        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/39346"},
-        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/lpo/"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lpo-abtest/"}
+        {
+          "label": "MarkeZine",
+          "url": "https://markezine.jp/article/detail/39346"
+        },
+        {
+          "label": "KWM",
+          "url": "https://www.kwm.co.jp/blog/lpo/"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lpo-abtest/"
+        }
       ]
     },
     {
@@ -427,11 +647,26 @@
       "btob_note": "BtoBのリスティングでは、検索キーワード（課題・機能・業種）ごとにFVの見出しを合わせる。業種別・課題別にFVコピーを差し替えられる設計にしておく。",
       "caution": "出し分けパターンが増えるほど各パターンのサンプルが減り、テストしにくくなる。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-listingad/"},
-        {"label": "Google広告ヘルプ", "url": "https://support.google.com/google-ads/answer/6167132?hl=ja"},
-        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/39346"},
-        {"label": "ココナラ", "url": "https://coconala.com/blogs/3709106/597729"},
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"}
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-listingad/"
+        },
+        {
+          "label": "Google広告ヘルプ",
+          "url": "https://support.google.com/google-ads/answer/6167132?hl=ja"
+        },
+        {
+          "label": "MarkeZine",
+          "url": "https://markezine.jp/article/detail/39346"
+        },
+        {
+          "label": "ココナラ",
+          "url": "https://coconala.com/blogs/3709106/597729"
+        },
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17284/"
+        }
       ]
     },
     {
@@ -450,9 +685,18 @@
       "btob_note": "BtoB LPでもセクション到達とCTA別クリック（資料DL・問い合わせ・デモ等）を分けて計測し、E-15の優先順位付けに使う。",
       "caution": "スワイプLP、遅延読み込み、iframeフォーム等ではヒートマップが一部正しく計測されないことがある。",
       "sources": [
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"},
-        {"label": "ミエルカ", "url": "https://mieru-ca.com/heatmap/blog/lp-analysis/"},
-        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"}
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17284/"
+        },
+        {
+          "label": "ミエルカ",
+          "url": "https://mieru-ca.com/heatmap/blog/lp-analysis/"
+        },
+        {
+          "label": "一創",
+          "url": "https://www.issoh.co.jp/column/details/17288/"
+        }
       ]
     },
     {
@@ -474,11 +718,26 @@
       "btob_note": "PCのBtoB LPではクリックヒートマップで、事例ロゴや機能図など「詳細を見たい」箇所のクリックを拾い、詳細リンクやCTAを足す判断に使う。",
       "caution": "「熟読率」の定義はツールごとに違い比較できない。熟読＝理解とは限らず、分かりにくくて止まっている可能性もある。",
       "sources": [
-        {"label": "ITreview（ミエルカヒートマップ）", "url": "https://www.itreview.jp/products/mierucaheatmap/reviews/171309"},
-        {"label": "Ptengine", "url": "https://helps.ptengine.com/insight/smart-heatmap"},
-        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/u/2020/03/19/35593"},
-        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/heatmap-tool/"},
-        {"label": "宣伝会議 koukoku.jp", "url": "https://www.koukoku.jp/service/suketto/marketer/?p=21715"}
+        {
+          "label": "ITreview（ミエルカヒートマップ）",
+          "url": "https://www.itreview.jp/products/mierucaheatmap/reviews/171309"
+        },
+        {
+          "label": "Ptengine",
+          "url": "https://helps.ptengine.com/insight/smart-heatmap"
+        },
+        {
+          "label": "Web担当者Forum",
+          "url": "https://webtan.impress.co.jp/u/2020/03/19/35593"
+        },
+        {
+          "label": "サングローブ",
+          "url": "https://www.sungrove.co.jp/heatmap-tool/"
+        },
+        {
+          "label": "宣伝会議 koukoku.jp",
+          "url": "https://www.koukoku.jp/service/suketto/marketer/?p=21715"
+        }
       ]
     },
     {
@@ -500,11 +759,26 @@
       "btob_note": "数値はモバイル中心だが、BtoBでも広告の品質評価はページ速度を見るため、PCメインのLPでも速度改善は必須の土台として扱う。",
       "caution": "「6秒で106%」などの派生値は原典で確認できなかった。Rakutenの数値の多くは相関で因果ではない。",
       "sources": [
-        {"label": "Think with Google", "url": "https://www.thinkwithgoogle.com/_qs/documents/39/mobile-page-speed-load-time.pdf"},
-        {"label": "Chrome Developers", "url": "https://developer.chrome.com/blog/search-ads-speed?hl=ja"},
-        {"label": "web.dev（Rakuten 24）", "url": "https://web.dev/case-studies/rakuten?hl=ja"},
-        {"label": "web.dev", "url": "https://web.dev/case-studies/milliseconds-make-millions?hl=ja"},
-        {"label": "PageSpeed Insights", "url": "https://developers.google.com/speed/docs/insights/mobile?hl=ja-JP"}
+        {
+          "label": "Think with Google",
+          "url": "https://www.thinkwithgoogle.com/_qs/documents/39/mobile-page-speed-load-time.pdf"
+        },
+        {
+          "label": "Chrome Developers",
+          "url": "https://developer.chrome.com/blog/search-ads-speed?hl=ja"
+        },
+        {
+          "label": "web.dev（Rakuten 24）",
+          "url": "https://web.dev/case-studies/rakuten?hl=ja"
+        },
+        {
+          "label": "web.dev",
+          "url": "https://web.dev/case-studies/milliseconds-make-millions?hl=ja"
+        },
+        {
+          "label": "PageSpeed Insights",
+          "url": "https://developers.google.com/speed/docs/insights/mobile?hl=ja-JP"
+        }
       ]
     },
     {
@@ -523,8 +797,14 @@
       "btob": "core",
       "btob_note": "PC向けの横長ヒーロー画像やダッシュボードのスクリーンショットは重くなりやすいので同じ対策を取る。ABテストツールを入れる場合はちらつき防止スニペットの影響を確認する。",
       "sources": [
-        {"label": "web.dev（Rakuten 24）", "url": "https://web.dev/case-studies/rakuten?hl=ja"},
-        {"label": "PageSpeed Insights", "url": "https://developers.google.com/speed/docs/insights/mobile?hl=ja-JP"}
+        {
+          "label": "web.dev（Rakuten 24）",
+          "url": "https://web.dev/case-studies/rakuten?hl=ja"
+        },
+        {
+          "label": "PageSpeed Insights",
+          "url": "https://developers.google.com/speed/docs/insights/mobile?hl=ja-JP"
+        }
       ]
     },
     {
@@ -533,28 +813,58 @@
       "title": "ツール公表値は自社データとして扱う",
       "rule": "国内EFO・LPOツールが公開する数値の多くはベンダーの自社データや事例で、条件をそろえた比較ではない。参考値として扱い、自社で検証する。",
       "specifics": [
-        "フォームアシスト（ショーケース）: 6,000件超の改善実績、業種別離脱率約20〜70%、住所補助でCVR約16.8%改善、入力補助機能50種類（2026年7〜8月、自社データ）",
+        "フォームアシスト（ショーケース）: 6,000件超の改善実績、業種別離脱率約20〜70%、住所補助でCVR約16.8%改善、入力補助機能50種類（2026年7〜8月、自社データ、原典確認済み）",
         "Gyro-n EFO: リアルタイムチェック・エラーアラート・完了マーク・ステップ化・ログ解析（定量の公表なし）",
-        "EFO CUBE: 導入363社・3,749フォーム（2019年2月時点）",
-        "Kaizen Platform: 2018年時点で「2万回以上のサイト改善」。勝率等の公開値は見つからず",
-        "BOTCHAN EFO / CommChat: 平均CVR改善130%、事例で168〜210%（自社公表）",
+        "EFO CUBE: 導入363社・3,749フォーム（2019年2月末時点、原典確認済み）",
+        "Kaizen Platform: 2018年時点で「2万回以上のサイト改善」。勝率等の公開値は見つからず（@Press・ITトレンドとも到達不可で未照合）",
+        "BOTCHAN EFO / CommChat: 平均CVR改善130%、事例で168〜210%（自社公表。起業ログ到達不可で未照合）",
         "ミエルカ・Ptengine・Squad beyondは事例・機能情報・利用者の発言ベース"
       ],
       "why": "ベンダー公表値は成功事例に偏りやすく、条件やA/Bの有無が不明なため、自社の期待値設定にそのまま使えない。",
       "evidence": "heuristic",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでツール導入を稟議する際も、公表値ではなく自社フォームでのA/Bや導入前後比較で効果を示す前提で計画する。",
       "sources": [
-        {"label": "ショーケース（PR TIMES）", "url": "https://prtimes.jp/main/html/rd/p/000000569.000003483.html"},
-        {"label": "ASPIC（Gyro-n EFO）", "url": "https://www.aspicjapan.org/asu/service/16749"},
-        {"label": "ITreview（EFO CUBE）", "url": "https://www.itreview.jp/products/efo-cube/profile"},
-        {"label": "Ptengine", "url": "https://helps.ptengine.com/insight/smart-heatmap"},
-        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/39346"},
-        {"label": "@Press（Kaizen Platform）", "url": "https://www.atpress.ne.jp/news/161945/print"},
-        {"label": "ITトレンド（Kaizen Platform）", "url": "https://it-trend.jp/abtest_tool/22076"},
-        {"label": "起業ログ（BOTCHAN EFO）", "url": "https://kigyolog.com/tool.php?id=2011"}
-      ]
+        {
+          "label": "ショーケース（PR TIMES）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000569.000003483.html"
+        },
+        {
+          "label": "ASPIC（Gyro-n EFO）",
+          "url": "https://www.aspicjapan.org/asu/service/16749"
+        },
+        {
+          "label": "ITreview（EFO CUBE）",
+          "url": "https://www.itreview.jp/products/efo-cube/profile"
+        },
+        {
+          "label": "Ptengine",
+          "url": "https://helps.ptengine.com/insight/smart-heatmap"
+        },
+        {
+          "label": "MarkeZine",
+          "url": "https://markezine.jp/article/detail/39346"
+        },
+        {
+          "label": "@Press（Kaizen Platform）",
+          "url": "https://www.atpress.ne.jp/news/161945/print"
+        },
+        {
+          "label": "ITトレンド（Kaizen Platform）",
+          "url": "https://it-trend.jp/abtest_tool/22076"
+        },
+        {
+          "label": "起業ログ（BOTCHAN EFO）",
+          "url": "https://kigyolog.com/tool.php?id=2011"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "ショーケース（6,000件超・離脱率約20〜70%・16.8%・50種類の入力支援機能）、ITreviewのEFO CUBE（2019年2月末時点363社・3,749件）、MarkeZineのSquad beyond利用者インタビューを確認。Gyro-n（ASPIC）・Kaizen・BOTCHANの出典は到達不可で未照合。",
+        "url": "https://www.itreview.jp/products/efo-cube/profile",
+        "date": "2026-12-02"
+      }
     }
   ],
   "debates": [
