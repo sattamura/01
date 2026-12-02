@@ -17,12 +17,30 @@
       "btob_note": "BtoB・PCでもFVの重要性は同じ。PCの1画面目で「誰向けの何のサービスで、どんな業務課題が解決するか」を言い切る。",
       "caution": "FVを最重要視する方針は妥当だが、離脱率の数値目標は自社計測で置き換える。",
       "sources": [
-        {"label": "トライハッチ", "url": "https://lab.tryhatch.co.jp/lp/first-view/"},
-        {"label": "SwipeKit byGMO", "url": "https://swipekit.link/lp/first-view/"},
-        {"label": "パントグラフ", "url": "https://pantograph.co.jp/blog/uiux/firstview_design.html"},
-        {"label": "lismotech", "url": "https://lismotech.co.jp/knowledge/first-view-design/"},
-        {"label": "acqua-weboffice", "url": "https://acqua-weboffice.com/lp-production/lp-first-view-design-5-principles/"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-first-view/"}
+        {
+          "label": "トライハッチ",
+          "url": "https://lab.tryhatch.co.jp/lp/first-view/"
+        },
+        {
+          "label": "SwipeKit byGMO",
+          "url": "https://swipekit.link/lp/first-view/"
+        },
+        {
+          "label": "パントグラフ",
+          "url": "https://pantograph.co.jp/blog/uiux/firstview_design.html"
+        },
+        {
+          "label": "lismotech",
+          "url": "https://lismotech.co.jp/knowledge/first-view-design/"
+        },
+        {
+          "label": "acqua-weboffice",
+          "url": "https://acqua-weboffice.com/lp-production/lp-first-view-design-5-principles/"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-first-view/"
+        }
       ]
     },
     {
@@ -43,10 +61,25 @@
       "btob_note": "BtoBは流入数が少なく業界平均値とのずれも大きいため、俗説値ではなく自社のスクロール到達率・エンゲージメント率をベースラインにする。",
       "caution": "LPの直帰率はCV行動も直帰に含まれうるため、直帰率単体で良否を判断しない。",
       "sources": [
-        {"label": "SwipeKit byGMO", "url": "https://swipekit.link/lp/first-view/"},
-        {"label": "トライハッチ", "url": "https://lab.tryhatch.co.jp/lp/first-view/"},
-        {"label": "パントグラフ", "url": "https://pantograph.co.jp/blog/uiux/firstview_design.html"}
-      ]
+        {
+          "label": "SwipeKit byGMO",
+          "url": "https://swipekit.link/lp/first-view/"
+        },
+        {
+          "label": "トライハッチ",
+          "url": "https://lab.tryhatch.co.jp/lp/first-view/"
+        },
+        {
+          "label": "パントグラフ",
+          "url": "https://pantograph.co.jp/blog/uiux/firstview_design.html"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "swipekit.link・lab.tryhatch.co.jp・pantograph.co.jp はこの環境から接続できず（DNS解決不可）。本文未確認。",
+        "url": "https://swipekit.link/lp/first-view/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-03",
@@ -67,12 +100,33 @@
       "btob_note": "PCメインのBtoBでは高さ550〜650pxの範囲にコピー・導入社数などの実績・CTAを収める。高単価・長期検討の商材では、FVでCVを迫るより「資料DL」「事例を見る」など軽いCTAを主従を付けた2CTAで置く。",
       "caution": "サイズ数値はStockSun単一ソースの目安。",
       "sources": [
-        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-first-view/"},
-        {"label": "Canva", "url": "https://www.canva.com/ja_jp/learn/what-is-first-view/"},
-        {"label": "Sienca", "url": "https://sienca.jp/?p=30580"},
-        {"label": "Xserver", "url": "https://www.xserver.ne.jp/bizhp/first-view/"},
-        {"label": "SwipeKit byGMO", "url": "https://swipekit.link/lp/first-view/"}
-      ]
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/lp-first-view/"
+        },
+        {
+          "label": "Canva",
+          "url": "https://www.canva.com/ja_jp/learn/what-is-first-view/"
+        },
+        {
+          "label": "Sienca",
+          "url": "https://sienca.jp/?p=30580"
+        },
+        {
+          "label": "Xserver",
+          "url": "https://www.xserver.ne.jp/bizhp/first-view/"
+        },
+        {
+          "label": "SwipeKit byGMO",
+          "url": "https://swipekit.link/lp/first-view/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "サイズ数値の唯一の出典StockSunが403。Sienca（?p=30580）は読めたが、主要素を「ヘッドライン・メインビジュアル・コンテンツ・ユーザビリティ」とし、推奨px・カルーセル非推奨の記述はなし。Canva・Xserver・SwipeKitは接続不可。",
+        "url": "https://stock-sun.com/column/lp-first-view/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-04",
@@ -82,18 +136,31 @@
       "specifics": [
         "スタジオマリオ（キタムラ）: 性別ごとにメインビジュアルを出し分けてCVR +28.9%（DLPO公開事例）",
         "結婚情報サイト: トップ画像を季節に合ったものに変え、キャッチに客観的な数字を入れたパターンでCVR +140%。画像とコピーを同時に変えたパターンが最も良かった（ferret）",
+        "（本文確認）ferret事例は「画像のみ春に変更」「画像＋テキストを変更」「元のまま」の3パターン比較で、画像のみの変更案も別に検証されている",
         "いずれも母数・有意性は記事上で未確認"
       ],
       "why": "自己関連付け（self-reference）と、利用後の状態を想像しやすくすることによる効果。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "adapt",
       "btob_note": "BtoBでは担当者の利用シーンや導入後の業務画面・成果（ダッシュボード等）を見せる形に読み替える。業種・職種別に出し分ける発想も応用できる。",
       "caution": "画像とコピーを同時に変えた事例では、どちらが効いたのか切り分けられない。",
       "sources": [
-        {"label": "DLPO", "url": "https://dlpo.jp/lpo/lpo5.php"},
-        {"label": "ferret", "url": "https://ferret-plus.com/90"}
-      ]
+        {
+          "label": "DLPO",
+          "url": "https://dlpo.jp/lpo/lpo5.php"
+        },
+        {
+          "label": "ferret",
+          "url": "https://ferret-plus.com/90"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "DLPO: スタジオマリオがメインビジュアルの性別をユーザーに合わせ出し分けCVR28.9%アップを確認。ferret: 結婚相談所比較サイトで春の画像＋客観的な数字のコピーにしたパターンがCVR140%アップ、画像・テキスト両方変更が最良を確認。",
+        "url": "https://dlpo.jp/lpo/lpo5.php ; https://ferret-plus.com/90",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-05",
@@ -101,23 +168,44 @@
       "title": "具体的な実績数字で社会的証明",
       "rule": "「多くの方に」ではなく、累計◯万人・導入◯社・継続率◯%などの具体的な数字で社会的証明を示し、数字の根拠（集計期間・対象）をすぐ近くに注記する。",
       "specifics": [
-        "消費者庁調査（2024年9月）: No.1表示や高評価%表示が購入の意思決定に「影響する」と答えた消費者は約5割。「約85%」と紹介する民間解説もあり、設問の切り方で数値が異なる",
-        "GMOリサーチ＆AI調査: 約6割が「No.1表記が購入動機に影響する」。景表法違反で摘発された企業を「今後利用しない」は約9割",
+        "消費者庁調査（2024年9月）【原典確認済み】: No.1表示・高評価%表示が購入の意思決定に「かなり影響する」「やや影響する」と答えたのはそれぞれ約5割（No.1表示 N=825、高評価%表示 N=649）。「約85%」と紹介する民間解説もあり、設問の切り方で数値が異なる",
+        "GMOリサーチ＆AI調査（2024年5月、4,914人）: 「No.1」表記が購入動機に影響する（かなり・影響する・やや）は58.7%。消費者庁に摘発された企業の商品・サービスは「比較検討はするが大きなメリットがない限り利用しない」49.6%、「今後購入しないと思う」29.5%（計約8割）",
         "「累計購入者3万人が選んだ理由」型への変更でCVR 1.4倍（TMS Partners、単一事例）"
       ],
       "why": "社会的証明（バンドワゴン効果）と権威性。不確実な状況では多数派や第三者の評価を判断の手がかりにする。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでは「導入社数」「継続率」「導入企業ロゴ」などの実数がそのまま核になる。数字の集計期間・対象を注記し、稟議資料にも転記できる形にする。",
-      "caution": "CVR改善幅は単一事例の経験則。違反すると約9割が「利用しない」ほど信頼を失うため、規制（B-25〜B-27）を順守する。",
+      "caution": "CVR改善幅は単一事例の経験則。摘発企業は約8割が「利用しない」意向を示すほど信頼を失うため、規制（B-25〜B-27）を順守する。",
       "sources": [
-        {"label": "消費者庁 No.1表示に関する実態調査報告書", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_02.pdf"},
-        {"label": "Web担当者フォーラム", "url": "https://webtan.impress.co.jp/n/2024/06/25/47243"},
-        {"label": "Preferred", "url": "https://www.pref.co.jp/en/knowledge/lp-cvr-improvement"},
-        {"label": "TMS Partners", "url": "https://tms-partners.com/media/18056-2/"},
-        {"label": "ラクスルマガジン", "url": "https://raksul.com/magazine/column/catch-copy-figure-effective-way/"}
-      ]
+        {
+          "label": "消費者庁 No.1表示に関する実態調査報告書",
+          "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_02.pdf"
+        },
+        {
+          "label": "Web担当者フォーラム",
+          "url": "https://webtan.impress.co.jp/n/2024/06/25/47243"
+        },
+        {
+          "label": "Preferred",
+          "url": "https://www.pref.co.jp/en/knowledge/lp-cvr-improvement"
+        },
+        {
+          "label": "TMS Partners",
+          "url": "https://tms-partners.com/media/18056-2/"
+        },
+        {
+          "label": "ラクスルマガジン",
+          "url": "https://raksul.com/magazine/column/catch-copy-figure-effective-way/"
+        }
+      ],
+      "check": {
+        "status": "corrected",
+        "note": "消費者庁報告書で「約5割」を確認。GMOリサーチ＆AIの旧値「約6割が影響／摘発企業を今後利用しない約9割」は、本文では58.7%／「大きなメリットがない限り利用しない」49.6%＋「今後購入しないと思う」29.5%（計約8割）。TMS Partners（1.4倍）は接続不可で未確認。",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_02.pdf ; https://ecnomikata.com/ecnews/43463/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-06",
@@ -134,8 +222,17 @@
       "btob_note": "BtoBでは「工数◯%削減」「属人化の解消」など業務成果・経営インパクトで語る。機能一覧は下層セクションで補足する。",
       "caution": "比較検討の最終段階（指名検索・比較サイト経由）のユーザーにはスペックや価格訴求が勝つこともあるため、流入元ごとのFV出し分けを前提にする。",
       "sources": [
-        {"label": "SiTest", "url": "https://sitest.jp/blog/?p=16593"}
-      ]
+        {
+          "label": "SiTest",
+          "url": "https://sitest.jp/blog/?p=16593"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "sitest.jp はこの環境から接続できず。",
+        "url": "https://sitest.jp/blog/?p=16593",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-07",
@@ -153,11 +250,29 @@
       "btob_note": "BtoBは導入社数・削減時間・ROIなど定量で判断されるため、数字入りコピーは核になる。算出条件を注記すれば社内説明にも使われやすい。",
       "caution": "根拠のない数字は景表法上の優良誤認のリスクがある（GMO TECH、ラクスル）。",
       "sources": [
-        {"label": "ラクスルマガジン", "url": "https://raksul.com/magazine/column/catch-copy-figure-effective-way/"},
-        {"label": "GMO TECH", "url": "https://gmotech.jp/semlabo/webmarketing/blog/how-to-make-slogan/"},
-        {"label": "Grill", "url": "https://grill.co.jp/marketing-log/3088/"},
-        {"label": "TMS Partners", "url": "https://tms-partners.com/media/18056-2/"}
-      ]
+        {
+          "label": "ラクスルマガジン",
+          "url": "https://raksul.com/magazine/column/catch-copy-figure-effective-way/"
+        },
+        {
+          "label": "GMO TECH",
+          "url": "https://gmotech.jp/semlabo/webmarketing/blog/how-to-make-slogan/"
+        },
+        {
+          "label": "Grill",
+          "url": "https://grill.co.jp/marketing-log/3088/"
+        },
+        {
+          "label": "TMS Partners",
+          "url": "https://tms-partners.com/media/18056-2/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "ferretの結婚情報サイト事例（CVR140%アップ、数字入りコピー＋画像）は本文で確認。TMS Partners（1.4倍）・ラクスル・GMO TECH・Grillは接続不可で未確認。",
+        "url": "https://ferret-plus.com/90",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-08",
@@ -175,9 +290,18 @@
       "btob_note": "BtoBでは年齢・性別ではなく業種・職種・企業規模・課題で呼びかける（例:「〇〇業の情報システム部門の方へ」）。問題解決型・比較型が使いやすく、感情訴求は控えめにする。",
       "caution": "文字数ルールは俗説なので固定基準にしない。",
       "sources": [
-        {"label": "技術評論社（書籍サンプル）", "url": "https://gihyo.jp/assets/files/book/2023/978-4-297-13489-1/9784297134891-01.pdf"},
-        {"label": "simplique", "url": "https://simplique.jp/lp-catchcopy-examples/"},
-        {"label": "spc-jpn", "url": "https://spc-jpn.co.jp/blog/663/"}
+        {
+          "label": "技術評論社（書籍サンプル）",
+          "url": "https://gihyo.jp/assets/files/book/2023/978-4-297-13489-1/9784297134891-01.pdf"
+        },
+        {
+          "label": "simplique",
+          "url": "https://simplique.jp/lp-catchcopy-examples/"
+        },
+        {
+          "label": "spc-jpn",
+          "url": "https://spc-jpn.co.jp/blog/663/"
+        }
       ]
     },
     {
@@ -196,9 +320,18 @@
       "btob_note": "BtoBでは煽り型の限定表示は信頼を損ないやすく避ける。使うなら実在するセミナー日程や実際の受付期限など事実ベースに限る。",
       "caution": "",
       "sources": [
-        {"label": "技術評論社（書籍サンプル）", "url": "https://gihyo.jp/assets/files/book/2023/978-4-297-13489-1/9784297134891-01.pdf"},
-        {"label": "simplique", "url": "https://simplique.jp/lp-catchcopy-examples/"},
-        {"label": "spc-jpn", "url": "https://spc-jpn.co.jp/blog/663/"}
+        {
+          "label": "技術評論社（書籍サンプル）",
+          "url": "https://gihyo.jp/assets/files/book/2023/978-4-297-13489-1/9784297134891-01.pdf"
+        },
+        {
+          "label": "simplique",
+          "url": "https://simplique.jp/lp-catchcopy-examples/"
+        },
+        {
+          "label": "spc-jpn",
+          "url": "https://spc-jpn.co.jp/blog/663/"
+        }
       ]
     },
     {
@@ -207,27 +340,51 @@
       "title": "CTA文言は「得られるもの＋行動」",
       "rule": "「送信」「申し込む」のような手続きの言葉ではなく、得られるものと行動を書く（例:「無料で診断結果を見る」「0円で登録」）。色より文言を優先して検証する。",
       "specifics": [
-        "HighRise: 「無料」を外して具体的な文言にしてCVR +9.52%（見出しでは「200%」と煽っている）",
-        "Empire Flippers: ボタンのマイクロコピー変更だけでCVR +33.1%",
-        "au PAYカードLP: 「最大10,000ポイントもらえる カンタン申し込み」のように特典と手軽さをボタンに入れた案を比較",
+        "HighRise: FVのCVボタンを「無料トライアル」から「プランと価格を見る」に変えたところCVRが200%高かった（microcopy.org本文。旧記載の+9.52%は本文になし）",
+        "Empire Flippers: ボタン文言を「Join Us!」→「MAKE MONEY FLIPPING WEBSITES」に変えてCVR 2.88%→3.84%（+33.1%）",
+        "au PAYカードLP: 「カンタン申し込み」と「最大10,000ポイントもらえる カンタン申し込み」を比較し、特典入りの後者がクリック率で勝利",
         "ECサイトA社: ボタン文言の変更で2週間でCVR 1.8倍（KOHIMOTO LABO。詳細条件は不明）",
         "「色より文言の方がCTRへの影響が大きい」（data-push ほか）",
         "多くは海外事例の孫引き"
       ],
       "why": "押した後に何が起こるか分からない不安を減らし、得られる成果を最後にもう一度示すことになる。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでは「資料をダウンロードする」「導入事例を見る」「無料デモを予約する」など、押した後に得られるものを具体的に書く。",
       "caution": "数値の多くは海外事例の孫引きで、母数・期間は未確認。",
       "sources": [
-        {"label": "マイクロコピー.org（HighRise）", "url": "https://microcopy.org/case_studies/abtest-highrise/"},
-        {"label": "マイクロコピー.org（CVR33%）", "url": "https://microcopy.org/case_studies/cvr33-cta/"},
-        {"label": "マイクロコピー.org（au PAY）", "url": "https://microcopy.org/case_studies/aupay-abtest/"},
-        {"label": "KOHIMOTO LABO", "url": "https://kohimoto.com/labo/web/system/18681/"},
-        {"label": "data-push", "url": "https://service.data-push.jp/media/column/click-cta/"},
-        {"label": "KAIZEN PLATFORM", "url": "https://kaizenplatform.com/contents/cta-button"}
-      ]
+        {
+          "label": "マイクロコピー.org（HighRise）",
+          "url": "https://microcopy.org/case_studies/abtest-highrise/"
+        },
+        {
+          "label": "マイクロコピー.org（CVR33%）",
+          "url": "https://microcopy.org/case_studies/cvr33-cta/"
+        },
+        {
+          "label": "マイクロコピー.org（au PAY）",
+          "url": "https://microcopy.org/case_studies/aupay-abtest/"
+        },
+        {
+          "label": "KOHIMOTO LABO",
+          "url": "https://kohimoto.com/labo/web/system/18681/"
+        },
+        {
+          "label": "data-push",
+          "url": "https://service.data-push.jp/media/column/click-cta/"
+        },
+        {
+          "label": "KAIZEN PLATFORM",
+          "url": "https://kaizenplatform.com/contents/cta-button"
+        }
+      ],
+      "check": {
+        "status": "corrected",
+        "note": "microcopy.org本文: HighRiseは「無料トライアル」→「プランと価格を見る」でCVR200%高（旧値+9.52%は本文になし）。Empire Flippers 2.88%→3.84%（+33.1%）、au PAYの勝ちパターンは確認。KOHIMOTO・data-push・KAIZENは接続不可。",
+        "url": "https://microcopy.org/case_studies/abtest-highrise/ ; https://microcopy.org/case_studies/cvr33-cta/ ; https://microcopy.org/case_studies/aupay-abtest/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-11",
@@ -235,18 +392,27 @@
       "title": "「無料」訴求は万能ではない",
       "rule": "「0円」「無料」を前に出すのが良いとは限らない。安っぽく見えたり質の低いリードが増えたりすることがあるため、商材と客層に応じて検証する。",
       "specifics": [
-        "HighRiseは「無料」を外して具体的な文言にして勝った例（CVR +9.52%）",
+        "HighRiseは「無料トライアル」を「プランと価格を見る」に変えて勝った例（CVR 200%高）。37signalsのJason Friedは「無料トライアルを押すと何かに登録させられる罠を恐れたのでは」と推察",
         "「0円で登録」のように無料を前に出すのが良いとする主張もある"
       ],
       "why": "「無料」は心理的ハードルを下げる一方、価値の低さや冷やかしの増加を招くことがある。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "adapt",
       "btob_note": "BtoBではリードの質が商談化率に直結するため、「無料」を前に出すかはCV数だけでなく商談化率で評価する。",
       "caution": "",
       "sources": [
-        {"label": "マイクロコピー.org（HighRise）", "url": "https://microcopy.org/case_studies/abtest-highrise/"}
-      ]
+        {
+          "label": "マイクロコピー.org（HighRise）",
+          "url": "https://microcopy.org/case_studies/abtest-highrise/"
+        }
+      ],
+      "check": {
+        "status": "corrected",
+        "note": "microcopy.org本文ではHighRiseの改善幅は「200%」。旧値の+9.52%は本文に記述なし。",
+        "url": "https://microcopy.org/case_studies/abtest-highrise/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-12",
@@ -254,21 +420,36 @@
       "title": "ボタン周辺の不安解消マイクロコピー",
       "rule": "ボタンの上下に、行動直前の不安を解消する短い文を置く（例:「最短60秒で完了」「クレジットカード登録不要」「いつでも解約OK」「しつこい営業はしません」）。",
       "specifics": [
-        "所要時間やリスクの低さを伝えるマイクロコピーの事例あり（「時効10年」と「簡単10秒」のポップアップ比較など）",
-        "中小企業の事例でCVR +29.8%（microcopy.org）",
+        "所要時間やリスクの低さを伝えるマイクロコピーの事例あり。司法書士法人の過払い金無料診断で、「完全無料」＋ポップアップ「10年で時効」のAより、ボタン上・ポップアップとも「簡単10秒」で統一したBが勝利（本文確認。ほかにも細かい変更あり）",
+        "中小企業の事例でCVR +29.8%（13.37%→17.35%）。株式会社オレコンの採用ページで応募ボタンの直上に「簡単なメール文作成テストです（所要時間15〜30分）」と添えただけ（microcopy.org、本文確認）",
         "ContentsquareはCTAの直前にサポートテキストを置くことを推奨"
       ],
       "why": "行動直前に生まれる摩擦（時間・お金・営業への不安）を取り除く。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでは「しつこい営業はしません」「入力1分」「クレジットカード不要」など、営業電話や契約への不安を解消する文言が特に効く。",
       "caution": "「いつでも解約OK」などは特商法（定期購入）の表示や実際の解約導線と一致させる。",
       "sources": [
-        {"label": "マイクロコピー.org（ポップアップ）", "url": "https://microcopy.org/case_studies/buttonpopuap-abtest/"},
-        {"label": "マイクロコピー.org（クリックトリガー）", "url": "https://microcopy.org/case_studies/plain_clicktrigger/"},
-        {"label": "Contentsquare", "url": "https://contentsquare.com/ja-ja/blog/cta-best-practices/"}
-      ]
+        {
+          "label": "マイクロコピー.org（ポップアップ）",
+          "url": "https://microcopy.org/case_studies/buttonpopuap-abtest/"
+        },
+        {
+          "label": "マイクロコピー.org（クリックトリガー）",
+          "url": "https://microcopy.org/case_studies/plain_clicktrigger/"
+        },
+        {
+          "label": "Contentsquare",
+          "url": "https://contentsquare.com/ja-ja/blog/cta-best-practices/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "microcopy.orgで「時効10年」vs「簡単10秒」（Bの勝利）と、CVR13.37%→17.35%（+29.8%）を確認。Contentsquareは接続不可。",
+        "url": "https://microcopy.org/case_studies/buttonpopuap-abtest/ ; https://microcopy.org/case_studies/plain_clicktrigger/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-13",
@@ -286,11 +467,26 @@
       "btob_note": "BtoBのデザインシステムでは、ブランド色と補色関係にあるCTA専用色を1色決め、CTA以外に使わないことでコントラストを保つ。",
       "caution": "",
       "sources": [
-        {"label": "SiTest", "url": "https://sitest.jp/blog/?p=19709"},
-        {"label": "maxmouse", "url": "https://www.maxmouse.co.jp/tips/2021/0611/"},
-        {"label": "APOLLO Optimize", "url": "https://apollo-optimize.com/blog/case-abtest-cta/"},
-        {"label": "Mouseflow日本語", "url": "https://mouseflow-jp.com/abtest-10-cta-color/"},
-        {"label": "data-push", "url": "https://service.data-push.jp/media/column/click-cta/"}
+        {
+          "label": "SiTest",
+          "url": "https://sitest.jp/blog/?p=19709"
+        },
+        {
+          "label": "maxmouse",
+          "url": "https://www.maxmouse.co.jp/tips/2021/0611/"
+        },
+        {
+          "label": "APOLLO Optimize",
+          "url": "https://apollo-optimize.com/blog/case-abtest-cta/"
+        },
+        {
+          "label": "Mouseflow日本語",
+          "url": "https://mouseflow-jp.com/abtest-10-cta-color/"
+        },
+        {
+          "label": "data-push",
+          "url": "https://service.data-push.jp/media/column/click-cta/"
+        }
       ]
     },
     {
@@ -309,11 +505,29 @@
       "btob_note": "BtoBでは通販型の派手なグラデーション立体ボタンは信頼感を損ないやすく避ける。フラットでブランドに沿ったコントラスト色を使う。",
       "caution": "",
       "sources": [
-        {"label": "SiTest", "url": "https://sitest.jp/blog/?p=19709"},
-        {"label": "maxmouse", "url": "https://www.maxmouse.co.jp/tips/2021/0611/"},
-        {"label": "APOLLO Optimize", "url": "https://apollo-optimize.com/blog/case-abtest-cta/"},
-        {"label": "Mouseflow日本語", "url": "https://mouseflow-jp.com/abtest-10-cta-color/"}
-      ]
+        {
+          "label": "SiTest",
+          "url": "https://sitest.jp/blog/?p=19709"
+        },
+        {
+          "label": "maxmouse",
+          "url": "https://www.maxmouse.co.jp/tips/2021/0611/"
+        },
+        {
+          "label": "APOLLO Optimize",
+          "url": "https://apollo-optimize.com/blog/case-abtest-cta/"
+        },
+        {
+          "label": "Mouseflow日本語",
+          "url": "https://mouseflow-jp.com/abtest-10-cta-color/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "SiTest・maxmouse・APOLLO Optimize・Mouseflow日本語はいずれも接続不可。",
+        "url": "https://sitest.jp/blog/?p=19709",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-15",
@@ -334,8 +548,14 @@
       "btob_note": "PCメインでも主要CTAは高さ48〜56px程度を確保し、スマホ閲覧（移動中の確認など）にも備えてタップ領域基準を満たす。PCでは全幅ではなく内容幅に合わせたボタンに読み替える。",
       "caution": "タップ領域の数値は規格によって異なる（WCAG 2.1 AAA／2.2 AA／Material Design）。",
       "sources": [
-        {"label": "web.dev", "url": "https://web.dev/articles/accessible-tap-targets?hl=ja"},
-        {"label": "Shopify Dev", "url": "https://shopify.dev/docs/storefronts/themes/best-practices/performance/increase-tap-target-size"}
+        {
+          "label": "web.dev",
+          "url": "https://web.dev/articles/accessible-tap-targets?hl=ja"
+        },
+        {
+          "label": "Shopify Dev",
+          "url": "https://shopify.dev/docs/storefronts/themes/best-practices/performance/increase-tap-target-size"
+        }
       ]
     },
     {
@@ -344,23 +564,42 @@
       "title": "ボタン形状（角丸・直角）の効果は一般化できない",
       "rule": "角丸・影・矢印アイコンなどで押せることを示す。角丸か直角かの効果は結果がまちまちなので、定説として扱わない。",
       "specifics": [
-        "角丸は一般的に4〜8px（start-link）",
+        "角丸は一般的に4〜8px（start-link）【原典確認済み】",
+        "（本文確認）start-linkの推奨値: PCは幅240×高さ52px（最小180×44px）、モバイルは全幅×高さ56px（最小48px）。金融・法律系などフォーマルな印象では直角も選択肢、サイト内で形状を統一する",
         "B2Cは角丸が平均19%勝ち、B2Bは直角が平均15%勝ったというまとめ（data-push。出典不明）",
         "曲線的なCTAがCTRを高めたとする論文紹介（16実験、note）",
         "丸型が角丸型より有意にクリックされやすかったという360人アンケート（imaconnect）"
       ],
       "why": "アフォーダンス。押せそうに見える形が行動を促す。",
       "evidence": "heuristic",
-      "verify": true,
+      "verify": false,
       "btob": "adapt",
       "btob_note": "BtoBでは「直角が勝った」というまとめもあるが出典不明。ブランドのトーンに合わせて角丸4〜8px程度を基準にし、必要ならABテストで確認する。",
       "caution": "",
       "sources": [
-        {"label": "StartLink", "url": "https://start-link.jp/hubspot-ai/website-cro/cta-design-click-rate-3x"},
-        {"label": "data-push", "url": "https://service.data-push.jp/media/column/click-cta/"},
-        {"label": "note", "url": "https://note.com/satoshi_konno971/n/n7b93ad6dd8e1"},
-        {"label": "imaconnect", "url": "https://imaconnect.jp/media/ima8/"}
-      ]
+        {
+          "label": "StartLink",
+          "url": "https://start-link.jp/hubspot-ai/website-cro/cta-design-click-rate-3x"
+        },
+        {
+          "label": "data-push",
+          "url": "https://service.data-push.jp/media/column/click-cta/"
+        },
+        {
+          "label": "note",
+          "url": "https://note.com/satoshi_konno971/n/n7b93ad6dd8e1"
+        },
+        {
+          "label": "imaconnect",
+          "url": "https://imaconnect.jp/media/ima8/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "start-linkで角丸4〜8px、noteで曲線CTAがCTRを高めた16実験の論文紹介を確認。data-push・imaconnectは接続不可。",
+        "url": "https://start-link.jp/hubspot-ai/website-cro/cta-design-click-rate-3x ; https://note.com/satoshi_konno971/n/n7b93ad6dd8e1",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-17",
@@ -370,21 +609,42 @@
       "specifics": [
         "「何個が最適か」の数値根拠は見つからなかった（Contentsquare、Zoho、StockSun、MarkeZineを確認）",
         "実務では「説得のブロックを1つ読み終えたらCTA」が多く、長尺の通販LPでは5〜10箇所（経験則）",
-        "Vodafone: CTAボタンを上に移動してCVR +19%（95%信頼）"
+        "Vodafone: CTAボタンを価格の下から上に移動してCVR +19%（95%信頼）。画像・文言・価格オファーは変えず1週間、約1万9000人で検証（DLPO・microcopy.org、本文確認）"
       ],
       "why": "購入を決めるタイミングは人によって違うため、摩擦を減らす。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでも課題→解決策→事例→料金などのブロックごとにCTAを置く。個数は経験則なので、セクション構成に合わせて決める。",
       "caution": "個数の根拠はない（経験則）。",
       "sources": [
-        {"label": "Contentsquare", "url": "https://contentsquare.com/ja-ja/blog/cta-best-practices/"},
-        {"label": "Zoho", "url": "https://www.zoho.com/academy/cta-buttons/best-practices-for-cta-placement.html"},
-        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/49050"},
-        {"label": "マイクロコピー.org（Vodafone）", "url": "https://microcopy.org/case_studies/abtest-vodafone/"},
-        {"label": "DLPO", "url": "https://dlpo.jp/blog/gtt-cta-button-location.php"}
-      ]
+        {
+          "label": "Contentsquare",
+          "url": "https://contentsquare.com/ja-ja/blog/cta-best-practices/"
+        },
+        {
+          "label": "Zoho",
+          "url": "https://www.zoho.com/academy/cta-buttons/best-practices-for-cta-placement.html"
+        },
+        {
+          "label": "MarkeZine",
+          "url": "https://markezine.jp/article/detail/49050"
+        },
+        {
+          "label": "マイクロコピー.org（Vodafone）",
+          "url": "https://microcopy.org/case_studies/abtest-vodafone/"
+        },
+        {
+          "label": "DLPO",
+          "url": "https://dlpo.jp/blog/gtt-cta-button-location.php"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "DLPOで+19%・95%信頼・1週間・1万9000人を確認（microcopy.orgも+19%）。MarkeZineは「CTAボタンは必ずファーストビューに」とするのみで個数の根拠なし。Contentsquare・Zohoは接続不可。",
+        "url": "https://dlpo.jp/blog/gtt-cta-button-location.php ; https://microcopy.org/case_studies/abtest-vodafone/ ; https://markezine.jp/article/detail/49050",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-18",
@@ -402,9 +662,18 @@
       "btob_note": "BtoBでは「お問い合わせ／デモ予約」と「資料DL」が並びがち。検討段階に合わせて主CTAを1つ決め、もう一方はゴーストボタンにする。",
       "caution": "",
       "sources": [
-        {"label": "Contentsquare", "url": "https://contentsquare.com/ja-ja/blog/cta-best-practices/"},
-        {"label": "Zoho", "url": "https://www.zoho.com/academy/cta-buttons/best-practices-for-cta-placement.html"},
-        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/49050"}
+        {
+          "label": "Contentsquare",
+          "url": "https://contentsquare.com/ja-ja/blog/cta-best-practices/"
+        },
+        {
+          "label": "Zoho",
+          "url": "https://www.zoho.com/academy/cta-buttons/best-practices-for-cta-placement.html"
+        },
+        {
+          "label": "MarkeZine",
+          "url": "https://markezine.jp/article/detail/49050"
+        }
       ]
     },
     {
@@ -425,12 +694,33 @@
       "btob_note": "PCメインのBtoBでは下部固定バーより、スクロール後に現れる固定ヘッダー内のCTAに読み替える。本文やフォームと重ならない表示制御は同様に必須。",
       "caution": "本文を隠す、ページ内CTAやフォームと重なる、FVのCTAと二重表示になると逆効果。",
       "sources": [
-        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/tsuijyu_button/"},
-        {"label": "KAIZEN PLATFORM", "url": "https://kaizenplatform.com/contents/cta-button"},
-        {"label": "イメージウェーブ", "url": "https://blog.imagewave.jp/post-3146"},
-        {"label": "Sienca", "url": "https://sienca.jp/blog/cro/sp-lpo"},
-        {"label": "StockSun", "url": "https://stock-sun.com/column/smartphone-site-lpo/"}
-      ]
+        {
+          "label": "Squad beyond",
+          "url": "https://squadbeyond.com/blog/tsuijyu_button/"
+        },
+        {
+          "label": "KAIZEN PLATFORM",
+          "url": "https://kaizenplatform.com/contents/cta-button"
+        },
+        {
+          "label": "イメージウェーブ",
+          "url": "https://blog.imagewave.jp/post-3146"
+        },
+        {
+          "label": "Sienca",
+          "url": "https://sienca.jp/blog/cro/sp-lpo"
+        },
+        {
+          "label": "StockSun",
+          "url": "https://stock-sun.com/column/smartphone-site-lpo/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "Squad beyond・KAIZEN・イメージウェーブは接続不可、StockSunは403。Sienca（sp-lpo）は読めたが追従CTAの記述はなし。",
+        "url": "https://blog.imagewave.jp/post-3146",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-20",
@@ -449,10 +739,25 @@
       "btob_note": "BtoBでは割引より「無料トライアル」「無料相談・診断」「お役立ち資料」「導入支援」などをオファーに読み替える。評価はCV数だけでなく商談化・受注まで追う。",
       "caution": "返金保証は条件（期間・開封済み可否・初回のみ）を明示しないと有利誤認やトラブルの原因になる。効果の大きさは未確認。",
       "sources": [
-        {"label": "addness", "url": "https://addness.co.jp/media/marketing-offer"},
-        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/purchase_offer/"},
-        {"label": "issoh", "url": "https://www.issoh.co.jp/column/details/4736"}
-      ]
+        {
+          "label": "addness",
+          "url": "https://addness.co.jp/media/marketing-offer"
+        },
+        {
+          "label": "Squad beyond",
+          "url": "https://squadbeyond.com/blog/purchase_offer/"
+        },
+        {
+          "label": "issoh",
+          "url": "https://www.issoh.co.jp/column/details/4736"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "addness・Squad beyondは接続不可、issohは403（セキュリティチェック）。",
+        "url": "https://squadbeyond.com/blog/purchase_offer/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-21",
@@ -469,9 +774,21 @@
       "btob_note": "通販・D2C固有の論点。BtoBでは「CV数を増やす施策がリードの質を下げないか」を商談化率・受注率で見る考え方に置き換えて参考にする。",
       "caution": "",
       "sources": [
-        {"label": "addness", "url": "https://addness.co.jp/media/marketing-offer"},
-        {"label": "issoh", "url": "https://www.issoh.co.jp/column/details/4736"}
-      ]
+        {
+          "label": "addness",
+          "url": "https://addness.co.jp/media/marketing-offer"
+        },
+        {
+          "label": "issoh",
+          "url": "https://www.issoh.co.jp/column/details/4736"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "addnessは接続不可、issohは403（セキュリティチェック）。",
+        "url": "https://www.issoh.co.jp/column/details/4736",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-22",
@@ -479,21 +796,36 @@
       "title": "定期購入の「初回◯円」と改正特商法",
       "rule": "定期購入が条件となる「初回◯円」「初回無料」は、総額・回数の縛り・解約条件を分かりやすく表示する。",
       "specifics": [
-        "2022年6月1日施行の改正特商法で、最終確認画面に注文内容（分量、支払総額、期間、解約条件など）の表示が義務化",
-        "消費者を誤認させる表示も禁止",
+        "2022年6月1日施行の改正特商法で、最終確認画面に6事項（分量〈数量・回数・期間〉、販売価格・対価、支払時期・方法、引渡時期、申込期間、申込みの撤回・解除に関する事項）の表示が義務化（ネットショップ担当者フォーラム、本文確認）",
+        "消費者を誤認させる表示も禁止。定期購入契約で「お試し」「トライアル」を強調することは「人を誤認させる表示」として禁止（本文確認）",
         "一次情報は消費者庁の特商法ガイドで確認すること"
       ],
       "why": "「初回だけ安い」と誤認させる詐欺的な定期購入商法の相談が急増したため。",
       "evidence": "law",
-      "verify": true,
+      "verify": false,
       "btob": "b2c",
       "btob_note": "消費者向け定期購入の規制でありBtoBの直接対象ではないが、SaaSの無料トライアル→自動課金でも条件・解約方法を明示する姿勢として参考にする。",
       "caution": "FVで「初回0円」を大きく見せ、定期の条件を小さく書くと打消し表示が不十分と判断されるリスクがある。",
       "sources": [
-        {"label": "国民生活センター", "url": "https://www.kokusen.go.jp/news/data/n-20220609_1.html"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/9750"},
-        {"label": "Web担当者フォーラム", "url": "https://webtan.impress.co.jp/n/2022/05/10/42652"}
-      ]
+        {
+          "label": "国民生活センター",
+          "url": "https://www.kokusen.go.jp/news/data/n-20220609_1.html"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/9750"
+        },
+        {
+          "label": "Web担当者フォーラム",
+          "url": "https://webtan.impress.co.jp/n/2022/05/10/42652"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "ネットショップ担当者フォーラムで2022年6月1日施行、最終確認画面の6表示事項、誤認表示の禁止を確認。国民生活センターは接続不可、Web担は403。",
+        "url": "https://netshop.impress.co.jp/node/9750",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-23",
@@ -514,12 +846,30 @@
       "btob_note": "BtoBは流入が少なく有意差が出にくいため、訴求軸を大きく変える案に絞り、CTRや資料DLなどCV手前の指標も使って判断する。",
       "caution": "curumiの数値は検証不能。",
       "sources": [
-        {"label": "StartLink（ABテスト完全ガイド）", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"},
-        {"label": "StartLink（CTAデザイン）", "url": "https://start-link.jp/hubspot-ai/website-cro/cta-design-click-rate-3x"},
-        {"label": "TMS Partners", "url": "https://tms-partners.com/media/18056-2/"},
-        {"label": "MarTechLab（ギャプライズ）", "url": "https://martechlab.gaprise.jp/archives/optimizely/18069/"},
-        {"label": "LeadPlus", "url": "https://www.leadplus.co.jp/blog/lp-ab-test-method"},
-        {"label": "curumi", "url": "https://curumi.co.jp/blog/ab-test-landing-page-optimization"}
+        {
+          "label": "StartLink（ABテスト完全ガイド）",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"
+        },
+        {
+          "label": "StartLink（CTAデザイン）",
+          "url": "https://start-link.jp/hubspot-ai/website-cro/cta-design-click-rate-3x"
+        },
+        {
+          "label": "TMS Partners",
+          "url": "https://tms-partners.com/media/18056-2/"
+        },
+        {
+          "label": "MarTechLab（ギャプライズ）",
+          "url": "https://martechlab.gaprise.jp/archives/optimizely/18069/"
+        },
+        {
+          "label": "LeadPlus",
+          "url": "https://www.leadplus.co.jp/blog/lp-ab-test-method"
+        },
+        {
+          "label": "curumi",
+          "url": "https://curumi.co.jp/blog/ab-test-landing-page-optimization"
+        }
       ]
     },
     {
@@ -538,7 +888,10 @@
       "btob_note": "BtoC中心の事例数値はBtoBにそのまま当てはまらないため、仮説の種として使い、自社の商談化率まで含めて検証する。",
       "caution": "",
       "sources": [
-        {"label": "curumi", "url": "https://curumi.co.jp/blog/ab-test-landing-page-optimization"}
+        {
+          "label": "curumi",
+          "url": "https://curumi.co.jp/blog/ab-test-landing-page-optimization"
+        }
       ]
     },
     {
@@ -561,12 +914,30 @@
       "btob_note": "BtoB SaaSでも「シェアNo.1」「満足度No.1」バッジは多用される。実際の利用者を対象に競合を公平に選んだ調査を設計し、No.1の近くに調査機関・期間・対象・比較対象を明記する。根拠を出せなければ導入社数などの実数や実名の導入事例で代替する。",
       "caution": "民間解説の「満足度No.1の大半が違法」などの強い表現は調査会社の宣伝を兼ねるので割り引いて読む。",
       "sources": [
-        {"label": "消費者庁 No.1表示に関する実態調査報告書", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_02.pdf"},
-        {"label": "消費者庁 同概要", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_03.pdf"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/12962"},
-        {"label": "長島・大野・常松", "url": "https://www.nagashima.com/publications/publication20241004-1/"},
-        {"label": "日本マーケティング・リサーチ協会", "url": "https://www.jmra-net.or.jp/activities/trend/domestic/20241119.html"},
-        {"label": "GMOリサーチ＆AI", "url": "https://gmo-research.ai/research-column/number-one"}
+        {
+          "label": "消費者庁 No.1表示に関する実態調査報告書",
+          "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_02.pdf"
+        },
+        {
+          "label": "消費者庁 同概要",
+          "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/survey/assets/representation_cms216_240926_03.pdf"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/12962"
+        },
+        {
+          "label": "長島・大野・常松",
+          "url": "https://www.nagashima.com/publications/publication20241004-1/"
+        },
+        {
+          "label": "日本マーケティング・リサーチ協会",
+          "url": "https://www.jmra-net.or.jp/activities/trend/domestic/20241119.html"
+        },
+        {
+          "label": "GMOリサーチ＆AI",
+          "url": "https://gmo-research.ai/research-column/number-one"
+        }
       ]
     },
     {
@@ -576,20 +947,35 @@
       "rule": "No.1表示関連の措置命令・課徴金が出ており、2024年10月1日施行の改正景表法で悪質な優良誤認・有利誤認に直罰が新設された。",
       "specifics": [
         "令和5年度（2023年度）の措置命令44件のうち13件がNo.1表示関連（民間解説。件数の記述は記事によって多少異なる）",
-        "2024年3月、オンライン家庭教師事業者に約6,346万円の課徴金納付命令と報じられている",
-        "2024年10月1日施行の改正景表法で直罰（100万円以下の罰金）を新設"
+        "2023年8月1日、オンライン家庭教師（メガスタ）事業者バンザンに6,346万円の課徴金納付命令（納付期限2024年3月4日）。「利用者満足度No.1」等の調査方法が客観的でないと判断【原典確認済み】",
+        "2024年10月1日施行の改正景表法で、優良誤認・有利誤認に直罰（100万円以下の罰金、第48条）を新設【原典確認済み】"
       ],
       "why": "違反時のリスクが金銭・信頼の両面で大きくなっている。",
       "evidence": "law",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでも表示責任は同じ。法務・広報と表示根拠の確認フローを用意し、LP公開前のチェック項目に入れる。",
       "caution": "措置命令件数は民間解説によるもので記事ごとに差がある。",
       "sources": [
-        {"label": "五常パートナーズ", "url": "https://www.gojo-partners.com/column-ps/5375/"},
-        {"label": "企業法務ナビ", "url": "https://www.corporate-legal.jp/news/5856"},
-        {"label": "長島・大野・常松", "url": "https://www.nagashima.com/publications/publication20241004-1/"}
-      ]
+        {
+          "label": "五常パートナーズ",
+          "url": "https://www.gojo-partners.com/column-ps/5375/"
+        },
+        {
+          "label": "企業法務ナビ",
+          "url": "https://www.corporate-legal.jp/news/5856"
+        },
+        {
+          "label": "長島・大野・常松",
+          "url": "https://www.nagashima.com/publications/publication20241004-1/"
+        }
+      ],
+      "check": {
+        "status": "corrected",
+        "note": "消費者庁発表で課徴金6,346万円を確認。ただし命令は2023年8月1日（2024年3月4日は納付期限）で、旧記載「2024年3月に命令」を修正。直罰100万円以下は消費者庁の改正概要で確認。措置命令44件中13件は民間解説が接続不可で未確認。",
+        "url": "https://www.caa.go.jp/notice/entry/034161/ ; https://www.caa.go.jp/policies/policy/representation/fair_labeling/assets/representation_cms216_241001_01.pdf",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "B-27",
@@ -608,51 +994,85 @@
       "btob_note": "BtoBでは導入事例・推薦コメントの掲載が多い。謝礼・割引・制作関与がある場合はその旨を明示し、事例記事の作成経緯を説明できるようにする。",
       "caution": "FVに置く「インフルエンサー愛用」バッジや、口コミの抜粋をメインコピーにする場合は特に注意。",
       "sources": [
-        {"label": "消費者庁 ステルスマーケティング", "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing"},
-        {"label": "宣伝会議 AdverTimes", "url": "https://www.advertimes.com/20231204/article440236/"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/11429"}
+        {
+          "label": "消費者庁 ステルスマーケティング",
+          "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing"
+        },
+        {
+          "label": "宣伝会議 AdverTimes",
+          "url": "https://www.advertimes.com/20231204/article440236/"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/11429"
+        }
       ]
     }
   ],
   "debates": [
     {
       "topic": "「FVで7割離脱」「3秒ルール」の真偽",
-      "positions": ["国内記事の大多数が定説として使用（tryhatch、swipekit ほか）", "一次データにたどり着けず、出典不明と自ら注記する記事もある（swipekit / tryhatch系）"],
+      "positions": [
+        "国内記事の大多数が定説として使用（tryhatch、swipekit ほか）",
+        "一次データにたどり着けず、出典不明と自ら注記する記事もある（swipekit / tryhatch系）"
+      ],
       "takeaway": "FVを最重要視する設計方針は採用し、数値はGA4のスクロール到達率やヒートマップなど自社計測に置き換える。"
     },
     {
       "topic": "CTAの色（赤 vs 緑）",
-      "positions": ["緑→赤でCVR +21%（米Performable社、海外事例の孫引き）", "赤→緑で改善した事例（BtoBコンサル会社）", "色だけでCVRが大きく動くことは少ない（data-push）"],
+      "positions": [
+        "緑→赤でCVR +21%（米Performable社、海外事例の孫引き）",
+        "赤→緑で改善した事例（BtoBコンサル会社）",
+        "色だけでCVRが大きく動くことは少ない（data-push）"
+      ],
       "takeaway": "色の絶対値ではなくコントラストで決める。BtoBではブランド色に対して目立つCTA専用色を1色定義する。"
     },
     {
       "topic": "「無料」という文言の効果",
-      "positions": ["「0円で登録」のように無料を前に出すのが良い", "「無料」を外して具体的な文言にして改善（HighRise、microcopy.org）"],
+      "positions": [
+        "「0円で登録」のように無料を前に出すのが良い",
+        "「無料」を外して具体的な文言にして改善（HighRise、microcopy.org）"
+      ],
       "takeaway": "商材と客層しだい。BtoBではリードの質も含め、商談化率で評価して決める。"
     },
     {
       "topic": "追従CTAは効果があるか",
-      "positions": ["フッター固定でCVR +30〜35%（TETORI引用など、一次データ未確認）", "外したらCVR約20%改善（イメージウェーブ）"],
+      "positions": [
+        "フッター固定でCVR +30〜35%（TETORI引用など、一次データ未確認）",
+        "外したらCVR約20%改善（イメージウェーブ）"
+      ],
       "takeaway": "効果は実装品質（重なり・iOSでの挙動・表示タイミング）しだい。PCでは固定ヘッダー内CTAに読み替え、本文やフォームと重ならないよう制御する。"
     },
     {
       "topic": "角丸 vs 直角",
-      "positions": ["B2Cは角丸、B2Bは直角が勝ったとするまとめ（data-push、出典不明）", "丸型が優位とする調査（imaconnect、note）"],
+      "positions": [
+        "B2Cは角丸、B2Bは直角が勝ったとするまとめ（data-push、出典不明）",
+        "丸型が優位とする調査（imaconnect、note）"
+      ],
       "takeaway": "一般化はできない。ブランドトーンに合わせて決め、気になる場合は自社でテストする。"
     },
     {
       "topic": "No.1表示の扱い",
-      "positions": ["購入判断に約5割〜8割強が影響するマーケティング効果（消費者庁、GMOリサーチ＆AI）", "法的リスク: 2024年報告書以降、イメージ調査型のNo.1は事実上使えない（消費者庁）"],
+      "positions": [
+        "購入判断に約5割〜8割強が影響するマーケティング効果（消費者庁、GMOリサーチ＆AI）",
+        "法的リスク: 2024年報告書以降、イメージ調査型のNo.1は事実上使えない（消費者庁）"
+      ],
       "takeaway": "客観調査の4要件を満たせる場合のみ根拠を明記して使う。満たせなければ導入社数などの実数や実名事例で社会的証明する。「満足度No.1の大半が違法」といった調査会社の宣伝を兼ねる主張は割り引いて読む。"
     },
     {
       "topic": "初回割引の是非",
-      "positions": ["CVRは上がる（CPA重視）", "継続率・LTVは下がりうる（LTV重視、issoh）"],
+      "positions": [
+        "CVRは上がる（CPA重視）",
+        "継続率・LTVは下がりうる（LTV重視、issoh）"
+      ],
       "takeaway": "BtoBでは割引より無料トライアル・相談などのオファーが中心。CV数ではなく商談化・受注まで見て評価する。"
     },
     {
       "topic": "事例数値の信頼性全般",
-      "positions": ["DLPO・KAIZENなどツールベンダーの公開事例", "ブログの二次引用・海外事例の孫引き（母数・期間・有意性の記載なし）"],
+      "positions": [
+        "DLPO・KAIZENなどツールベンダーの公開事例",
+        "ブログの二次引用・海外事例の孫引き（母数・期間・有意性の記載なし）"
+      ],
       "takeaway": "両者を分けて扱い、事例数値は仮説の種にとどめて自社で検証する。"
     }
   ]

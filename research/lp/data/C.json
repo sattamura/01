@@ -19,11 +19,26 @@
       "btob_note": "BtoBでは「ベース白・ライトグレー／メイン＝コーポレートカラー／アクセント＝CTA専用1色」としてそのまま採用する（C-30参照）。",
       "caution": "5%の色を「メイン」と呼ぶ資料と「アクセント」と呼ぶ資料があり呼称が揺れるため、社内では「役割名＋比率」で定義する。比率そのものの効果検証データはない。",
       "sources": [
-        {"label": "HP（日本HP）", "url": "https://jp.ext.hp.com/techdevice/technologysc/creator_018/"},
-        {"label": "g-hill", "url": "https://g-hill.jp/lp/4940/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/183/"},
-        {"label": "Speaker Deck（6:3:1）", "url": "https://speakerdeck.com/i35_267/web-desin-marketing"},
-        {"label": "The News Lens", "url": "https://www.thenewslens.com/article/70718"}
+        {
+          "label": "HP（日本HP）",
+          "url": "https://jp.ext.hp.com/techdevice/technologysc/creator_018/"
+        },
+        {
+          "label": "g-hill",
+          "url": "https://g-hill.jp/lp/4940/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/183/"
+        },
+        {
+          "label": "Speaker Deck（6:3:1）",
+          "url": "https://speakerdeck.com/i35_267/web-desin-marketing"
+        },
+        {
+          "label": "The News Lens",
+          "url": "https://www.thenewslens.com/article/70718"
+        }
       ]
     },
     {
@@ -45,13 +60,37 @@
       "btob_note": "BtoBは青系が定番だが同業が青だらけで埋もれやすい。白＋コーポレートカラー＋CTA専用アクセントで信頼と識別性を両立させる（C-30）。",
       "caution": "出現頻度はギャラリー掲載作の集計でありCVRとの相関ではない。年齢層別の色嗜好の国内定量ソースは見つかっていない。",
       "sources": [
-        {"label": "RDLP（Ryuki Design）", "url": "https://rdlp.jp/lp-article/200317/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/79134/"},
-        {"label": "PC Watch（@Press）", "url": "https://pc.watch.impress.co.jp/docs/release/atpress/2154964.html"},
-        {"label": "ferret", "url": "https://ferret-plus.com/14782"},
-        {"label": "NSグラフィックス", "url": "https://nsgraphics.jp/lp-color-scheme/"},
-        {"label": "lp-web", "url": "https://lp-web.com/blog/beauty-clinic-lp/"}
-      ]
+        {
+          "label": "RDLP（Ryuki Design）",
+          "url": "https://rdlp.jp/lp-article/200317/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/79134/"
+        },
+        {
+          "label": "PC Watch（@Press）",
+          "url": "https://pc.watch.impress.co.jp/docs/release/atpress/2154964.html"
+        },
+        {
+          "label": "ferret",
+          "url": "https://ferret-plus.com/14782"
+        },
+        {
+          "label": "NSグラフィックス",
+          "url": "https://nsgraphics.jp/lp-color-scheme/"
+        },
+        {
+          "label": "lp-web",
+          "url": "https://lp-web.com/blog/beauty-clinic-lp/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "主要出典RDLP（rdlp.jp）はCloudflareで403、PC Watch（@Press）・NSグラフィックス・lp-webは許可外で読めず。ferret本文で青＝誠実・信頼、医療＝白・青・緑の傾向のみ確認。46,670件・2026年11月集計・イメージ構成比は検索スニペット上の情報のみで本文未読。",
+        "url": "https://ferret-plus.com/14782",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-03",
@@ -63,24 +102,55 @@
         "国内LPでは緑とオレンジが定番。赤はエラー・警告の連想からオレンジ寄りを推す記事もある",
         "HubSpot/Performableの「赤が緑に21%勝った」事例もCXLはコントラストと孤立の効果と解釈",
         "Midaの集計では「普遍的な勝ち色はない」",
-        "単発事例（建設SaaSでオレンジ→緑で問い合わせ+31%）は再現性が保証されない"
+        "単発事例（建設SaaSでオレンジ→緑で問い合わせ+31%）は再現性が保証されない",
+        "（本文確認）CXL: 「The CTA button color makes little difference on its own. Contrast does.」。Bingはリンクの青の色味調整で年間8,000万ドル増収とされ、慣れた色の効果も挙げている"
       ],
       "why": "色そのものより周囲から浮くこと（顕著性）が視線を集める。",
       "evidence": "consensus",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBではコーポレートカラーと被らないCTA専用色を1色決め、固定ヘッダー・FV・各セクション末のCTAで統一する。",
       "caution": "色の優劣は経験則・俗説（A/Bテスト結果は事例ごとに逆向きにもなる）。色だけを変えるより文言・配置・視覚的な重さを含めた検証のほうが効果が大きいとされる。",
       "sources": [
-        {"label": "Web学", "url": "https://www.webgaku.jp/column-detail/4be9c8ff-18d4-4fa9-a9fb-9ed0582c55f0"},
-        {"label": "naoq", "url": "https://naoq.net/cta-button-color/"},
-        {"label": "zero-s", "url": "https://zero-s.jp/labo/?p=10926"},
-        {"label": "SwipeKit", "url": "https://swipekit.link/lp/cta-button/"},
-        {"label": "STS Digital", "url": "https://sts-d.com/blog/web-asset/lpo/lp-cta-optimization-guide/"},
-        {"label": "CXL", "url": "https://cxl.com/blog/which-color-converts-the-best/"},
-        {"label": "Mida", "url": "https://mida.so/change-types/cta-color"},
-        {"label": "HubSpot", "url": "https://blog.hubspot.com/marketing/ab-testing-ctas"}
-      ]
+        {
+          "label": "Web学",
+          "url": "https://www.webgaku.jp/column-detail/4be9c8ff-18d4-4fa9-a9fb-9ed0582c55f0"
+        },
+        {
+          "label": "naoq",
+          "url": "https://naoq.net/cta-button-color/"
+        },
+        {
+          "label": "zero-s",
+          "url": "https://zero-s.jp/labo/?p=10926"
+        },
+        {
+          "label": "SwipeKit",
+          "url": "https://swipekit.link/lp/cta-button/"
+        },
+        {
+          "label": "STS Digital",
+          "url": "https://sts-d.com/blog/web-asset/lpo/lp-cta-optimization-guide/"
+        },
+        {
+          "label": "CXL",
+          "url": "https://cxl.com/blog/which-color-converts-the-best/"
+        },
+        {
+          "label": "Mida",
+          "url": "https://mida.so/change-types/cta-color"
+        },
+        {
+          "label": "HubSpot",
+          "url": "https://blog.hubspot.com/marketing/ab-testing-ctas"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "CXL本文で「HubSpotのクライアントサイトで赤ボタンが緑に21%勝った」こと、および「ボタン色単体の効果は小さく、効くのはコントラストと視覚的階層」との解釈を確認。国内記事とMidaは許可外で未確認。",
+        "url": "https://cxl.com/blog/which-color-converts-the-best/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-04",
@@ -101,19 +171,61 @@
       "btob_note": "PCでは本文16〜18px（意思決定層・中高年が多いBtoBは16〜17pxも可）、行間1.7〜1.8、見出し1.3〜1.5を採用（C-26）。フォーム入力欄の16px以上はスマホ流入用に維持する。",
       "caution": "14pxを許容するかは意見が割れる。デザインデータ上のpxと表示pxを混同しない。注釈を小さくしすぎると打消し表示として不適切とされるリスクがある。",
       "sources": [
-        {"label": "RDLP", "url": "https://rdlp.jp/qa/lp-font-size-lineheight-0219"},
-        {"label": "RDLP", "url": "https://rdlp.jp/qa/smartphone-lp-ui-size-0436"},
-        {"label": "STS Digital", "url": "https://sts-d.com/blog/web-asset/lp-production/mobile-first-lp-design/"},
-        {"label": "withcode", "url": "https://withcode.tech/media/webdesign-fontsize-optimization-description/"},
-        {"label": "omniweb", "url": "https://omniweb.jp/74-2/"},
-        {"label": "note", "url": "https://note.com/takerc/n/nfee75a2d4708"},
-        {"label": "brainy", "url": "https://brainy.ink/paper/mobile-font-size/ja"},
-        {"label": "nextage-tech", "url": "https://nextage-tech.com/blog/2026/05/26/post-6573/"},
-        {"label": "naoq", "url": "https://naoq.net/line-height-length-typography/"},
-        {"label": "withcode", "url": "https://withcode.tech/media/css-line-height-letter-spacing/"},
-        {"label": "remedia", "url": "https://www.remedia.co.jp/blog/posts/2023-05-web-typography/"},
-        {"label": "W3C jlreq-d", "url": "https://github.com/w3c/jlreq-d/discussions/110"}
-      ]
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/qa/lp-font-size-lineheight-0219"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/qa/smartphone-lp-ui-size-0436"
+        },
+        {
+          "label": "STS Digital",
+          "url": "https://sts-d.com/blog/web-asset/lp-production/mobile-first-lp-design/"
+        },
+        {
+          "label": "withcode",
+          "url": "https://withcode.tech/media/webdesign-fontsize-optimization-description/"
+        },
+        {
+          "label": "omniweb",
+          "url": "https://omniweb.jp/74-2/"
+        },
+        {
+          "label": "note",
+          "url": "https://note.com/takerc/n/nfee75a2d4708"
+        },
+        {
+          "label": "brainy",
+          "url": "https://brainy.ink/paper/mobile-font-size/ja"
+        },
+        {
+          "label": "nextage-tech",
+          "url": "https://nextage-tech.com/blog/2026/05/26/post-6573/"
+        },
+        {
+          "label": "naoq",
+          "url": "https://naoq.net/line-height-length-typography/"
+        },
+        {
+          "label": "withcode",
+          "url": "https://withcode.tech/media/css-line-height-letter-spacing/"
+        },
+        {
+          "label": "remedia",
+          "url": "https://www.remedia.co.jp/blog/posts/2023-05-web-typography/"
+        },
+        {
+          "label": "W3C jlreq-d",
+          "url": "https://github.com/w3c/jlreq-d/discussions/110"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "主要出典RDLPは403、他の多くは許可外。note（takeRC、2026年4月）で「本文16px以上、14pxは読む気をなくすサイズ、本文16〜18px基準」は確認したが、行間1.7〜1.8・見出し行間・32px書き出しの記述は確認できていない。",
+        "url": "https://note.com/takerc/n/nfee75a2d4708",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-05",
@@ -132,12 +244,30 @@
       "btob_note": "PCでも同値（字間0〜0.05em）。BtoBの大きめのFVキャッチ・H2にpaltを適用し、長い本文には適用しない。",
       "caution": "字間の数値は出典間で不一致の経験則（paltは技術仕様ありの定説）。長い本文にpaltをかけると読みにくくなるという意見がある。",
       "sources": [
-        {"label": "kumifont", "url": "https://www.kumifont.com/article/letter-spacing-japanese"},
-        {"label": "wunderstand", "url": "https://wunderstand.net/379/"},
-        {"label": "sakitoo", "url": "https://sakitoo.com/letter-spacing-keisan/"},
-        {"label": "hpbuild", "url": "https://www.hpbuild.net/blog/css/2025-12-21-css-letter-spacing"},
-        {"label": "ICS MEDIA", "url": "https://ics.media/en/entry/14087/"},
-        {"label": "W3C public-i18n-japanese", "url": "https://lists.w3.org/Archives/Public/public-i18n-japanese/2023JanMar/0004.html"}
+        {
+          "label": "kumifont",
+          "url": "https://www.kumifont.com/article/letter-spacing-japanese"
+        },
+        {
+          "label": "wunderstand",
+          "url": "https://wunderstand.net/379/"
+        },
+        {
+          "label": "sakitoo",
+          "url": "https://sakitoo.com/letter-spacing-keisan/"
+        },
+        {
+          "label": "hpbuild",
+          "url": "https://www.hpbuild.net/blog/css/2025-12-21-css-letter-spacing"
+        },
+        {
+          "label": "ICS MEDIA",
+          "url": "https://ics.media/en/entry/14087/"
+        },
+        {
+          "label": "W3C public-i18n-japanese",
+          "url": "https://lists.w3.org/Archives/Public/public-i18n-japanese/2023JanMar/0004.html"
+        }
       ]
     },
     {
@@ -159,10 +289,22 @@
       "btob_note": "PCメインのBtoBでは35〜40字（約560〜720px）を本文ブロック幅の上限として設計に組み込む（C-25）。",
       "caution": "スマホの字数は計算による推定と単一分野（メール）の目安。word-break: auto-phraseは対応ブラウザ限定。",
       "sources": [
-        {"label": "naoq", "url": "https://naoq.net/line-height-length-typography/"},
-        {"label": "withcode", "url": "https://withcode.tech/media/css-line-height-letter-spacing/"},
-        {"label": "Benchmark Email", "url": "https://www.benchmarkemail.com/jp/blog/blogsgood_text_email_for_smart_phone/"},
-        {"label": "ダイヤモンド・オンライン（神田昌典）", "url": "https://diamond.jp/articles/-/330098"}
+        {
+          "label": "naoq",
+          "url": "https://naoq.net/line-height-length-typography/"
+        },
+        {
+          "label": "withcode",
+          "url": "https://withcode.tech/media/css-line-height-letter-spacing/"
+        },
+        {
+          "label": "Benchmark Email",
+          "url": "https://www.benchmarkemail.com/jp/blog/blogsgood_text_email_for_smart_phone/"
+        },
+        {
+          "label": "ダイヤモンド・オンライン（神田昌典）",
+          "url": "https://diamond.jp/articles/-/330098"
+        }
       ]
     },
     {
@@ -184,13 +326,37 @@
       "btob_note": "BtoB・PCは一般LP（3〜4倍）とコーポレート（1.0〜1.5倍）の中間に置く。具体値はC-27（H1 36〜48px、H2 28〜32px）。",
       "caution": "数値の幅は出典ごとに差がある。",
       "sources": [
-        {"label": "ブラザー", "url": "https://www.brother.co.jp/product/printer/home/magazine/kiji65/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/70111/"},
-        {"label": "l-works", "url": "https://l-works.design/blog/jump-rate/"},
-        {"label": "webdesign-mame", "url": "https://webdesign-mame.com/design-basics/jump-rate/"},
-        {"label": "mo-no design", "url": "https://mo-no.design/blog/article/jumps/"},
-        {"label": "envision", "url": "https://envision-inc.jp/insights/column20"}
-      ]
+        {
+          "label": "ブラザー",
+          "url": "https://www.brother.co.jp/product/printer/home/magazine/kiji65/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/70111/"
+        },
+        {
+          "label": "l-works",
+          "url": "https://l-works.design/blog/jump-rate/"
+        },
+        {
+          "label": "webdesign-mame",
+          "url": "https://webdesign-mame.com/design-basics/jump-rate/"
+        },
+        {
+          "label": "mo-no design",
+          "url": "https://mo-no.design/blog/article/jumps/"
+        },
+        {
+          "label": "envision",
+          "url": "https://envision-inc.jp/insights/column20"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "掲載出典（ブラザー、RDLP、l-works等）はすべて403または許可外。出典外のnote記事（spark_branding_）でH1:本文＝3〜4倍、H2/H3:本文＝1.5〜2.5倍は確認したが、後者は「読み物」ではなく「中見出し」の比率で、高級・士業1.0〜1.5倍の記述はなかった。",
+        "url": "https://note.com/spark_branding_/n/nc9046324059c",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-08",
@@ -211,14 +377,41 @@
       "btob_note": "BtoB閲覧者は会社支給のWindowsノートPCが多いと想定されるため、游ゴシックの細さ問題とWindows表示（Meiryo等）の確認を必須にする。",
       "caution": "容量は実サイトでの計測例。フォント選定の好みは複数ソースの定説レベル。",
       "sources": [
-        {"label": "ICS MEDIA", "url": "https://ics.media/entry/250718/"},
-        {"label": "Zenn", "url": "https://zenn.dev/tak_dcxi/articles/588fbc205251043dc357"},
-        {"label": "vhcinfo", "url": "https://vhcinfo.org/post-5846/"},
-        {"label": "r-jc", "url": "https://www.r-jc.jp/news-blog/2454/"},
-        {"label": "ideamans notes", "url": "https://notes.ideamans.com/posts/2026/japanese-webfont-optimization.html"},
-        {"label": "Qiita", "url": "https://qiita.com/miyanaga/items/27c50ff9b53a799d05a8"},
-        {"label": "長谷川浩史", "url": "https://hasegawahiroshi.jp/4659"}
-      ]
+        {
+          "label": "ICS MEDIA",
+          "url": "https://ics.media/entry/250718/"
+        },
+        {
+          "label": "Zenn",
+          "url": "https://zenn.dev/tak_dcxi/articles/588fbc205251043dc357"
+        },
+        {
+          "label": "vhcinfo",
+          "url": "https://vhcinfo.org/post-5846/"
+        },
+        {
+          "label": "r-jc",
+          "url": "https://www.r-jc.jp/news-blog/2454/"
+        },
+        {
+          "label": "ideamans notes",
+          "url": "https://notes.ideamans.com/posts/2026/japanese-webfont-optimization.html"
+        },
+        {
+          "label": "Qiita",
+          "url": "https://qiita.com/miyanaga/items/27c50ff9b53a799d05a8"
+        },
+        {
+          "label": "長谷川浩史",
+          "url": "https://hasegawahiroshi.jp/4659"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "ICS MEDIA、Zenn、Qiita、ideamans等すべて許可外で読めず、Noto Sans 3ウェイト6.05MB・サブセット化90%以上削減を確認できなかった。",
+        "url": "https://ics.media/entry/250718/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-09",
@@ -238,11 +431,26 @@
       "btob_note": "BtoBは「信頼・論理」のトンマナのためゴシック中心が基本。明朝は高級・士業・コンサル系の見出しなど、ブランド人格を出したい箇所に限定する。",
       "caution": "印刷物の「長文は明朝」をWebにそのまま持ち込まない。",
       "sources": [
-        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/u/2014/10/31/18576"},
-        {"label": "富士フイルム", "url": "https://www.fujifilm.com/fb/ja/support/colorprint/howto/design/seminar-05"},
-        {"label": "Benchmark Email", "url": "https://www.benchmarkemail.com/jp/blog/how-to-choose-a-font-for-your-news-letter/"},
-        {"label": "Adobe", "url": "https://www.adobe.com/jp/creativecloud/roc/blog/design/web-fonts.html"},
-        {"label": "@IT", "url": "https://atmarkit.itmedia.co.jp/ait/articles/2008/13/news003.html"}
+        {
+          "label": "Web担当者Forum",
+          "url": "https://webtan.impress.co.jp/u/2014/10/31/18576"
+        },
+        {
+          "label": "富士フイルム",
+          "url": "https://www.fujifilm.com/fb/ja/support/colorprint/howto/design/seminar-05"
+        },
+        {
+          "label": "Benchmark Email",
+          "url": "https://www.benchmarkemail.com/jp/blog/how-to-choose-a-font-for-your-news-letter/"
+        },
+        {
+          "label": "Adobe",
+          "url": "https://www.adobe.com/jp/creativecloud/roc/blog/design/web-fonts.html"
+        },
+        {
+          "label": "@IT",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2008/13/news003.html"
+        }
       ]
     },
     {
@@ -265,12 +473,30 @@
       "btob_note": "BtoBは「強調少なめ」側を採用し、数字（実績・削減率など）と結論文に限定する。通販型のマーカー多用は信頼感を損ねるため持ち込まない。",
       "caution": "単品通販の記事LPでは黄色マーカー＋赤太字多用の文法が今も広く使われ、シニア・流し読み層には有効という実務感覚もある（検証データなし、論争点）。",
       "sources": [
-        {"label": "RDLP", "url": "https://rdlp.jp/qa/lp-emphasis-expression-0223"},
-        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/8519/"},
-        {"label": "NSグラフィックス", "url": "https://nsgraphics.jp/lp-font-size/"},
-        {"label": "東洋美術印刷", "url": "https://www.toyobijutsu-prt.co.jp/com-design/graphic-190/"},
-        {"label": "timewitch note", "url": "https://note.timewitch.jp/n/ne211e34883e5"},
-        {"label": "attonote", "url": "https://attonote.com/"}
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/qa/lp-emphasis-expression-0223"
+        },
+        {
+          "label": "x-buzz",
+          "url": "https://x-buzz.co.jp/lp/blog-lp/8519/"
+        },
+        {
+          "label": "NSグラフィックス",
+          "url": "https://nsgraphics.jp/lp-font-size/"
+        },
+        {
+          "label": "東洋美術印刷",
+          "url": "https://www.toyobijutsu-prt.co.jp/com-design/graphic-190/"
+        },
+        {
+          "label": "timewitch note",
+          "url": "https://note.timewitch.jp/n/ne211e34883e5"
+        },
+        {
+          "label": "attonote",
+          "url": "https://attonote.com/"
+        }
       ]
     },
     {
@@ -291,13 +517,34 @@
       "btob": "adapt",
       "btob_note": "PCメインでは基準幅を1920pxデザイン＋1280〜1920pxの実幅検証に読み替える（C-23）。2倍書き出しの考え方はプロダクトUIのスクリーンショットに適用する（C-30）。スマホ流入分は375px・360pxで崩れ確認のみ行う。",
       "sources": [
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/41607/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/200111/"},
-        {"label": "soreiine", "url": "https://soreiine.jp/magazine/design/smartphone-design-size-2026/"},
-        {"label": "HATCH LAB", "url": "https://lab.tryhatch.co.jp/lp/smartphon/"},
-        {"label": "SwipeKit", "url": "https://swipekit.link/lp/smartphon/"},
-        {"label": "Swipe LP Builder", "url": "http://swipe-lp-builder.net/"},
-        {"label": "HubSpot Japan", "url": "https://blog.hubspot.jp/website/landing-page-smartphone"}
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/41607/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/200111/"
+        },
+        {
+          "label": "soreiine",
+          "url": "https://soreiine.jp/magazine/design/smartphone-design-size-2026/"
+        },
+        {
+          "label": "HATCH LAB",
+          "url": "https://lab.tryhatch.co.jp/lp/smartphon/"
+        },
+        {
+          "label": "SwipeKit",
+          "url": "https://swipekit.link/lp/smartphon/"
+        },
+        {
+          "label": "Swipe LP Builder",
+          "url": "http://swipe-lp-builder.net/"
+        },
+        {
+          "label": "HubSpot Japan",
+          "url": "https://blog.hubspot.jp/website/landing-page-smartphone"
+        }
       ]
     },
     {
@@ -319,13 +566,34 @@
       "btob_note": "情報は網羅したまま余白でグループ化して整理するのがBtoBの落としどころ。1366×768ではFV内の縦余白を控えめにする。",
       "caution": "8pxグリッドは定説だが具体的なpx値は経験則。余白が多すぎると冗長でスクロール負担が増える。",
       "sources": [
-        {"label": "withcode", "url": "https://withcode.tech/media/web-design-multiples-of-8/"},
-        {"label": "rkpg", "url": "https://rkpg.net/web-design-whitespace/"},
-        {"label": "note（sui_pro）", "url": "https://note.com/sui_pro/n/ndf1f8cefd36b"},
-        {"label": "note（takerc）", "url": "https://note.com/takerc/n/nfee75a2d4708"},
-        {"label": "FASTCODING", "url": "https://fastcoding.jp/blog/all/html-css/css-spacing-design/"},
-        {"label": "shimizu-create", "url": "https://shimizu-create.com/2024/04/4299/"},
-        {"label": "g-hill", "url": "https://g-hill.jp/lp/4940/"}
+        {
+          "label": "withcode",
+          "url": "https://withcode.tech/media/web-design-multiples-of-8/"
+        },
+        {
+          "label": "rkpg",
+          "url": "https://rkpg.net/web-design-whitespace/"
+        },
+        {
+          "label": "note（sui_pro）",
+          "url": "https://note.com/sui_pro/n/ndf1f8cefd36b"
+        },
+        {
+          "label": "note（takerc）",
+          "url": "https://note.com/takerc/n/nfee75a2d4708"
+        },
+        {
+          "label": "FASTCODING",
+          "url": "https://fastcoding.jp/blog/all/html-css/css-spacing-design/"
+        },
+        {
+          "label": "shimizu-create",
+          "url": "https://shimizu-create.com/2024/04/4299/"
+        },
+        {
+          "label": "g-hill",
+          "url": "https://g-hill.jp/lp/4940/"
+        }
       ]
     },
     {
@@ -346,9 +614,18 @@
       "btob_note": "PCでは下部追従の代わりに固定ヘッダー右端のCTA（ボタン高40〜48px）が相当する（C-28）。スマホ流入用には44〜48pxを維持する。",
       "caution": "追従バナーが本文を覆う面積が大きすぎると閲覧の邪魔になり離脱を招く。",
       "sources": [
-        {"label": "web.dev", "url": "https://web.dev/articles/accessible-tap-targets?hl=ja"},
-        {"label": "Chrome Developers（Lighthouse）", "url": "https://developer.chrome.com/docs/lighthouse/seo/tap-targets?hl=ja"},
-        {"label": "Woobox", "url": "https://cdn.woobox.com/articles/mobile-landing-page-optimization"}
+        {
+          "label": "web.dev",
+          "url": "https://web.dev/articles/accessible-tap-targets?hl=ja"
+        },
+        {
+          "label": "Chrome Developers（Lighthouse）",
+          "url": "https://developer.chrome.com/docs/lighthouse/seo/tap-targets?hl=ja"
+        },
+        {
+          "label": "Woobox",
+          "url": "https://cdn.woobox.com/articles/mobile-landing-page-optimization"
+        }
       ]
     },
     {
@@ -369,12 +646,33 @@
       "btob_note": "横幅のあるPCこそZ/F型が使える。FVは左テキスト・右ビジュアルの2カラム（C-27）、長文説明はF型を前提に見出し・行頭に要点を置く。",
       "caution": "「Z型が普遍的」という説には検証によって否定的な結果もあり条件依存。",
       "sources": [
-        {"label": "NeUro+（ニューロブレインズ）", "url": "https://neu-brains.co.jp/neuro-plus/information/column/2317/"},
-        {"label": "anagrams", "url": "https://anagrams.jp/blog/visual-guidance/"},
-        {"label": "グラッドキューブ", "url": "https://www.glad-cube.com/blog/?p=61643"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/41604/"},
-        {"label": "FAXDM屋", "url": "https://www.faxdmya.com/saleswords/eyeflow"}
-      ]
+        {
+          "label": "NeUro+（ニューロブレインズ）",
+          "url": "https://neu-brains.co.jp/neuro-plus/information/column/2317/"
+        },
+        {
+          "label": "anagrams",
+          "url": "https://anagrams.jp/blog/visual-guidance/"
+        },
+        {
+          "label": "グラッドキューブ",
+          "url": "https://www.glad-cube.com/blog/?p=61643"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/41604/"
+        },
+        {
+          "label": "FAXDM屋",
+          "url": "https://www.faxdmya.com/saleswords/eyeflow"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "NeUro+（neu-brains.co.jp）・anagrams・グラッドキューブは許可外、RDLPは403。配置が配色より優先されるというアイトラッキング結果は未確認。",
+        "url": "https://neu-brains.co.jp/neuro-plus/information/column/2317/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-15",
@@ -393,12 +691,33 @@
       "btob_note": "BtoBでは実在の導入担当者・自社スタッフの写真で、決裁者・担当者層と近い人物を使い、目線をFVキャッチや資料DLボタンへ向ける。",
       "caution": "正面を向いた顔をコピーを読ませたいエリアの近くに置くと本文の読了を邪魔することがある。",
       "sources": [
-        {"label": "NeUro+（ニューロブレインズ）", "url": "https://neu-brains.co.jp/neuro-plus/information/column/2317/"},
-        {"label": "anagrams", "url": "https://anagrams.jp/blog/visual-guidance/"},
-        {"label": "note", "url": "https://note.com/serene_ram573/n/nc5d6a7e816c6"},
-        {"label": "vrz-design", "url": "https://vrz-design.com/eye-tracking-psychology-design/"},
-        {"label": "ACworks", "url": "https://blog.acworks.co.jp/lp-image-selection-guide/"}
-      ]
+        {
+          "label": "NeUro+（ニューロブレインズ）",
+          "url": "https://neu-brains.co.jp/neuro-plus/information/column/2317/"
+        },
+        {
+          "label": "anagrams",
+          "url": "https://anagrams.jp/blog/visual-guidance/"
+        },
+        {
+          "label": "note",
+          "url": "https://note.com/serene_ram573/n/nc5d6a7e816c6"
+        },
+        {
+          "label": "vrz-design",
+          "url": "https://vrz-design.com/eye-tracking-psychology-design/"
+        },
+        {
+          "label": "ACworks",
+          "url": "https://blog.acworks.co.jp/lp-image-selection-guide/"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "アイトラッキング比較の出典（NeUro+、anagrams）は許可外。note（いしたか、2026年1月）で「人は他者の視線の先を追うため視線の先に読ませたい情報やCTAを置く」は確認したが、顔の向き別の比較データは未確認。",
+        "url": "https://note.com/serene_ram573/n/nc5d6a7e816c6",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-16",
@@ -419,12 +738,30 @@
       "btob_note": "BtoBでは実在の人物・オフィス・実画面を基本にし、導入事例の担当者写真は会社名・役職とセットで見せる。見せる画面がないコンサル・SIは図解・イラストで代替（C-30）。",
       "caution": "CVRへの定量データは見つかっていない。AI生成人物画像は商用条件や実在人物誤認のリスク、架空人物を体験談に使うと景表法・ステマ規制の論点になる。",
       "sources": [
-        {"label": "ACworks", "url": "https://blog.acworks.co.jp/lp-image-selection-guide/"},
-        {"label": "rdbnr", "url": "https://rdbnr.jp/article/59"},
-        {"label": "マーケティング・サポート", "url": "https://www.mktg-support.co.jp/lp-image/"},
-        {"label": "undergraffiti", "url": "https://undergraffiti.com/insights/brand-visual-selection-three-layers"},
-        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/widget_introduction_2/"},
-        {"label": "leango", "url": "https://leango.co.jp/dejam/blog/article0375/"}
+        {
+          "label": "ACworks",
+          "url": "https://blog.acworks.co.jp/lp-image-selection-guide/"
+        },
+        {
+          "label": "rdbnr",
+          "url": "https://rdbnr.jp/article/59"
+        },
+        {
+          "label": "マーケティング・サポート",
+          "url": "https://www.mktg-support.co.jp/lp-image/"
+        },
+        {
+          "label": "undergraffiti",
+          "url": "https://undergraffiti.com/insights/brand-visual-selection-three-layers"
+        },
+        {
+          "label": "Squad beyond",
+          "url": "https://squadbeyond.com/blog/widget_introduction_2/"
+        },
+        {
+          "label": "leango",
+          "url": "https://leango.co.jp/dejam/blog/article0375/"
+        }
       ]
     },
     {
@@ -447,10 +784,22 @@
       "btob_note": "BtoBでは図解（仕組み・比較・導入フロー）と区切りの帯を中心にし、吹き出しは「現場の課題の声」に限定。リボン・矢印の多用は煽り感が出るため控える。",
       "caution": "「No.1」リボンなどは根拠表示がないと景表法上のリスクがある。装飾過多は強調過多（C-10）と同じ問題を起こす。",
       "sources": [
-        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/kijilp_sakusei/"},
-        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/8519/"},
-        {"label": "article-pro", "url": "https://article-pro.com/column/article-design/article-lp-design/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/70111/"}
+        {
+          "label": "Squad beyond",
+          "url": "https://squadbeyond.com/blog/kijilp_sakusei/"
+        },
+        {
+          "label": "x-buzz",
+          "url": "https://x-buzz.co.jp/lp/blog-lp/8519/"
+        },
+        {
+          "label": "article-pro",
+          "url": "https://article-pro.com/column/article-design/article-lp-design/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/70111/"
+        }
       ]
     },
     {
@@ -461,20 +810,39 @@
       "specifics": [
         "スマホ1画面は論理高さ約667〜844px",
         "WACUL（2019、BtoBのLP30件）: 縦の長さとCVRの相関は約-0.23で明確な傾向なし",
-        "同調査: FVで内容が完結しているLPはCVR 1.64倍"
+        "同調査: FVで内容が完結しているLPはCVR 1.64倍",
+        "（本文確認）同調査: CTAをFV中央に置くとCVR 1.32倍、CTAのテキストに補完的な文言を添えると1.45倍（ECのミカタ、2019年）"
       ],
       "why": "FVで価値を判断できないとスクロールされずに離脱される。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoB調査が根拠のため核になる。PCでは実際に見える高さ（約700〜750px、FV目安550〜750px）にキャッチ・ベネフィット・実績数字・CTAを収める（C-23、C-27）。",
       "caution": "サンプル30件と小さくBtoB限定。通販系では縦長LPのほうがROASが高いという実務報告（1200回以上のA/Bテストと主張）があり業態で逆の結論になりうる。",
       "sources": [
-        {"label": "Web担当者Forum（WACUL）", "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"},
-        {"label": "ECのミカタ", "url": "https://ecnomikata.com/ecnews/24023/"},
-        {"label": "anagrams", "url": "https://anagrams.jp/blog/lp-firstview-7-tips/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/200111/"}
-      ]
+        {
+          "label": "Web担当者Forum（WACUL）",
+          "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"
+        },
+        {
+          "label": "ECのミカタ",
+          "url": "https://ecnomikata.com/ecnews/24023/"
+        },
+        {
+          "label": "anagrams",
+          "url": "https://anagrams.jp/blog/lp-firstview-7-tips/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/200111/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "ECのミカタ（2019/10/24）でWACUL Lab.のB2B LP調査として「縦の長さとCVRは無関係」「FV完結型でCVR 1.64倍」を確認。LP30件・相関係数約-0.23は本記事に記載なし（Web担当者Forumは403）。",
+        "url": "https://ecnomikata.com/ecnews/marketing/24023/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-19",
@@ -494,12 +862,30 @@
       "btob_note": "BtoBは自然検索・比較検討・社内共有（コピー・翻訳）もあり得るためHTMLテキスト中心が前提。画像は製品UI・図解・ロゴに限定する。",
       "caution": "画像LPとHTML LPのCVRを直接比較したデータは見つかっていない（普及背景は複数ソースからの推論）。広告審査は画像内の文字もOCRで確認される前提で管理する。",
       "sources": [
-        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/lp-attracting-customers/"},
-        {"label": "Google 検索セントラル", "url": "https://developers.google.com/search/docs/advanced/guidelines/google-images?hl=ja"},
-        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/16034/"},
-        {"label": "長谷川浩史", "url": "https://hasegawahiroshi.jp/4659"},
-        {"label": "Wix", "url": "https://ja.wix.com/blog/2023/02/what-is-web-font/"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/14474"}
+        {
+          "label": "サングローブ",
+          "url": "https://www.sungrove.co.jp/lp-attracting-customers/"
+        },
+        {
+          "label": "Google 検索セントラル",
+          "url": "https://developers.google.com/search/docs/advanced/guidelines/google-images?hl=ja"
+        },
+        {
+          "label": "x-buzz",
+          "url": "https://x-buzz.co.jp/lp/blog-lp/16034/"
+        },
+        {
+          "label": "長谷川浩史",
+          "url": "https://hasegawahiroshi.jp/4659"
+        },
+        {
+          "label": "Wix",
+          "url": "https://ja.wix.com/blog/2023/02/what-is-web-font/"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/14474"
+        }
       ]
     },
     {
@@ -521,12 +907,33 @@
       "btob_note": "BtoBでも和文Webフォント・製品動画・高解像度スクリーンショットが重さの主因になるため、PCでもLCP 2.5秒以下を受け入れ基準にする。",
       "caution": "速度とCVRの関係は単一事例が中心。",
       "sources": [
-        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/lp_hyoujisokudo/"},
-        {"label": "ideamans notes", "url": "https://notes.ideamans.com/posts/2026/lcp-image-priority-loading.html"},
-        {"label": "e-pace", "url": "https://e-pace.co.jp/column/lp-improvement/"},
-        {"label": "web.dev", "url": "https://web.dev/articles/choose-the-right-image-format?hl=ja"},
-        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/14474"}
-      ]
+        {
+          "label": "Squad beyond",
+          "url": "https://squadbeyond.com/blog/lp_hyoujisokudo/"
+        },
+        {
+          "label": "ideamans notes",
+          "url": "https://notes.ideamans.com/posts/2026/lcp-image-priority-loading.html"
+        },
+        {
+          "label": "e-pace",
+          "url": "https://e-pace.co.jp/column/lp-improvement/"
+        },
+        {
+          "label": "web.dev",
+          "url": "https://web.dev/articles/choose-the-right-image-format?hl=ja"
+        },
+        {
+          "label": "ネットショップ担当者フォーラム",
+          "url": "https://netshop.impress.co.jp/node/14474"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "人材紹介の単一事例（Squad beyond）とLCP・WebP削減率の出典（ideamans、e-pace）は許可外。web.dev本文に30〜50%の数値はなかった。ネットショップ担当者フォーラムでスワイプ型LPのCVR 1.3倍・2.5倍以上と順序の悪いシナリオでCVR低下の記述のみ確認。",
+        "url": "https://netshop.impress.co.jp/node/14474",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-21",
@@ -545,10 +952,22 @@
       "btob_note": "BtoBは「高級・信頼」寄りの軸を基本に、ジャンプ率だけ中程度にする。広告バナー・展示会資料・営業資料とLPのトンマナを揃える。",
       "caution": "業種の定番に寄せすぎると差別化できない。",
       "sources": [
-        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/tone-and-manner/"},
-        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/e/2021/06/23/40364"},
-        {"label": "LINEヤフー for Business", "url": "https://www.lycbiz.com/jp/column/yahoo-ads/marketing/what-is-tone_manner/"},
-        {"label": "Speaker Deck", "url": "https://speakerdeck.com/i35_267/web-desin-marketing"}
+        {
+          "label": "KWM",
+          "url": "https://www.kwm.co.jp/blog/tone-and-manner/"
+        },
+        {
+          "label": "Web担当者Forum",
+          "url": "https://webtan.impress.co.jp/e/2021/06/23/40364"
+        },
+        {
+          "label": "LINEヤフー for Business",
+          "url": "https://www.lycbiz.com/jp/column/yahoo-ads/marketing/what-is-tone_manner/"
+        },
+        {
+          "label": "Speaker Deck",
+          "url": "https://speakerdeck.com/i35_267/web-desin-marketing"
+        }
       ]
     },
     {
@@ -572,12 +991,30 @@
       "btob_note": "BtoBでも機能比較表・料金・セキュリティ要件・FAQなどで網羅性が求められる。情報は削らず余白でグループ化して整理する（C-12）。",
       "caution": "「ハイコンテクスト文化だから情報が多い」という説明は論理的に逆向きで裏付けもない（俗説）。BtoBのWACUL調査では縦長とCVRに相関はなかった。",
       "sources": [
-        {"label": "livedoor news", "url": "https://news.livedoor.com/article/detail/23282128/"},
-        {"label": "s-bokan", "url": "https://www.s-bokan.com/blog/post-43034/"},
-        {"label": "galactus", "url": "https://galactus.co.jp/blog/japanese-website-information-density/"},
-        {"label": "note（tishow）", "url": "https://note.com/tishow/n/n550e4f5e971e"},
-        {"label": "note（hiradairaheipei）", "url": "https://note.com/hiradairaheipei/n/n37741f67f91f"},
-        {"label": "replware", "url": "https://replware.substack.com/p/context"}
+        {
+          "label": "livedoor news",
+          "url": "https://news.livedoor.com/article/detail/23282128/"
+        },
+        {
+          "label": "s-bokan",
+          "url": "https://www.s-bokan.com/blog/post-43034/"
+        },
+        {
+          "label": "galactus",
+          "url": "https://galactus.co.jp/blog/japanese-website-information-density/"
+        },
+        {
+          "label": "note（tishow）",
+          "url": "https://note.com/tishow/n/n550e4f5e971e"
+        },
+        {
+          "label": "note（hiradairaheipei）",
+          "url": "https://note.com/hiradairaheipei/n/n37741f67f91f"
+        },
+        {
+          "label": "replware",
+          "url": "https://replware.substack.com/p/context"
+        }
       ]
     },
     {
@@ -592,21 +1029,44 @@
         "確認幅: 1280 / 1366 / 1440 / 1536 / 1920px",
         "1536×864でもブラウザUIを除くと見えるのは約700〜750px（本調査による推定）",
         "PC FVの高さ目安: 550〜650px、または550〜750px（出典で差あり）",
-        "2560px以上は背景を全幅で伸ばしコンテンツ幅は固定"
+        "2560px以上は背景を全幅で伸ばしコンテンツ幅は固定",
+        "（本文確認）StatCounter 2026年11月の日本デスクトップ: 1920×1080 30.03%、1536×864 8.72%、2560×1440 7.22%、1366×768 4.73%、1280×720 3.81%",
+        "（本文確認）WACULデジマブログ（note、2026年2月）はPCのFV高さ700〜800px、コンテンツ幅最大1200px程度を目安としている"
       ],
       "why": "FVの評価は実際に見える領域で決まり、フルHDでもブラウザを全画面で見ているとは限らない。",
       "evidence": "data",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoB閲覧者は会社支給のWindowsノートPC（表示倍率125%）が多いと想定し、1366×768・1536×864を最重要の検証環境にする。",
       "caution": "StatCounterは全サイト集計でBtoB閲覧者に限らない。「BtoBは社用ノートPCが多い」は経験則のため、自社GA4で解像度・ビューポートを必ず確認する。",
       "sources": [
-        {"label": "StatCounter", "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/japan"},
-        {"label": "StatCounter", "url": "https://gs.statcounter.com/screen-resolution-stats/desktop-tablet-console/japan"},
-        {"label": "WACUL", "url": "https://wacul-ai.com/blog/access-analysis/lp-fastreview/"},
-        {"label": "スピリッツ", "url": "https://spirits-ltd.com/media/lp-first-view/"},
-        {"label": "note（WACUL）", "url": "https://note.com/wacul/n/naa1009fb9614"}
-      ]
+        {
+          "label": "StatCounter",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/japan"
+        },
+        {
+          "label": "StatCounter",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop-tablet-console/japan"
+        },
+        {
+          "label": "WACUL",
+          "url": "https://wacul-ai.com/blog/access-analysis/lp-fastreview/"
+        },
+        {
+          "label": "スピリッツ",
+          "url": "https://spirits-ltd.com/media/lp-first-view/"
+        },
+        {
+          "label": "note（WACUL）",
+          "url": "https://note.com/wacul/n/naa1009fb9614"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "StatCounterのCSV（日本・デスクトップ、2026年6〜7月）で1920×1080 21.92%、1536×864 7.21%、2560×1440 5.67%、1366×768 4.19%、1280×720 3.9%を確認。WACULブログでPC FV高さ550〜650pxを確認。",
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/japan",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-24",
@@ -627,11 +1087,26 @@
       "btob_note": "PC・BtoBの基本グリッドとしてそのまま採用。幅を制限するのは文章ブロックだけにする。",
       "caution": "段落幅は行長（35〜40字）からの推論。",
       "sources": [
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/41607/"},
-        {"label": "SwipeKit", "url": "https://swipekit.link/lp/first-view/"},
-        {"label": "HATCH LAB", "url": "https://lab.tryhatch.co.jp/lp/first-view/"},
-        {"label": "monochrome17", "url": "https://monochrome17.com/webdesign/web-design-strory07/"},
-        {"label": "shimizu-create", "url": "https://shimizu-create.com/2024/04/4299/"}
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/41607/"
+        },
+        {
+          "label": "SwipeKit",
+          "url": "https://swipekit.link/lp/first-view/"
+        },
+        {
+          "label": "HATCH LAB",
+          "url": "https://lab.tryhatch.co.jp/lp/first-view/"
+        },
+        {
+          "label": "monochrome17",
+          "url": "https://monochrome17.com/webdesign/web-design-strory07/"
+        },
+        {
+          "label": "shimizu-create",
+          "url": "https://shimizu-create.com/2024/04/4299/"
+        }
       ]
     },
     {
@@ -654,11 +1129,26 @@
       "btob_note": "PC・BtoBのタイポグラフィ基準値としてそのまま採用する。",
       "caution": "行間1.5を目安とする出典もあるが、和文では詰まって見えるため1.7前後を推奨。",
       "sources": [
-        {"label": "SwipeKit", "url": "https://swipekit.link/lp/first-view/"},
-        {"label": "HATCH LAB", "url": "https://lab.tryhatch.co.jp/lp/first-view/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/qa/lp-font-size-lineheight-0219"},
-        {"label": "naoq", "url": "https://naoq.net/line-height-length-typography/"},
-        {"label": "withcode", "url": "https://withcode.tech/media/css-line-height-letter-spacing/"}
+        {
+          "label": "SwipeKit",
+          "url": "https://swipekit.link/lp/first-view/"
+        },
+        {
+          "label": "HATCH LAB",
+          "url": "https://lab.tryhatch.co.jp/lp/first-view/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/qa/lp-font-size-lineheight-0219"
+        },
+        {
+          "label": "naoq",
+          "url": "https://naoq.net/line-height-length-typography/"
+        },
+        {
+          "label": "withcode",
+          "url": "https://withcode.tech/media/css-line-height-letter-spacing/"
+        }
       ]
     },
     {
@@ -679,10 +1169,22 @@
       "btob_note": "PC・BtoBの見出しスケールとしてそのまま採用する。",
       "caution": "BtoB特化の数値は一般則からの推論。広告流入向けのリード獲得LP（資料DL目的）ではキャッチを3倍超にして「課題＋ベネフィット」を一言で打ち出す例も多い。",
       "sources": [
-        {"label": "l-works", "url": "https://l-works.design/blog/jump-rate/"},
-        {"label": "envision", "url": "https://envision-inc.jp/insights/column20"},
-        {"label": "webdesign-mame", "url": "https://webdesign-mame.com/design-basics/jump-rate/"},
-        {"label": "ブラザー", "url": "https://www.brother.co.jp/product/printer/home/magazine/kiji65/"}
+        {
+          "label": "l-works",
+          "url": "https://l-works.design/blog/jump-rate/"
+        },
+        {
+          "label": "envision",
+          "url": "https://envision-inc.jp/insights/column20"
+        },
+        {
+          "label": "webdesign-mame",
+          "url": "https://webdesign-mame.com/design-basics/jump-rate/"
+        },
+        {
+          "label": "ブラザー",
+          "url": "https://www.brother.co.jp/product/printer/home/magazine/kiji65/"
+        }
       ]
     },
     {
@@ -706,15 +1208,45 @@
       "btob_note": "BtoB・PCのFVの標準型としてそのまま採用する。",
       "caution": "フォーム一体型の効果は単一ソース（制作会社の推奨）。検討初期の訪問者には押しつけに見える可能性があり、資料DLのような軽いCVと組み合わせるのが無難。",
       "sources": [
-        {"label": "社構", "url": "https://shakou-inc.co.jp/lp/btob-lp-create/"},
-        {"label": "renue", "url": "https://renue.co.jp/posts/btob-landing-page-creation-high-cvr-structure-design-guide"},
-        {"label": "dmcj", "url": "https://dmcj.jp/list/lp/lp-btob-create/"},
-        {"label": "stock-sun", "url": "https://stock-sun.com/column/btob-company-lp/"},
-        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/3975/"},
-        {"label": "semuis", "url": "https://semuis.jp/btob-landing-page/"},
-        {"label": "stock-sun", "url": "https://stock-sun.com/column/lp-first-view/"},
-        {"label": "Web担当者Forum（WACUL）", "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"}
-      ]
+        {
+          "label": "社構",
+          "url": "https://shakou-inc.co.jp/lp/btob-lp-create/"
+        },
+        {
+          "label": "renue",
+          "url": "https://renue.co.jp/posts/btob-landing-page-creation-high-cvr-structure-design-guide"
+        },
+        {
+          "label": "dmcj",
+          "url": "https://dmcj.jp/list/lp/lp-btob-create/"
+        },
+        {
+          "label": "stock-sun",
+          "url": "https://stock-sun.com/column/btob-company-lp/"
+        },
+        {
+          "label": "x-buzz",
+          "url": "https://x-buzz.co.jp/lp/blog-lp/3975/"
+        },
+        {
+          "label": "semuis",
+          "url": "https://semuis.jp/btob-landing-page/"
+        },
+        {
+          "label": "stock-sun",
+          "url": "https://stock-sun.com/column/lp-first-view/"
+        },
+        {
+          "label": "Web担当者Forum（WACUL）",
+          "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"
+        }
+      ],
+      "check": {
+        "status": "unreachable",
+        "note": "社構・renue・dmcj・x-buzz・semuisは許可外、stock-sunとWeb担当者Forumは403。WACULのFV完結1.64倍のみC-18でECのミカタにより確認済み。左右比率、ロゴ3〜5社、フォーム一体型の記述は未確認。",
+        "url": "https://ecnomikata.com/ecnews/marketing/24023/",
+        "date": "2026-12-02"
+      }
     },
     {
       "id": "C-28",
@@ -735,9 +1267,18 @@
       "btob_note": "PC・BtoBのCTA配置の標準としてそのまま採用する。",
       "caution": "PCの固定ヘッダーCTAに関する国内の定量データは見つかっていない。グローバルナビは離脱の出口になる。",
       "sources": [
-        {"label": "Woobox", "url": "https://cdn.woobox.com/articles/mobile-landing-page-optimization"},
-        {"label": "local-mp", "url": "https://local-mp.co.jp/media/columns/btob-lp-design/"},
-        {"label": "studio-goro", "url": "https://studio-goro.com/column/knowledge/btob_lp"}
+        {
+          "label": "Woobox",
+          "url": "https://cdn.woobox.com/articles/mobile-landing-page-optimization"
+        },
+        {
+          "label": "local-mp",
+          "url": "https://local-mp.co.jp/media/columns/btob-lp-design/"
+        },
+        {
+          "label": "studio-goro",
+          "url": "https://studio-goro.com/column/knowledge/btob_lp"
+        }
       ]
     },
     {
@@ -760,14 +1301,38 @@
       "btob_note": "BtoBの配色ルールとしてそのまま採用する。",
       "caution": "青＝信頼は定説、白・青最多は出現頻度データ（CVR相関ではない）、配色のCVR効果は実証データなし。",
       "sources": [
-        {"label": "itto-create", "url": "https://itto-create.co.jp/column/koukoku-sikisai_sinrigaku/"},
-        {"label": "the-bridge", "url": "https://the-bridge.jp/homepage-color-impression/"},
-        {"label": "ddm-cosmo", "url": "https://ddm-cosmo.com/hp_column/22509/"},
-        {"label": "coosy", "url": "https://coosy.co.jp/blog/corporate-site-color/"},
-        {"label": "g-hill", "url": "https://g-hill.jp/lp/4940/"},
-        {"label": "g-hill", "url": "https://g-hill.jp/homepage/5260/"},
-        {"label": "web-tantou", "url": "https://web-tantou.com/article/article16/"},
-        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/200317/"}
+        {
+          "label": "itto-create",
+          "url": "https://itto-create.co.jp/column/koukoku-sikisai_sinrigaku/"
+        },
+        {
+          "label": "the-bridge",
+          "url": "https://the-bridge.jp/homepage-color-impression/"
+        },
+        {
+          "label": "ddm-cosmo",
+          "url": "https://ddm-cosmo.com/hp_column/22509/"
+        },
+        {
+          "label": "coosy",
+          "url": "https://coosy.co.jp/blog/corporate-site-color/"
+        },
+        {
+          "label": "g-hill",
+          "url": "https://g-hill.jp/lp/4940/"
+        },
+        {
+          "label": "g-hill",
+          "url": "https://g-hill.jp/homepage/5260/"
+        },
+        {
+          "label": "web-tantou",
+          "url": "https://web-tantou.com/article/article16/"
+        },
+        {
+          "label": "RDLP",
+          "url": "https://rdlp.jp/lp-article/200317/"
+        }
       ]
     },
     {
@@ -792,12 +1357,30 @@
       "btob_note": "SaaS・ツール系BtoBの中核ビジュアル。見せる画面がないコンサル・SIは図解・イラストで代替する。",
       "caution": "「1枚に絞る・装飾を抑える」は単一ソース（海外のLPデザイン解説）、動画の効果は経験則。自動再生動画・GIFはLCPを悪化させ、古いUIの放置は不信感につながるため更新運用を決めておく。",
       "sources": [
-        {"label": "We Design Landing Pages", "url": "https://wedesignlandingpages.com/blog/saas-lp-no-product-screenshot"},
-        {"label": "ジオコード", "url": "https://www.geo-code.co.jp/webdev/mag/saas-landing-page-basics/"},
-        {"label": "local-mp", "url": "https://local-mp.co.jp/media/columns/saas-lp-design/"},
-        {"label": "flagout", "url": "https://flagout.co.jp/btob-saas-lp-design/"},
-        {"label": "grill", "url": "https://grill.co.jp/marketing-log/10054/"},
-        {"label": "nocoderi", "url": "https://nocoderi.co.jp/2025/05/01/"}
+        {
+          "label": "We Design Landing Pages",
+          "url": "https://wedesignlandingpages.com/blog/saas-lp-no-product-screenshot"
+        },
+        {
+          "label": "ジオコード",
+          "url": "https://www.geo-code.co.jp/webdev/mag/saas-landing-page-basics/"
+        },
+        {
+          "label": "local-mp",
+          "url": "https://local-mp.co.jp/media/columns/saas-lp-design/"
+        },
+        {
+          "label": "flagout",
+          "url": "https://flagout.co.jp/btob-saas-lp-design/"
+        },
+        {
+          "label": "grill",
+          "url": "https://grill.co.jp/marketing-log/10054/"
+        },
+        {
+          "label": "nocoderi",
+          "url": "https://nocoderi.co.jp/2025/05/01/"
+        }
       ]
     },
     {
@@ -810,17 +1393,28 @@
         "「No.1」リボンなどは根拠の表示がないと景表法上のリスク",
         "体験談に架空の人物写真を使うことは景表法・ステマ規制の論点",
         "AI生成の人物画像は商用利用条件や実在人物と誤認されるリスク",
-        "広告審査では画像内の文字もOCRなどで確認される"
+        "広告審査では画像内の文字もOCRなどで確認される",
+        "（本文確認）消費者庁（平成30年）: 「個人の感想です」等の打消し表示に気付いても、体験談から受ける「大体の人が効果を得られる」という認識はほとんど変わらないとされる",
+        "（本文確認）消費者庁「No.1表示に関する実態調査報告書」（令和6年9月）: 調査根拠を注記しても、記載位置・文字の大きさ・色等で一般消費者に明瞭でなければ表示内容と調査結果が適切に対応しているとはいえない"
       ],
       "why": "表示の大きさや根拠の有無そのものが法令上の適否に関わる。",
       "evidence": "heuristic",
-      "verify": true,
+      "verify": false,
       "btob": "core",
       "btob_note": "BtoBでも「導入社数No.1」「シェアNo.1」の根拠表示、導入事例の実在性（社名・人物の許諾）が必要。詳細は法務担当の資料で確認する。",
       "caution": "元調査では法務論点は「詳細は別担当」としており、法令の原典は確認していない。",
       "sources": [
-        {"label": "leango", "url": "https://leango.co.jp/dejam/blog/article0375/"}
-      ]
+        {
+          "label": "leango",
+          "url": "https://leango.co.jp/dejam/blog/article0375/"
+        }
+      ],
+      "check": {
+        "status": "confirmed",
+        "note": "掲載出典leangoは許可外のため消費者庁の一次資料で確認。打消し表示の適否は文字の大きさ・強調表示とのバランス・配置等で総合判断されること、体験談のねつ造は不当表示のおそれ、No.1表示の注記も文字の大きさ等で不明瞭なら不適切とされることを確認。AI生成画像・広告審査OCRの記述は未確認。",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/fair_labeling_180607_0004.pdf",
+        "date": "2026-12-02"
+      }
     }
   ],
   "debates": [
