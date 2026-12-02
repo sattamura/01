@@ -483,6 +483,220 @@
 
 ---
 
+## 8. PC・BtoB向けの目安
+
+最終成果物の対象（BtoB・PCメイン）に合わせた追補です。1〜7のスマホの知見はそのまま有効で、この章はPCでの目安を上書き・補足します。追加調査も WebSearch の抜粋ベースです（WebFetch は一部ドメインで不可）。
+
+### 8-1. 想定ビューポート（1366 / 1440 / 1920）
+- 原則: デザインは 1920px 幅で作る。ただし検証は「実際に表示される幅と高さ」で行う。BtoBの閲覧者は会社支給のWindowsノートPC（表示倍率125%）が多いと想定し、1366〜1536px 幅でも崩れず、ファーストビューが収まることを必須条件にする。
+- 具体ルール/数値:
+  - 日本のデスクトップ解像度シェア（StatCounter、2026年6〜7月）:
+
+    | 解像度 | シェア |
+    |---|---|
+    | 1920×1080 | 約20〜23%（最多） |
+    | 1536×864 | 約7%（1920のノートPCを125%拡大表示したときの論理解像度） |
+    | 2560×1440 | 約5.5% |
+    | 1366×768 | 約4% |
+    | 1280×720 | 約4% |
+
+  - 1440×900（MacBook系）は上位に出ないが、デザイナーの作業環境としては多い。
+  - 確認すべき幅: 1280 / 1366 / 1440 / 1536 / 1920px。
+  - 見えている高さ: 1536×864 の画面でも、ブラウザのUIを除くと実際に見えるのは約 700〜750px（本調査による推定）。
+  - PCファーストビューの高さの目安: 550〜650px、または 550〜750px（出典によって差がある）。
+- なぜ効くか: ファーストビューの評価は「実際に見える領域」で決まる。フルHDのモニターでも、ブラウザを全画面で見ているとは限らない。
+- 根拠の強さ:
+  - 解像度シェア: データあり（StatCounter）。
+  - 「BtoBは社用ノートPCが多い」: 経験則（BtoB閲覧者に限った端末データは今回見つからず）。
+- 出典:
+  - https://gs.statcounter.com/screen-resolution-stats/desktop/japan
+  - https://gs.statcounter.com/screen-resolution-stats/desktop-tablet-console/japan
+  - https://wacul-ai.com/blog/access-analysis/lp-fastreview/
+  - https://spirits-ltd.com/media/lp-first-view/
+  - https://note.com/wacul/n/naa1009fb9614
+- 例外・注意:
+  - StatCounter は全サイトの集計で、BtoBの閲覧者に限ったものではない。自社の GA4 で解像度とビューポートを必ず確認する。
+  - 2560px 以上の大画面では、背景は全幅で伸ばし、コンテンツ幅は固定する。
+
+### 8-2. コンテンツ幅
+- 原則: 背景は全幅、コンテンツは 1000〜1200px で中央寄せにする。本文テキストのブロックはさらに狭く、640〜800px に制限する。
+- 具体ルール/数値:
+  - コンテンツ幅 1000〜1200px（1200px 前後が一般的）。1366px の画面で左右に余白が残るよう、1080〜1160px にする選択肢もある。
+  - 本文の段落幅は最大 640〜720px 程度。16px × 40字 = 640px（この上限は本調査による計算）。
+  - 左右の最小パディングは 24〜40px（経験則）。
+- なぜ効くか: 1行が長すぎると、行頭へ戻る視線移動が増えて読みにくい。
+- 根拠の強さ: 複数ソースの定説（コンテンツ幅）。段落幅は 2-4 の行長からの推論。
+- 出典:
+  - https://rdlp.jp/lp-article/41607/
+  - https://swipekit.link/lp/first-view/
+  - https://lab.tryhatch.co.jp/lp/first-view/
+  - https://monochrome17.com/webdesign/web-design-strory07/
+  - https://shimizu-create.com/2024/04/4299/
+- 例外・注意: 比較表や料金表、プロダクトのスクリーンショットは、1200px いっぱいまで使ってよい。幅を制限するのは文章ブロックだけにする。
+
+### 8-3. 本文サイズ・行長・行間（PC）
+- 原則: PC本文は 16px（〜18px）。1行は全角 35〜40 字、行間は 1.7〜1.8。
+- 具体ルール/数値:
+  - 本文: 16px 以上（意思決定層・中高年の読者が多いBtoBでは 16〜17px も可）。
+  - キャッチコピー: 24px 以上。
+  - 注釈: 12〜13px。
+  - 行間: 本文 1.7〜1.8。見出し 1.3〜1.5。
+  - 行長: 全角 35〜40 字（約 560〜720px）。
+  - 字間: 0〜0.05em（2-3 と同じ）。
+- なぜ効くか: PCは視距離が長いため、16px でも小さく感じない。行長の制限は可読性の基本。
+- 根拠の強さ: 複数ソースの定説。
+- 出典:
+  - https://swipekit.link/lp/first-view/
+  - https://lab.tryhatch.co.jp/lp/first-view/
+  - https://rdlp.jp/qa/lp-font-size-lineheight-0219
+  - https://naoq.net/line-height-length-typography/
+  - https://withcode.tech/media/css-line-height-letter-spacing/
+- 例外・注意: 行間 1.5 を目安とする出典もある。和文では 1.5 はやや詰まって見えるため、1.7 前後を推奨する。
+
+### 8-4. 見出しのジャンプ率（PC・BtoB）
+- 原則: BtoB は「信頼・論理」のトンマナのため、ジャンプ率は中程度にする。ファーストビューのキャッチだけを大きくし、セクション見出しは抑える。
+- 具体ルール/数値（本文 16px の場合）:
+
+  | 要素 | サイズ | ジャンプ率 |
+  |---|---|---|
+  | ファーストビューのキャッチ（H1） | 36〜48px | 2.25〜3倍 |
+  | セクション見出し（H2） | 28〜32px | 1.75〜2倍 |
+  | H3 | 20〜22px | — |
+  | 本文 | 16px | 1倍 |
+
+  - 一般論として、LP全体は 3〜4 倍、士業・コーポレートは 1.0〜1.5 倍。BtoB の LP はその中間に置く。
+- なぜ効くか: ジャンプ率が高すぎると、ポップで煽った印象になり、BtoB の信頼感と衝突する。低すぎると、流し読みで情報の階層が伝わらない。
+- 根拠の強さ: 経験則（BtoB に特化した数値は、2-5 の一般則からの推論）。
+- 出典:
+  - https://l-works.design/blog/jump-rate/
+  - https://envision-inc.jp/insights/column20
+  - https://webdesign-mame.com/design-basics/jump-rate/
+  - https://www.brother.co.jp/product/printer/home/magazine/kiji65/
+- 例外・注意: 広告流入向けのリード獲得LP（資料DL目的）では、キャッチを 3 倍超にして「課題＋ベネフィット」を一言で打ち出す例も多い。
+
+### 8-5. 2カラムのファーストビュー
+- 原則: PCのファーストビューは、左にテキスト（課題・キャッチ・ベネフィット・実績数字・CTA）、右にビジュアル（プロダクトUI）を置く2カラムが定番。リード獲得型では、右側をフォームにする「フォーム一体・ファーストビュー完結型」も有力。
+- 具体ルール/数値:
+  - ファーストビューの要素はキャッチ・ビジュアル・CTA の3つに絞る。
+  - 信頼要素（導入社数・シェアなどの数字、導入企業ロゴ3〜5社）をファーストビュー内かその直下に置く。ロゴは社名テキストではなく画像で見せる。
+  - CVは1つに絞る（例: 資料DLのみ）。
+  - WACUL の調査: ファーストビューで内容が完結するLPは、CVR が 1.64 倍（5-1）。
+  - 左右の比率は 5:5〜6:4 程度（経験則）。
+  - フォーム一体型の場合: 項目は最小限に絞る。フォームの高さが 1366×768 の画面で見切れないようにする。
+- なぜ効くか:
+  - F型・Z型の視線では左上から読み始めるため、テキストが左にあると最初に読まれる。
+  - 右の画面イメージは「何のツールか」を一瞬で伝える。
+  - フォーム一体型は、スクロールせずに行動へ移れる。
+- 根拠の強さ:
+  - 2カラムは複数ソースの定説。
+  - ファーストビュー完結: データあり（WACUL、BtoB 30件）。
+  - フォーム一体型の効果: 単一ソース（制作会社の推奨）。
+- 出典:
+  - https://shakou-inc.co.jp/lp/btob-lp-create/
+  - https://renue.co.jp/posts/btob-landing-page-creation-high-cvr-structure-design-guide
+  - https://dmcj.jp/list/lp/lp-btob-create/
+  - https://stock-sun.com/column/btob-company-lp/
+  - https://x-buzz.co.jp/lp/blog-lp/3975/
+  - https://semuis.jp/btob-landing-page/
+  - https://stock-sun.com/column/lp-first-view/
+  - https://webtan.impress.co.jp/n/2019/10/28/34329
+- 例外・注意:
+  - スマホでは1カラムに落とす。順序はテキスト → ビジュアル → CTA で、フォームはファーストビューの下に置く。
+  - フォーム一体型は、検討初期の訪問者には「押しつけ」に見える可能性がある。資料DLのような軽いCVと組み合わせるのが無難。
+
+### 8-6. 固定ヘッダーのCTA
+- 原則: PCではスクロールしても上部に残る固定ヘッダーの右端にCTAを置き、どの位置からでも行動できるようにする。主CTA（例: 資料DL）を塗りボタン、副CTA（例: 問い合わせ・デモ）を線ボタンにして、2つまでに抑える。
+- 具体ルール/数値（いずれも経験則）:
+  - ヘッダーの高さ 60〜80px。ボタンの高さ 40〜48px。
+  - 主CTAはアクセント色（1-3）で塗る。
+  - スマホの下部追従CTA（3-3）に当たるのが、PCでは固定ヘッダー。
+- なぜ効くか: BtoB の閲覧者は比較検討のために長く読み進める。読み終えた位置ですぐ行動できると、CVの取りこぼしが減る。
+- 根拠の強さ: 経験則（固定CTA は LP チェックリストの定番だが、PC の固定ヘッダーCTA に関する国内の定量データは見つからず）。
+- 出典:
+  - https://cdn.woobox.com/articles/mobile-landing-page-optimization （sticky primary CTA）
+  - https://local-mp.co.jp/media/columns/btob-lp-design/
+  - https://studio-goro.com/column/knowledge/btob_lp
+- 例外・注意:
+  - 広告用LPでは、グローバルナビ（他ページへのリンク）を置くと離脱の出口になる。ヘッダーにはロゴとCTAだけを置く。
+  - 1366×768 の画面では縦の領域が貴重なので、ヘッダーは低めにする。
+
+### 8-7. BtoBの配色とトンマナ（青系＝信頼の是非、コーポレートカラーとの関係）
+- 原則:
+  - 青・ネイビー系は「信頼・誠実・知性」の定番で、BtoB・IT・金融・製造で多く使われる。
+  - ただし同業が青だらけのため、差別化にはならない。
+  - 「ベースは白・ライトグレー、メインはコーポレートカラー、アクセントは CTA 専用の1色」で、信頼と識別性を両立させる。
+- 具体ルール/数値:
+  - ベース（約70%）: 白・ライトグレー。
+  - メイン（約25%）: 青・ネイビー・グリーン、または自社のコーポレートカラー。
+  - アクセント（約5%）: オレンジ・紫・ターコイズなどで革新性を出し、CTA に使う。
+  - トンマナ: 余白は多め、ジャンプ率は中、写真は実在の人物・オフィス・実画面、文体は「です・ます」で数字を多く使う。
+- なぜ効くか: 青は信頼の連想が強い（ただし冷たい印象も伴う）。業界の慣習に従うとカテゴリーを認識してもらいやすい。アクセント色はCTAの孤立効果と、ブランドの識別に効く。
+- 根拠の強さ:
+  - 青＝信頼: 複数ソースの定説。
+  - LPアーカイブ46,670件で白と青が最多（1-2）: 出現頻度のデータあり（CVRとの相関ではない）。
+  - 配色の CVR 効果: 実証データなし。
+- 出典:
+  - https://itto-create.co.jp/column/koukoku-sikisai_sinrigaku/
+  - https://the-bridge.jp/homepage-color-impression/
+  - https://ddm-cosmo.com/hp_column/22509/
+  - https://coosy.co.jp/blog/corporate-site-color/
+  - https://g-hill.jp/lp/4940/
+  - https://g-hill.jp/homepage/5260/
+  - https://web-tantou.com/article/article16/
+  - https://rdlp.jp/lp-article/200317/
+- 例外・注意:
+  - コーポレートカラーが青でない場合は、無理に青へ寄せず、コーポレートカラーをメインにする（ブランドとの一貫性を優先）。
+  - コーポレートカラーとCTA色が近い場合は、CTA専用の補色系を別に定める。
+  - プロダクトUIの配色とLPの配色をそろえると、スクリーンショットがなじむ。
+
+### 8-8. プロダクトUIのスクリーンショットや動画の見せ方
+- 原則: 「何ができるか」を実際の画面で証明する。ファーストビューの画面は1枚に絞り、他の画面は、その画面が証明する主張（機能説明）の隣に置く。
+- 具体ルール/数値:
+  - ファーストビューに複数のUI画像を並べない（ノイズになる）。
+  - 過剰な装飾を避ける: 強いドロップシャドウ、光彩、傾けた3D、派手なグラデーション背景。
+  - 見てほしい箇所だけに注釈（枠・番号・吹き出し）を入れる。
+  - 機密データは、デモ環境のサンプルデータに置き換える。
+  - 操作フローは短い動画にする。ファーストビューに置く場合は、ミュートで自動再生にする。
+  - LPのトンマナを実際のプロダクトUIに合わせる。
+  - 小さな文字がつぶれないよう、2倍の解像度で書き出す（3-1 と同じ考え方）。
+- なぜ効くか: BtoB の購買者は「本当に使えるか」「現場で操作できるか」を確かめたい。実画面は具体的な証拠として働き、抽象的なコピーより信頼される。
+- 根拠の強さ:
+  - 1枚に絞る・装飾を抑える: 単一ソース（海外のLPデザイン解説）。
+  - 実画面を見せること: 複数ソースの定説。
+  - 動画の効果: 経験則（GIF と動画、デバイス枠の有無を比べた定量データは今回見つからず）。
+- 出典:
+  - https://wedesignlandingpages.com/blog/saas-lp-no-product-screenshot
+  - https://www.geo-code.co.jp/webdev/mag/saas-landing-page-basics/
+  - https://local-mp.co.jp/media/columns/saas-lp-design/
+  - https://flagout.co.jp/btob-saas-lp-design/
+  - https://grill.co.jp/marketing-log/10054/
+  - https://nocoderi.co.jp/2025/05/01/
+- 例外・注意:
+  - 自動再生の動画やGIFは重く、LCP を悪化させる。ポスター画像を設定し、軽量な形式（MP4/WebM）にする。
+  - UIが古いまま放置すると不信感につながる。プロダクトを更新したらLPの画面も差し替える運用を決めておく。
+  - 抽象的なサービス（コンサル・SIなど）で見せる画面がない場合は、図解やイラストで代替する（4-3）。
+
+### 8-9. 余白の取り方（PC・BtoB）
+- 原則: BtoB では「余白多め＝整理されている・信頼できる」が基本のトンマナ。余白は 8px グリッドで体系化し、PC はスマホの 1.5〜2 倍程度にする。
+- 具体ルール/数値:
+  - セクション間の余白: PC 80〜120px（スマホ 48〜64px）。
+  - 見出しと本文の間: 24〜40px。
+  - カード同士の間: 24〜32px。
+  - ファーストビューの直下に置くロゴ帯は、上下 40〜48px。
+  - 8 / 16 / 24 / 32 / 48 / 64 / 80 / 96px の段階で揃える。
+- なぜ効くか: 余白はグループ化（近接の法則）を明確にし、情報密度の高い BtoB の説明を整理して見せる。一方、余白が多すぎると冗長で、スクロールの負担が増える。
+- 根拠の強さ: 複数ソースの定説（8pxグリッド）。具体的な px 値は経験則。
+- 出典:
+  - https://withcode.tech/media/web-design-multiples-of-8/
+  - https://rkpg.net/web-design-whitespace/
+  - https://fastcoding.jp/blog/all/html-css/css-spacing-design/
+  - https://g-hill.jp/lp/4940/
+- 例外・注意:
+  - 7-2 の「日本は情報量が多い」傾向は、BtoB でも機能比較表・料金・セキュリティ要件・FAQ などで発揮される。余白を増やして情報を削るのではなく、情報は網羅したまま、余白でグループ化して整理するのが BtoB での落としどころ。
+  - 1366×768 の画面では縦の余白が過大に見えやすい。ファーストビュー内の余白は控えめにする。
+
+---
+
 ## 主要な矛盾・論争点
 
 1. **CTAの色（緑・オレンジ・赤のどれが勝つか）**
@@ -517,6 +731,10 @@
    - 定番の知識として広く流通している。
    - 一方、アイトラッキングでは条件によって効き方が変わり、配置が配色より優先されるという結果が出ている。
    - スマホ縦1カラムでは適用範囲が限られる。
+10. **BtoBでの「青＝信頼」と差別化（追補）**
+    - 青は定番だが、競合と同化しやすい。
+    - コーポレートカラーとの一貫性を取るか、業界の慣習を取るかは判断が分かれる。
+    - フォーム一体型のファーストビューも、「CV直結」と「検討初期の訪問者に押しつけ感」でトレードオフがある。
 
 ---
 
@@ -652,3 +870,35 @@
 - https://note.com/tishow/n/n550e4f5e971e
 - https://note.com/hiradairaheipei/n/n37741f67f91f
 - https://replware.substack.com/p/context
+
+### PC・BtoB追補（8章）
+- https://gs.statcounter.com/screen-resolution-stats/desktop/japan
+- https://gs.statcounter.com/screen-resolution-stats/desktop-tablet-console/japan
+- https://wacul-ai.com/blog/access-analysis/lp-fastreview/
+- https://note.com/wacul/n/naa1009fb9614
+- https://spirits-ltd.com/media/lp-first-view/
+- https://swipekit.link/lp/first-view/
+- https://lab.tryhatch.co.jp/lp/first-view/
+- https://stock-sun.com/column/lp-first-view/
+- https://monochrome17.com/webdesign/web-design-strory07/
+- https://shakou-inc.co.jp/lp/btob-lp-create/
+- https://renue.co.jp/posts/btob-landing-page-creation-high-cvr-structure-design-guide
+- https://dmcj.jp/list/lp/lp-btob-create/
+- https://stock-sun.com/column/btob-company-lp/
+- https://x-buzz.co.jp/lp/blog-lp/3975/
+- https://semuis.jp/btob-landing-page/
+- https://local-mp.co.jp/media/columns/btob-lp-design/
+- https://studio-goro.com/column/knowledge/btob_lp
+- https://cdn.woobox.com/articles/mobile-landing-page-optimization
+- https://itto-create.co.jp/column/koukoku-sikisai_sinrigaku/
+- https://the-bridge.jp/homepage-color-impression/
+- https://ddm-cosmo.com/hp_column/22509/
+- https://coosy.co.jp/blog/corporate-site-color/
+- https://g-hill.jp/homepage/5260/
+- https://web-tantou.com/article/article16/
+- https://wedesignlandingpages.com/blog/saas-lp-no-product-screenshot
+- https://www.geo-code.co.jp/webdev/mag/saas-landing-page-basics/
+- https://local-mp.co.jp/media/columns/saas-lp-design/
+- https://flagout.co.jp/btob-saas-lp-design/
+- https://grill.co.jp/marketing-log/10054/
+- https://nocoderi.co.jp/2025/05/01/
