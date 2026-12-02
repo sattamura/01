@@ -32,7 +32,7 @@
 - **根拠の強さ**: consensus（NN/g、CXL、EyeQuant）。
 - **出典**: NN/g 動画 Contrast（https://www.nngroup.com/videos/visual-principle-contrast/）、CXL（https://cxl.com/blog/which-color-converts-the-best/）、EyeQuant（https://www.eyequant.com/blog/button-color-on-websites）
 - **BtoB読み替え**: コーポレートカラーが青系で、CTAも別の青系にしたい場合、色相を変えるより明度・彩度を大きく変える（濃紺地に明るいオレンジ、白地に彩度の高い青など）。
-- **例外・注意**: 赤いページに赤いCTAは目立たない。色の効果は常に「その页面の他の色」との相対で決まる。
+- **例外・注意**: 赤いページに赤いCTAは目立たない。色の効果は常に「そのページの他の色」との相対で決まる。
 
 ## I-03 強弱はサイズ・明度・彩度・余白の4軸を組み合わせ、段階を絞る
 
