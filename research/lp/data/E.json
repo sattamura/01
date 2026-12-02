@@ -1,0 +1,626 @@
+{
+  "source_file": "E_efo_lpo_measurement.md",
+  "rules": [
+    {
+      "id": "E-01",
+      "category": "measure",
+      "title": "CVRベンチマークは同条件でのみ比較",
+      "rule": "平均CVRは業種・流入経路・CV定義で桁が変わるため、「同業種×同流入×同CV定義」の場合だけ比較基準に使う。実務の判断には自社LPの経時比較やファネル内比較を優先する。",
+      "specifics": [
+        "国内目安（支援会社ブログ、母数非公開）: EC物販1〜3%、BtoB問い合わせ1〜2%（一創）",
+        "国内目安（母数非公開）: 日本EC 1〜2%、指名キーワード10%前後、一般キーワード1〜2%（StockSun）",
+        "Unbounce Conversion Benchmark Report 2024: 約41,000LP・5,700万CVで中央値6.6%、SaaS 3.8%、金融サービス8.3%",
+        "Unbounce 2020年版は中央値3.2%。版ごとに集計法が違うため版を跨いだ比較は不可"
+      ],
+      "why": "目標設定の基準にはなるが、条件の違う平均値との比較では改善判断を誤りやすい。",
+      "evidence": "data",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBは「問い合わせ」「資料請求」「無料DL」などCV定義ごとに分けて自社基準を持つ。外部ベンチマークならBtoB問い合わせ1〜2%（母数非公開）やUnbounceのSaaS 3.8%を参考値にとどめる。",
+      "caution": "国内の目安は母数非公開の経験則。Unbounceの値はUnbounceで作られたLPに偏っており、Meltwaterの業界別表は元データの出所が確認できなかった。",
+      "sources": [
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/15417/"},
+        {"label": "StockSun", "url": "https://stock-sun.com/column/cvr-benchmark-improvement-10/"},
+        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-listingad/"},
+        {"label": "Unbounce", "url": "https://unbounce.com/conversion-benchmark-report/"},
+        {"label": "Unbounce", "url": "https://unbounce.com/industry/methodology/"},
+        {"label": "Meltwater", "url": "https://www.meltwater.com/jp/blog/cvr"}
+      ]
+    },
+    {
+      "id": "E-02",
+      "category": "fv",
+      "title": "注意はFVと次の1画面に集中",
+      "rule": "閲覧時間の大半はFVと最初の2画面に集中し、長いLPでも後半はほとんど読まれない。重要な訴求はFVと直下に置く。",
+      "specifics": [
+        "NN/g（2018、視線追跡）: 閲覧時間の57%がFV内、74%が最初の2画面（〜2160px）",
+        "NN/g 2010年はFV内80%。FV直下で注意が急落するパターンは2010年と同じ",
+        "ヒートマップの実務観察として「長いページでも最初の部分しか読まれない」（KWM、具体値なし）"
+      ],
+      "why": "訪問者は最初の数秒で自分に関係があるかを判断する。FVで離脱した人には、下の要素をいくら改善しても届かない。",
+      "evidence": "data",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "NN/gの数値は一般Webページ対象なので、PC閲覧が中心のBtoB LPにはむしろ当てはめやすい。FVと2画面目までに課題・解決策・CTAを収める。",
+      "caution": "広告流入の縦長スマホLPに限った数値ではない。スマホの記事LPではFVの役割が「離脱させずにスクロールさせる」ことになる。",
+      "sources": [
+        {"label": "NN/g", "url": "https://www.nngroup.com/articles/scrolling-and-attention/"},
+        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/firstview/"},
+        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-first-view/"},
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"}
+      ]
+    },
+    {
+      "id": "E-03",
+      "category": "measure",
+      "title": "「FVで7割離脱」は根拠不明",
+      "rule": "国内で定説のように語られる「FVで7割離脱」は一次データが確認できない。FVの離脱率は自社の計測値で語る。",
+      "specifics": [
+        "検索した範囲では一次データが確認できず、LPO記事内の仮定の例えとして使われているケースがある",
+        "NN/g（2018）の「閲覧時間の57%がFV」は「訪問者の7割が離脱」とは別の指標"
+      ],
+      "why": "出典不明の数値を前提にすると、改善の優先順位や目標設定を誤る。",
+      "evidence": "myth",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBでも社内説明や提案資料で俗説の数値を使わず、自社LPのスクロール到達率で議論する。",
+      "sources": [
+        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-first-view/"},
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"},
+        {"label": "NN/g", "url": "https://www.nngroup.com/articles/scrolling-and-attention/"}
+      ]
+    },
+    {
+      "id": "E-04",
+      "category": "form",
+      "title": "フォーム離脱率は業種別・定義を揃えて比較",
+      "rule": "フォーム到達者の相当数が完了しないが、離脱率は業種と入力負荷で大きく違う。全業種平均ではなく同業種・同じ分母定義で比べる。",
+      "specifics": [
+        "ショーケース（Form Assist、累計6,000件超の改善実績、2026年8月公表）: 業種別離脱率は約20〜70%（最大70%）。入力項目数・審査の有無が影響し、金融・保険など入力負荷の高いフォームほど高い（要原典確認）",
+        "Baymard（2024）: 決済フローの平均は5.1ステップ・11.3項目（2019年12.7→2021年11.8→減少傾向）",
+        "Baymard: 「決済が長い・複雑」を理由に17%が離脱経験あり。カート放棄率の平均は70.19%",
+        "EFOツールは「直帰（触れずに離脱）」「準直帰（触れたが未入力）」「途中離脱」を分けて計測する"
+      ],
+      "why": "入力は「労力×不安（個人情報）」のコストで、確定直前に負荷が最大になる。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBの問い合わせ・資料請求フォームも、直帰・準直帰・途中離脱を分けて計測し、自社の過去値と比較する。Baymardの値はEC決済フローなので参考にとどめる。",
+      "caution": "「離脱率」の分母（フォーム到達者か入力開始者か）が出典ごとに違う。ショーケース・Baymardともにベンダーの自社データ。",
+      "sources": [
+        {"label": "ショーケース（PR TIMES）", "url": "https://prtimes.jp/main/html/rd/p/000000569.000003483.html"},
+        {"label": "ショーケース", "url": "https://efo.showcase-tv.com/column/efo/abandonment-rate"},
+        {"label": "お名前.com", "url": "https://www.onamae.com/business/article/45263/"},
+        {"label": "Baymard", "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"},
+        {"label": "Baymard", "url": "https://baymard.com/learn/reduce-cart-abandonment"}
+      ]
+    },
+    {
+      "id": "E-05",
+      "category": "form",
+      "title": "「フォーム離脱平均◯割」は俗説",
+      "rule": "「平均40〜50%」「6割」「50〜80%」「70%以上」といったフォーム離脱率の平均値は出典が示されておらず、使わない。",
+      "specifics": [
+        "上記の各値は複数記事にあるが、いずれも出典が示されていない",
+        "唯一母数のあるショーケースは「業種で20〜70%と幅があり、平均を一律に語れない」としている"
+      ],
+      "why": "業種・定義が違う値を平均化しても、自社フォームの良し悪しの判断には使えない。",
+      "evidence": "myth",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBフォームの目標値は俗説の平均ではなく、自社の計測値や同業種データで設定する。",
+      "sources": [
+        {"label": "ショーケース", "url": "https://efo.showcase-tv.com/column/efo/abandonment-rate"},
+        {"label": "お名前.com", "url": "https://www.onamae.com/business/article/45263/"}
+      ]
+    },
+    {
+      "id": "E-06",
+      "category": "form",
+      "title": "EFOは項目削減が最優先",
+      "rule": "必要ない項目を削るのが最も確実で工数も小さい。EFOで最初にやることは項目数の削減。",
+      "specifics": [
+        "EFOの打ち手の確度は「項目を減らす」→「入力を代行する」→「エラーをその場で示す」の順（国内複数ソースの定説）",
+        "Baymard: 「ステップ数より項目数のほうがユーザビリティに大きく影響する」",
+        "Expedia: 任意項目「会社名」1つを削除して年1,200万ドルの利益改善（同社VPの発言、二次報道）",
+        "国内記事で「15項目→5項目で完了率約160%向上」と引用されるが、元研究は確認できず（要原典確認）"
+      ],
+      "why": "入力の手間と個人情報を渡す不安の両方が減る。見た目の負荷も小さく、入力を始めやすい。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBでも原則は同じだが、営業部門の要望で項目が増えがちなので、各項目が商談に本当に必要かを棚卸しする。削減の判断はE-07の商談化率と合わせて行う。",
+      "caution": "紛らわしい項目（Expediaの「会社名」）は任意であっても誤入力やエラーの原因になる。",
+      "sources": [
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"},
+        {"label": "ミエルカ", "url": "https://mieru-ca.com/heatmap/blog/efo-cvr-improve/"},
+        {"label": "Baymard", "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"},
+        {"label": "The Mary Sue", "url": "https://themarysue.com/expedia-12-million-field-delete"},
+        {"label": "jinrai", "url": "https://jinrai.co.jp/blog/contact-form-improvement/"}
+      ]
+    },
+    {
+      "id": "E-07",
+      "category": "form",
+      "title": "BtoBは項目削減とリード質を両方見る",
+      "rule": "BtoBでは項目を減らすとCVRが上がってもリードの質が下がり営業効率が落ちることがある。CVRだけでなく商談化率・受注率まで見て判断する。",
+      "specifics": [
+        "国内の実務指摘: BtoBは営業部門の要望で項目が増えがち",
+        "電話番号を任意にするとCVは増えても、架電型の営業では接続率が下がる",
+        "CVR最大化がLTVや営業効率の最大化と一致するとは限らない"
+      ],
+      "why": "CVはゴールではなく商談・受注の入口であり、営業に必要な情報が欠けると後工程のコストが増える。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoB固有の論点。フォームのABテストでは評価指標に商談化率・受注率を含め、営業部門とKPIを合意してから項目を決める。",
+      "sources": [
+        {"label": "jinrai", "url": "https://jinrai.co.jp/blog/contact-form-improvement/"},
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"}
+      ]
+    },
+    {
+      "id": "E-08",
+      "category": "form",
+      "title": "必須は最小限・任意は明示",
+      "rule": "必須項目は名前・連絡先・内容など最小限にする。任意項目はまず削除を検討し、残すなら「任意」と明示する。",
+      "specifics": [
+        "「すべて必須」のフォームはスマホで特に離脱の原因になる（国内支援会社）",
+        "必須項目の色付けで入力箇所を明示する機能はEFOツールの標準機能（EFO CUBE等）",
+        "電話番号の任意化に限ったA/B数値は見つからなかった"
+      ],
+      "why": "必須が多いと「全部埋めないと進めない」負担を感じる。任意項目は残すと結局入力されるため、負担軽減は小さい。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBでは会社名・氏名・メール・電話など営業に必要な項目を必須の上限とし、その他は削除か「任意」を明示。電話番号を任意にするかは架電型営業かどうかで決める。",
+      "caution": "電話番号を任意にするとCVは増えても、架電型の営業では接続率が下がる。",
+      "sources": [
+        {"label": "jinrai", "url": "https://jinrai.co.jp/blog/contact-form-improvement/"},
+        {"label": "sienca", "url": "https://sienca.jp/blog/cro/efo-tool"},
+        {"label": "ITreview（EFO CUBE）", "url": "https://www.itreview.jp/products/efo-cube/profile"}
+      ]
+    },
+    {
+      "id": "E-09",
+      "category": "form",
+      "title": "入力補助で入力をシステムに代行",
+      "rule": "住所自動入力・autocomplete・キーボード切替・全半角自動変換で入力を代行させる。項目削減の次に効く。",
+      "specifics": [
+        "住所補助でCVR約16.8%改善の事例（ショーケース、要原典確認）",
+        "autofill利用で「フォーム入力が最大30%速くなる」（Googleの発言とされ、Cloud Four 2016経由の二次引用）",
+        "web.dev: autocomplete=\"email\"、new-password/current-password等の適切な値を指定するとブラウザが最適な候補を出せる",
+        "国内の定番: 郵便番号→住所補完、type=\"tel\"/inputmodeで数字キーボード切替、全角/半角の自動変換、ふりがな自動入力"
+      ],
+      "why": "打鍵数が減り、入力の誤りも減る。スマホでは特に効果が大きい。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "PCでもブラウザのautofillが効くため、autocomplete属性（organization、email、tel等）の指定はBtoBフォームでもそのまま有効。郵便番号補完は事業所の住所に対応しているか確認する。",
+      "caution": "autocomplete=\"off\"のまま放置しているフォームが多い。郵便番号補完は事業所番号や大口番号への対応を確認する。",
+      "sources": [
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"},
+        {"label": "web.dev", "url": "https://web.dev/learn/forms/autofill"},
+        {"label": "Cloud Four", "url": "https://cloudfour.com/thinks/autofill-what-web-devs-should-know-but-dont/"},
+        {"label": "ASPIC（Gyro-n EFO）", "url": "https://www.aspicjapan.org/asu/service/16749"}
+      ]
+    },
+    {
+      "id": "E-10",
+      "category": "form",
+      "title": "エラーは項目ごとにその場で表示",
+      "rule": "エラーは送信後にまとめて出さず、各項目の入力直後に示す。正しく入力できた項目には完了マークを付ける。",
+      "specifics": [
+        "Gyro-n EFO: リアルタイム入力チェック、エラーアラート、文字変換補助、ステップ形式への自動変換を提供",
+        "2018年の記事: 入力成功時にマークを出すと達成感が生まれ途中離脱を防ぐ。効果の定量データは非公開",
+        "判定はフォーカスが外れた時点（blur）で行うのが通例"
+      ],
+      "why": "送信後に複数エラーを一度に返されると徒労感と「どこが間違いか分からない」ストレスで離脱する。完了マークは進捗が見えることで動機づけになる（ゴール勾配効果）。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBフォームにもそのまま適用。会社メールアドレスや電話番号の形式チェックはblur時に行い、エラー文はその項目の近くに出す。",
+      "caution": "入力途中（打っている最中）にエラーを出すのは逆効果。",
+      "sources": [
+        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/n/2018/10/29/30837"},
+        {"label": "ASPIC（Gyro-n EFO）", "url": "https://www.aspicjapan.org/asu/service/16749"},
+        {"label": "マネーフォワード Admina", "url": "https://admina.moneyforward.com/jp/database/gyro-n-efo"}
+      ]
+    },
+    {
+      "id": "E-11",
+      "category": "form",
+      "title": "多項目フォームはステップ分割を検討",
+      "rule": "会員登録・申込など項目が多いフォームは複数画面に分けると完了率が上がりやすい。メールアドレスのみ等の短いフォームは1画面のままにする。",
+      "specifics": [
+        "HubSpotブログ: 単一ステップから複数ステップにしてCV+59.2%の1事例（条件非公開）",
+        "Baymard: 「ステップ数より項目数が重要」",
+        "分割するなら進捗バーを付ける"
+      ],
+      "why": "1画面あたりの見た目の負荷が下がる。最初に答えやすい質問を置くと一貫性の原理（フット・イン・ザ・ドア）が働く。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBで項目が多い（デモ申込・見積など）場合、1ステップ目に答えやすい質問（課題や検討状況の選択）、2ステップ目に連絡先を置く形に読み替えられる。項目が少ない資料請求は1画面のままにする。",
+      "caution": "分割しても総項目数が同じなら本質的な負荷は変わらない。進捗バーなしの分割はゴールが見えず逆効果になることがある。",
+      "sources": [
+        {"label": "HubSpot", "url": "https://blog.hubspot.com/marketing/multi-step-forms"},
+        {"label": "Baymard", "url": "https://baymard.com/research-articles/checkout-flow-average-form-fields"}
+      ]
+    },
+    {
+      "id": "E-12",
+      "category": "form",
+      "title": "チャットフォームは商材・年齢層次第",
+      "rule": "一問一答で1回に1項目だけ見せる会話型フォーム。D2C単品通販や中高年向けで採用が多い。",
+      "specifics": [
+        "BOTCHAN EFO: 「平均CVR改善率130%」と紹介（ベンダー自社公表）",
+        "CommChat公開事例: 中高年向けLPでCVR210%、記事LP→商品LPのチャット導線でCVR168%（比較条件・A/Bの有無は不明）",
+        "答えに応じて分岐し、アップセルも差し込める"
+      ],
+      "why": "1回に見える負荷が最小で、人と会話しているような体験になる。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "b2c",
+      "btob_note": "元資料でもBtoBや比較検討型商材での効果は不明とされる。PCで項目全体を見渡したいBtoBの意思決定者には、通常フォームを基本にし、使う場合はA/Bで検証する。",
+      "caution": "項目が全部見えず「あと何問か」が分からないため、項目が多いとかえって離脱しやすい。",
+      "sources": [
+        {"label": "起業ログ（BOTCHAN EFO）", "url": "https://kigyolog.com/tool.php?id=2011"},
+        {"label": "CommChat", "url": "https://docs.channel.io/commchat-help/ja/articles/CommChat%E6%B4%BB%E7%94%A8%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E9%9B%86-d68ec85f"},
+        {"label": "mustang", "url": "https://mustang.vc/blog/2026/02/25/"},
+        {"label": "BOTCHAN", "url": "https://botchan.chat/wp-content/uploads/2020/11/botchan_cvrchecklist.pdf"}
+      ]
+    },
+    {
+      "id": "E-13",
+      "category": "form",
+      "title": "LP一体型フォームで遷移をなくす",
+      "rule": "LP内にフォームを埋め込み、ページ遷移をなくす。",
+      "specifics": [
+        "StockSun: 別ページ遷移型と比べて「平均23%、優秀な事例では160%」のCVR向上と主張（母数・条件不明）",
+        "MarkeZine: 「スクロールせずにCVまで一直線に進めるか」がCVRを左右し、ボタン遷移を挟まない埋め込みを推奨"
+      ],
+      "why": "ページ遷移のたびに読み込みの待ちと離脱の機会が生じる。LPで高まった意欲を冷まさずに入力へ進める。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBでは資料DLなど項目が少ないフォームをLP内（PCならFV右側やページ末尾）に埋め込む形に読み替えられる。切替の効果はA/Bで単独に測る。",
+      "caution": "どこまで入力したかの計測が別ページ型より難しくなるので、EFOツールやイベント計測を整える。",
+      "sources": [
+        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-form/"},
+        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/49050"},
+        {"label": "ASPIC", "url": "https://www.aspicjapan.org/asu/article/39814"}
+      ]
+    },
+    {
+      "id": "E-14",
+      "category": "psychology",
+      "title": "離脱防止ポップアップは控えめに",
+      "rule": "閉じる・戻る操作やフォーム入力途中の離脱時に、特典や確認ダイアログを出して引き止める手法。効果の独立データはなく、出し方を誤ると逆効果。",
+      "specifics": [
+        "LPでのCVR改善を数値で示した独立データは見つからなかった",
+        "「何度も表示する」「訪問直後に表示する」と不快感から離脱を招く",
+        "Googleはモバイルで本文を覆う割り込み型インタースティシャルを推奨していない"
+      ],
+      "why": "損失回避（今やめると特典を失う）と、離脱直前に思い直すきっかけを与える。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoB・PCで使うなら、クーポンではなく資料やチェックリスト等の代替オファーを、1訪問1回まで・訪問直後は出さない条件で提示する。「戻る」の乗っ取りはしない。",
+      "caution": "「戻る」ボタンを乗っ取る実装はブラウザの仕様や広告媒体の審査に抵触するおそれがある。",
+      "sources": [
+        {"label": "Lステップ（lme.jp）", "url": "https://lme.jp/media/system/pop-up-tool/"},
+        {"label": "メディアレーダー", "url": "https://media-radar.jp/detail34688.html"},
+        {"label": "BOXIL", "url": "https://boxil.jp/mag/?p=25221"}
+      ]
+    },
+    {
+      "id": "E-15",
+      "category": "measure",
+      "title": "LPOは落差最大の区間から着手",
+      "rule": "改善は思いついた案からではなく、到達率の落差が最も大きい区間から試す。国内の定説「FV→CTA→コンテンツ／フォーム」はその結果として多くのLPに当てはまる順序。",
+      "specifics": [
+        "電通デジタル: 改善ポイントは「FV・CTA・コンテンツ」の3つ。それ以外を直してもCVRへの影響は小さい",
+        "一創: LPで直せる変数は「訴求（コピー・FV画像・価格／特典）」「導線（CTA位置・数・離脱防止）」「入力フォーム」の3つ",
+        "母数の論理: FVで大半が離脱しているLPで下部のボタン文言を変えても、影響を受けるのは残りの少数のみ",
+        "フォーム到達後の離脱が大きい場合はEFOを先にしたほうが早く効く",
+        "国内事例: FVのコピーを端的にしてCVRが上昇（ミエルカ）"
+      ],
+      "why": "改善の効果量は「その要素を通過する人数×効果の大きさ」で決まる。FVは全員が通り、オファーは購買判断そのものに効く。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoB LPでもまずセクション到達率とフォーム到達・完了率を見て、最大の落差区間を特定する。フォームは検討度の高い人が集まる場所なので、問い合わせフォームの離脱が大きければEFOを優先する。",
+      "caution": "広告のターゲティングや価格がずれている場合はLPを直しても改善しない。改善インパクトを数値で比べたデータはない。",
+      "sources": [
+        {"label": "Web担当者Forum（電通デジタル）", "url": "https://webtan.impress.co.jp/e/2021/10/28/41817"},
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"},
+        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/improvements-in-lpo/"},
+        {"label": "ミエルカ", "url": "https://mieru-ca.com/heatmap/blog/cv-up-lp/"}
+      ]
+    },
+    {
+      "id": "E-16",
+      "category": "measure",
+      "title": "ABテストはサンプルサイズを事前計算",
+      "rule": "テスト前にベースラインCVR・検出したい最小効果（MDE）・有意水準・検出力を決めて必要サンプル数を計算し、途中で結果を見て止めない。",
+      "specifics": [
+        "標準: 有意水準95%（α=0.05）、検出力80%",
+        "MDE相対20%の場合: CVR2%なら各群約19,000〜21,100、CVR1%なら各群約38,000",
+        "週2,000セッションのページだと約5か月かかる試算",
+        "期間: 必要サンプル数に達すること＋曜日の変動を最低1周分（1〜2週間以上）。「2週間」の固定ルールに統計的根拠はない",
+        "判定はp値だけでなく効果量と信頼区間で行う。「有意差なし」は検出力不足の可能性があり「効果なし」ではない"
+      ],
+      "why": "サンプル不足や途中停止（peeking）は偽陽性を増やし、「勝った施策」が本番で再現しない。",
+      "evidence": "data",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoB LPはCVRが低く流入も少ないことが多いため、計算すると数か月かかるケースが多い。事前に計算して、現実的でなければE-17の代替策を選ぶ。",
+      "caution": "期間ルールは複数ソースの定説。季節・キャンペーン・報道など外部要因でも結果がぶれる。",
+      "sources": [
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17286/"},
+        {"label": "start-link", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"},
+        {"label": "CIO", "url": "https://www.cio.com/article/4106193/"},
+        {"label": "Sitecore", "url": "https://doc.sitecore.com/sai/ja/users/sitecoreai/test-metrics-and-calculations.html"},
+        {"label": "Mixpanel", "url": "https://mixpanel.com/ja/platform/experiments/sample-size-calculator/"}
+      ]
+    },
+    {
+      "id": "E-17",
+      "category": "measure",
+      "title": "低流入LPは大差・手前指標で判定",
+      "rule": "流入の少ないLPで統計的な有意差を待つのが現実的でない場合は、差が大きくなる変更をテストする、CVの手前の指標で判定する、有意水準を緩める、のいずれかを選ぶ。",
+      "specifics": [
+        "(1) 訴求の切り口やオファーそのものなど、差が大きくなる変更をテストする",
+        "(2) CTAクリック率・フォーム到達率など、CVの手前の指標で判定する",
+        "(3) 有意水準を90%に緩め、意思決定のリスクを受け入れる",
+        "流入が少ない場合は、1要素ずつより「訴求の方向性が違う丸ごと別案」で大きな差を狙うほうが早い"
+      ],
+      "why": "厳密な統計ルールのままだと中小規模のLPでは数か月かかり、改善サイクルが回らない。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "流入が少ないBtoB LPの標準的な進め方。手前指標で判定する場合でも、最終的に商談化率への影響を後追いで確認する。",
+      "caution": "厳密さとスピードのトレードオフであり、緩めた分だけ誤判定のリスクを負う。",
+      "sources": [
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17286/"},
+        {"label": "start-link", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/ab-test-complete-guide"},
+        {"label": "StockSun", "url": "https://stock-sun.com/column/lpo-abtest/"}
+      ]
+    },
+    {
+      "id": "E-18",
+      "category": "measure",
+      "title": "1テスト1要素で原因を特定",
+      "rule": "何が効いたかを分けて特定するため、変更は1テストにつき1要素に絞る。D2Cでは広告クリエイティブと記事LPの組み合わせ単位でもテストする。",
+      "specifics": [
+        "SquadBeyond利用事業者（サイバーエース）: 広告クリエイティブと記事LPの組み合わせで「広告効果は2倍も3倍も変わる」（MarkeZine）",
+        "KWM: フォーム改善も1回に1つの施策に絞る"
+      ],
+      "why": "要素を混ぜると効いた原因が分からず学びが残らない。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "流入が十分なBtoB LPでは1要素ずつ検証する。流入が少なければE-17の丸ごと別案テストを優先する。広告×記事LPの組み合わせテストはD2C向けの手法。",
+      "caution": "流入が少ない場合は1要素ずつより、訴求の方向性が違う丸ごと別案で大きな差を狙うほうが早い。",
+      "sources": [
+        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/39346"},
+        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/lpo/"},
+        {"label": "StockSun", "url": "https://stock-sun.com/column/lpo-abtest/"}
+      ]
+    },
+    {
+      "id": "E-19",
+      "category": "fv",
+      "title": "広告の約束をFVでそのまま受ける",
+      "rule": "広告のキーワードやクリエイティブで約束した内容を、LPのFVでそのまま受け止める。LPを分けられなくても最低限FVのコピーは広告グループごとに合わせる。",
+      "specifics": [
+        "広告グループごとにLPを紐づける。分けられなければFVのコピーだけでも合わせる（StockSun）",
+        "Google広告の品質評価では、ユーザーの意図との関連性とモバイルでの使いやすさが重要な要素（Google公式）",
+        "記事LPと広告クリエイティブの組み合わせで成果が2〜3倍変わる（MarkeZine/SquadBeyond利用者）",
+        "流入元パラメータごとにFVを出し分ける動的置換も可能（Squad beyond等）"
+      ],
+      "why": "クリック後に「思っていたページと違う」と感じると即離脱する。一致していれば広告でかけた期待をそのまま意欲につなげられる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBのリスティングでは、検索キーワード（課題・機能・業種）ごとにFVの見出しを合わせる。業種別・課題別にFVコピーを差し替えられる設計にしておく。",
+      "caution": "出し分けパターンが増えるほど各パターンのサンプルが減り、テストしにくくなる。",
+      "sources": [
+        {"label": "StockSun", "url": "https://stock-sun.com/column/lp-listingad/"},
+        {"label": "Google広告ヘルプ", "url": "https://support.google.com/google-ads/answer/6167132?hl=ja"},
+        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/39346"},
+        {"label": "ココナラ", "url": "https://coconala.com/blogs/3709106/597729"},
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"}
+      ]
+    },
+    {
+      "id": "E-20",
+      "category": "measure",
+      "title": "区間ごとの通過率を計測する",
+      "rule": "LPを縦に区切って各地点の通過率（スクロール到達率）を計測し、CTAはボタンごとにクリックを分けて計測する。",
+      "specifics": [
+        "GA4標準のスクロールイベント（90%到達）だけでは粒度が足りない。カスタムイベントで25/50/75%到達や各セクション到達を取る（一創）",
+        "EFOツールで項目ごとの離脱・エラー発生数を取る"
+      ],
+      "why": "どこで落ちているかが分からないと改善の優先順位を決められない。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoB LPでもセクション到達とCTA別クリック（資料DL・問い合わせ・デモ等）を分けて計測し、E-15の優先順位付けに使う。",
+      "caution": "スワイプLP、遅延読み込み、iframeフォーム等ではヒートマップが一部正しく計測されないことがある。",
+      "sources": [
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17284/"},
+        {"label": "ミエルカ", "url": "https://mieru-ca.com/heatmap/blog/lp-analysis/"},
+        {"label": "一創", "url": "https://www.issoh.co.jp/column/details/17288/"}
+      ]
+    },
+    {
+      "id": "E-21",
+      "category": "measure",
+      "title": "ヒートマップは3種を組み合わせて読む",
+      "rule": "スクロール・熟読・クリックの3種類のヒートマップを組み合わせて「なぜ落ちるか」の仮説を作り、A/Bテストで確かめる。",
+      "specifics": [
+        "スクロール: 到達率が急に落ちる箇所＝離脱ポイント。直前のセクションに期待とのずれや退屈な内容がある",
+        "熟読: よく読まれているのに次に進まない場所は不安や疑問が残っている。CTAや根拠を近くに置く。想定外に読まれる箇所から未把握のニーズが分かる",
+        "クリック: リンクでない画像や文字がクリックされていれば期待に応えていない。押されないCTAは文言や見た目を見直す",
+        "ミエルカ利用者レビュー: 熟読箇所と離脱箇所が明確になり、訴求の順番を入れ替えてすぐテストでき、CVR改善が早まった",
+        "サンプルが少ないうちは色の濃淡に意味がない。最低でも数百〜千セッション程度貯めてから読む（経験則）"
+      ],
+      "why": "GAなどの数値分析は「どこで」は分かっても「なぜ」は分からない。ヒートマップで仮説を作り、A/Bで確かめる役割分担になる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PCのBtoB LPではクリックヒートマップで、事例ロゴや機能図など「詳細を見たい」箇所のクリックを拾い、詳細リンクやCTAを足す判断に使う。",
+      "caution": "「熟読率」の定義はツールごとに違い比較できない。熟読＝理解とは限らず、分かりにくくて止まっている可能性もある。",
+      "sources": [
+        {"label": "ITreview（ミエルカヒートマップ）", "url": "https://www.itreview.jp/products/mierucaheatmap/reviews/171309"},
+        {"label": "Ptengine", "url": "https://helps.ptengine.com/insight/smart-heatmap"},
+        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/u/2020/03/19/35593"},
+        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/heatmap-tool/"},
+        {"label": "宣伝会議 koukoku.jp", "url": "https://www.koukoku.jp/service/suketto/marketer/?p=21715"}
+      ]
+    },
+    {
+      "id": "E-22",
+      "category": "measure",
+      "title": "表示速度は直帰とCVRに効く",
+      "rule": "表示が遅いほど直帰が増えCVRが下がる。モバイルで特に影響が大きく、広告の品質評価を通じてCPCにも効く。",
+      "specifics": [
+        "Google/SOASTA（2016）: モバイルの読み込みが1→3秒で直帰の確率+32%、1→5秒で+90%、1→10秒で+123%",
+        "モバイルで3秒以上かかると訪問の53%が離脱（Chrome公式ブログでも「半分以上が放棄される場合がある」）",
+        "Rakuten 24（web.dev）: Core Web Vitalsへの投資で訪問者あたり収益+53.37%、CVR+33.13%（一部LPを最適化し1か月A/B比較）",
+        "Rakuten 24: LCP良好だとCVRが最大61.13%高い、LCP≤1秒でユーザーあたり収益+26.09%（相関分析）",
+        "2018年以降、Google検索・Google広告とも表示速度をLPの評価要素にしている"
+      ],
+      "why": "待ち時間で離脱が増えるほか、広告の品質評価（ランディングページの利便性）を通じてCPCにも影響する。",
+      "evidence": "data",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "数値はモバイル中心だが、BtoBでも広告の品質評価はページ速度を見るため、PCメインのLPでも速度改善は必須の土台として扱う。",
+      "caution": "「6秒で106%」などの派生値は原典で確認できなかった。Rakutenの数値の多くは相関で因果ではない。",
+      "sources": [
+        {"label": "Think with Google", "url": "https://www.thinkwithgoogle.com/_qs/documents/39/mobile-page-speed-load-time.pdf"},
+        {"label": "Chrome Developers", "url": "https://developer.chrome.com/blog/search-ads-speed?hl=ja"},
+        {"label": "web.dev（Rakuten 24）", "url": "https://web.dev/case-studies/rakuten?hl=ja"},
+        {"label": "web.dev", "url": "https://web.dev/case-studies/milliseconds-make-millions?hl=ja"},
+        {"label": "PageSpeed Insights", "url": "https://developers.google.com/speed/docs/insights/mobile?hl=ja-JP"}
+      ]
+    },
+    {
+      "id": "E-23",
+      "category": "layout",
+      "title": "FV画像を最適化してLCPを守る",
+      "rule": "縦長LPは画像が重くLCPが悪化しやすいので、最初の対策としてFV画像を最適化する。",
+      "specifics": [
+        "FV画像のサイズを適正化し、WebP/AVIF形式を使う",
+        "FV画像に fetchpriority=\"high\" を付け、遅延読み込みしない",
+        "ABテストツールの「ちらつき防止スニペット」はLCPを悪化させる"
+      ],
+      "why": "LCPはFVの最大要素の表示時間で決まるため、FV画像の重さがそのまま速度指標とCVRに響く。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PC向けの横長ヒーロー画像やダッシュボードのスクリーンショットは重くなりやすいので同じ対策を取る。ABテストツールを入れる場合はちらつき防止スニペットの影響を確認する。",
+      "sources": [
+        {"label": "web.dev（Rakuten 24）", "url": "https://web.dev/case-studies/rakuten?hl=ja"},
+        {"label": "PageSpeed Insights", "url": "https://developers.google.com/speed/docs/insights/mobile?hl=ja-JP"}
+      ]
+    },
+    {
+      "id": "E-24",
+      "category": "measure",
+      "title": "ツール公表値は自社データとして扱う",
+      "rule": "国内EFO・LPOツールが公開する数値の多くはベンダーの自社データや事例で、条件をそろえた比較ではない。参考値として扱い、自社で検証する。",
+      "specifics": [
+        "フォームアシスト（ショーケース）: 6,000件超の改善実績、業種別離脱率約20〜70%、住所補助でCVR約16.8%改善、入力補助機能50種類（2026年7〜8月、自社データ）",
+        "Gyro-n EFO: リアルタイムチェック・エラーアラート・完了マーク・ステップ化・ログ解析（定量の公表なし）",
+        "EFO CUBE: 導入363社・3,749フォーム（2019年2月時点）",
+        "Kaizen Platform: 2018年時点で「2万回以上のサイト改善」。勝率等の公開値は見つからず",
+        "BOTCHAN EFO / CommChat: 平均CVR改善130%、事例で168〜210%（自社公表）",
+        "ミエルカ・Ptengine・Squad beyondは事例・機能情報・利用者の発言ベース"
+      ],
+      "why": "ベンダー公表値は成功事例に偏りやすく、条件やA/Bの有無が不明なため、自社の期待値設定にそのまま使えない。",
+      "evidence": "heuristic",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBでツール導入を稟議する際も、公表値ではなく自社フォームでのA/Bや導入前後比較で効果を示す前提で計画する。",
+      "sources": [
+        {"label": "ショーケース（PR TIMES）", "url": "https://prtimes.jp/main/html/rd/p/000000569.000003483.html"},
+        {"label": "ASPIC（Gyro-n EFO）", "url": "https://www.aspicjapan.org/asu/service/16749"},
+        {"label": "ITreview（EFO CUBE）", "url": "https://www.itreview.jp/products/efo-cube/profile"},
+        {"label": "Ptengine", "url": "https://helps.ptengine.com/insight/smart-heatmap"},
+        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/39346"},
+        {"label": "@Press（Kaizen Platform）", "url": "https://www.atpress.ne.jp/news/161945/print"},
+        {"label": "ITトレンド（Kaizen Platform）", "url": "https://it-trend.jp/abtest_tool/22076"},
+        {"label": "起業ログ（BOTCHAN EFO）", "url": "https://kigyolog.com/tool.php?id=2011"}
+      ]
+    }
+  ],
+  "debates": [
+    {
+      "topic": "「FVで7割離脱」の根拠",
+      "positions": [
+        "FVで7割が離脱する（国内LPO記事で定説のように流通、一次データ未確認）",
+        "閲覧時間の57%がFV内であり、訪問者の離脱率とは別の指標（NN/g 2018）"
+      ],
+      "takeaway": "BtoB LPでもFVの離脱率は自社のスクロール到達率で語る。FV重視の結論は維持しつつ、俗説の数値は使わない。"
+    },
+    {
+      "topic": "フォーム離脱率の「平均」",
+      "positions": [
+        "平均40〜50%／6割／50〜80%／70%以上（各記事、出典なし）",
+        "業種で20〜70%と幅があり平均を一律に語れない（ショーケース、要原典確認）"
+      ],
+      "takeaway": "BtoBフォームは同業種・同じ分母定義（到達者か入力開始者か）で、自社の過去値と比べて評価する。"
+    },
+    {
+      "topic": "ステップ分割 vs 項目削減",
+      "positions": [
+        "単一→複数ステップでCV+59.2%（HubSpot、単発事例）",
+        "ステップ数より項目数が重要（Baymard）"
+      ],
+      "takeaway": "総項目数を減らすのが本質で、分割は見た目の負荷を下げる補助策。BtoBでは項目の多いデモ・見積フォームに限って進捗バー付きで分割を検討する。"
+    },
+    {
+      "topic": "チャットフォームの効果",
+      "positions": [
+        "CVR+30〜210%の改善（BOTCHAN EFO、CommChat等のベンダー自社公表）",
+        "項目が見えないことでかえって離脱するという反論もあり得る（条件をそろえた比較なし）"
+      ],
+      "takeaway": "商材・年齢層に依存し、BtoB・比較検討型での効果は不明。PCメインのBtoBでは通常フォームを基本とし、採用するならA/Bで検証する。"
+    },
+    {
+      "topic": "LPOの優先順位は固定か",
+      "positions": [
+        "FV→CTA→コンテンツの順（電通デジタル等）",
+        "到達率の落差が最大の区間から（一創）"
+      ],
+      "takeaway": "後者が一般形で、FVの離脱が最大のLPが多いため結果として前者になりやすい。BtoBでもまず区間ごとの通過率を計測してから着手点を決める。"
+    },
+    {
+      "topic": "AB有意差の扱い",
+      "positions": [
+        "教科書どおり95%・検出力80%・必要サンプル数を満たすまで止めない（統計の標準）",
+        "実務では有意水準90%への緩和や、CVの手前の指標での判定が行われている"
+      ],
+      "takeaway": "流入の少ないBtoB LPでは厳密運用だと数か月かかる。大きな差の出る別案テストや手前指標での判定を選び、緩めた分の誤判定リスクを自覚する。"
+    },
+    {
+      "topic": "速度データの因果性",
+      "positions": [
+        "読み込み1→3秒で直帰の確率+32%（Google/SOASTA、機械学習モデル）",
+        "CWV改善でCVR+33.13%（Rakuten 24、主に相関分析でA/Bは一部）"
+      ],
+      "takeaway": "「◯秒改善でCVR◯%向上」とは一般化できない。BtoB LPでも速度改善は土台として行い、CVRへの効果は自社で検証する。"
+    },
+    {
+      "topic": "項目削減とリードの質（BtoB）",
+      "positions": [
+        "項目を減らすほどCVRが上がる（項目削減は最優先、Baymard・国内定説）",
+        "CVRは上がっても商談化率が下がる可能性があり、CVR最大化がLTVや営業効率の最大化と一致しない"
+      ],
+      "takeaway": "BtoBではCVRだけでなく商談化率・受注率をKPIに含めてフォーム項目を決める。営業部門と必要項目を合意する。"
+    }
+  ]
+}
