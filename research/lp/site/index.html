@@ -287,6 +287,26 @@ td.why { color: var(--muted); font-size: 13px; }
 .motion-demo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 760px) { .obs, .motion-demo { grid-template-columns: minmax(0, 1fr); } .bars li { grid-template-columns: minmax(0, 7em) minmax(0, 1fr) 4em; } }
 
+h3.sub { font-size: 18px; margin: 36px 0 14px; }
+.rhythm { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px; align-items: start; }
+.tones { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.tones li { padding: 12px 14px; font-weight: 700; font-size: 14px; line-height: 1.4; }
+.tones li span { display: block; font-weight: 400; font-size: 12px; opacity: .8; margin-top: 2px; }
+.tones .t-base { background: var(--sheet); color: var(--ink); }
+.tones .t-tint { background: var(--tint); color: var(--ink); }
+.tones .t-dark { background: var(--ink); color: var(--sheet); }
+.rlist { margin: 0; padding-left: 1.1em; display: grid; gap: 12px; font-size: 14px; line-height: 1.8; }
+.md { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 18px; text-align: center; min-width: 0; }
+.md p { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.demo-btn { font: inherit; font-weight: 700; font-size: 14px; padding: 10px 22px; border-radius: 8px; border: 1px solid var(--accent); background: var(--sheet); color: var(--accent); cursor: pointer; transition-property: background-color, color, transform; transition-timing-function: cubic-bezier(.2, 0, 0, 1); }
+.demo-btn:hover { background: var(--accent); color: var(--accent-ink); }
+.demo-btn:active { transform: scale(.96); }
+.demo-btn.d100 { transition-duration: 100ms; }
+.demo-btn.d200 { transition-duration: 200ms; }
+.demo-btn.d500 { transition-duration: 500ms; }
+@media (prefers-reduced-motion: reduce) { .demo-btn { transition-duration: 1ms !important; } }
+@media (max-width: 760px) { .rhythm { grid-template-columns: minmax(0, 1fr); } }
+
 @media (max-width: 1080px) {
   .shell { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .toc { position: static; max-height: none; padding-block: 16px 0; overflow: visible; }
@@ -318,6 +338,8 @@ td.why { color: var(--muted); font-size: 13px; }
     <li><a href="#tokens">PCデザイン基準値</a></li>
     <li><a href="#cv">CVとフォーム設計</a></li>
     <li><a href="#midcta">中間CTAの位置</a></li>
+    <li><a href="#microcopy">マイクロコピー</a></li>
+    <li><a href="#rhythm">動きと色のメリハリ</a></li>
     <li><a href="#transfer">BtoCから持ち込むもの</a></li>
     <li><a href="#rules">全ルール一覧</a></li>
     <li><a href="#debates">割れている論点</a></li>
@@ -330,9 +352,9 @@ td.why { color: var(--muted); font-size: 13px; }
 <header class="hero">
   <div class="eyebrow">BtoB · PC-first · 国内LPセオリー調査 2026.12</div>
   <h1>BtoB LP設計ルールブック</h1>
-  <p class="lead">国内LPのセオリーを7つの観点（構成、FV・CTA、ビジュアル、信頼・法規制、EFO・計測、業種別、BtoB・PC）で並行調査し、企業向け・PCメインのLPで使える設計ルールに整理しました。BtoCのLPで磨かれた手法も、BtoBでの使い方に読み替えて収録しています。各ルールには根拠の強さを付けています。</p>
+  <p class="lead">国内LPのセオリーを10の観点で並行調査し、国内BtoB SaaS 17社のページも実際に観察して、企業向け・PCメインのLPで使える設計ルールに整理しました。BtoCのLPで磨かれた手法も、BtoBでの使い方に読み替えて収録しています。各ルールには根拠の強さと、出典の本文で確かめたかどうかを付けています。</p>
   <div class="stats">
-    <div class="stat"><b id="stat-total">171</b><span>設計ルール</span></div>
+    <div class="stat"><b id="stat-total">228</b><span>設計ルール</span></div>
     <div class="stat"><b id="stat-core">107</b><span>BtoBの核になるルール</span></div>
     <div class="stat"><b id="stat-sources">515</b><span>参照した出典URL</span></div>
     <div class="stat"><b id="stat-checked">0</b><span>原典・実地で確認済みのルール</span></div>
@@ -346,16 +368,16 @@ td.why { color: var(--muted); font-size: 13px; }
 
 <section class="block" id="principles">
   <h2>10の原則</h2>
-  <p class="intro">166件のルールから、BtoB・PCメインのLPで外せないものを10に絞りました。右下の番号から根拠のルールに飛べます。</p>
+  <p class="intro">228件のルールから、BtoB・PCメインのLPで外せないものを10に絞りました。右下の番号から根拠のルールに飛べます。</p>
   <ol class="principles">
     <li><h3>ファーストビューで完結させる</h3><p>サービス名とカテゴリ、誰のどんな課題を解決するか、主CTA、導入社数などの実績を1画面に収めます。基準は1366×768のノートPCで見える高さ（約650px）です。BtoBのLP 30件の調査では、FVで完結するLPのCVRが1.64倍でした。</p><span class="ref"><a href="#r-G-07">G-07</a> <a href="#r-G-08">G-08</a> <a href="#r-G-22">G-22</a></span></li>
     <li><h3>読むのは担当者、決めるのは決裁者</h3><p>LPは上長に転送される前提で作ります。担当者向けには課題への共感と機能、決裁者向けには金額・ROI・リスク・実績を同じページに置きます。比較表やROI試算など、稟議で使える資料もダウンロードできるようにします。</p><span class="ref"><a href="#r-G-01">G-01</a> <a href="#r-G-02">G-02</a></span></li>
-    <li><h3>CVは検討段階ごとに用意する</h3><p>ホワイトペーパー、サービス資料、デモ予約と、検討の温度に合わせて入口を分けます。同じ画面に出すのは主CTA（塗り）1つと副CTA（線）1つまでにし、強弱をはっきりさせます。</p><span class="ref"><a href="#r-G-03">G-03</a> <a href="#r-G-04">G-04</a></span></li>
+    <li><h3>CVは検討段階ごとに用意する</h3><p>ホワイトペーパー、サービス資料、デモ予約と、検討の温度に合わせて入口を分けます。同じ画面に出すのは主CTA（塗り）1つと副CTA（線）1つまでです。中間CTAは課題提起の後ではなく、解決策・機能・選ばれる理由・料金の直後に置きます（国内17社の観察）。</p><span class="ref"><a href="#r-G-03">G-03</a> <a href="#r-G-04">G-04</a> <a href="#r-K-01">K-01</a></span></li>
     <li><h3>証拠はロゴ・事例・数値のセットで</h3><p>ロゴだけでは「導入した事実」しか伝わりません。業種・規模・導入前の課題・定量効果（例「工数70%削減」）・担当者の顔と役職をまとめた事例カードにして、自社に近い会社を探せるようにします。</p><span class="ref"><a href="#r-G-09">G-09</a> <a href="#r-G-10">G-10</a></span></li>
     <li><h3>決裁の不安を先回りして消す</h3><p>料金（公開、下限表示、料金表のダウンロードのいずれか）、セキュリティ認証、導入ステップと期間、サポート体制、FAQ 6〜12問を置きます。情報システム部門と稟議の審査を通すための情報です。</p><span class="ref"><a href="#r-G-11">G-11</a> <a href="#r-G-12">G-12</a> <a href="#r-G-13">G-13</a> <a href="#r-G-14">G-14</a></span></li>
-    <li><h3>フォームは短く、リードの質は後で取る</h3><p>必須項目は5つ前後にし、確認画面は作らず、ヘッダーやフッターのリンクも外します。部署・役職などはサンクスページのアンケートで聞きます（約6割が回答）。デモ予約はフォーム送信後、その場でカレンダー予約まで済ませます。</p><span class="ref"><a href="#r-G-15">G-15</a> <a href="#r-G-16">G-16</a> <a href="#r-G-19">G-19</a></span></li>
+    <li><h3>フォームは短く、リードの質は後で取る</h3><p>BtoBのフォーム21件の調査では、項目数と完了率の相関が−0.757で、1項目減るごとに完了率が約2ポイント上がりました。必須項目は5つ前後にし、確認画面は作らず、ヘッダーやフッターのリンクも外します。部署・役職などはサンクスページのアンケートで聞きます（約6割が回答）。デモ予約はフォーム送信後、その場でカレンダー予約まで済ませます。</p><span class="ref"><a href="#r-G-15">G-15</a> <a href="#r-G-16">G-16</a> <a href="#r-G-19">G-19</a></span></li>
     <li><h3>評価はCVRではなく商談化率で</h3><p>CVRだけを上げると、商談にならないリードが増えます。UTMやオファー名をフォームの隠し項目でMAに渡し、受注まで追える状態でABテストします。</p><span class="ref"><a href="#r-G-27">G-27</a> <a href="#r-G-18">G-18</a> <a href="#r-E-07">E-07</a></span></li>
-    <li><h3>見た目は落ち着かせ、目立たせるのはCTAだけ</h3><p>配色はベース70%・メイン25%・アクセント5%で、アクセント色はCTAにしか使いません。勝ち色というものは無く、効くのは背景とのコントラストと、他で使わないことです。メインはコーポレートカラーを軸にします。</p><span class="ref"><a href="#r-C-01">C-01</a> <a href="#r-C-29">C-29</a> <a href="#r-B-13">B-13</a></span></li>
+    <li><h3>目立たせるのはCTAだけ、動きは説明だけ</h3><p>アクセント色の塗りボタンは1セクションに1つで、他の要素には使いません。勝ち色は無く、効くのは明度差と「それだけが違う」状態です。動きはプロダクトの操作説明と操作への反応に限り、パララックスや常時点滅するCTAは使いません。</p><span class="ref"><a href="#r-I-01">I-01</a> <a href="#r-I-11">I-11</a> <a href="#r-B-13">B-13</a> <a href="#r-H-04">H-04</a></span></li>
     <li><h3>煽らない、盛らない</h3><p>期限は理由のあるもの（補助金の締切、開催日、価格改定）だけに使います。No.1表示は消費者庁の4要件、比較表は比較広告の3要件、事例の転載はステマ規制を満たす必要があります。景品表示法はBtoBにも適用されます。</p><span class="ref"><a href="#r-G-30">G-30</a> <a href="#r-D-22">D-22</a> <a href="#r-D-20">D-20</a> <a href="#r-D-24">D-24</a></span></li>
     <li><h3>他社の数値は仮説として扱う</h3><p>国内のLP改善の数値は、ほとんどがツール会社や制作会社の自己申告です。ユーザーが最も多く抜けている区間から改善し、必要なサンプル数を事前に計算します。流入が少ないLPでは、差が大きく出る案からテストします。</p><span class="ref"><a href="#r-E-15">E-15</a> <a href="#r-E-16">E-16</a> <a href="#r-E-17">E-17</a> <a href="#r-E-24">E-24</a></span></li>
   </ol>
@@ -395,7 +417,7 @@ td.why { color: var(--muted); font-size: 13px; }
       <li><div><h4>導入の流れ・サポート</h4><p>3〜5ステップと期間の目安（例: 最短2週間）。専任CS、問い合わせ窓口、オンボーディングなどのサポート体制。</p></div><span class="role boss">決裁者</span></li>
       <li><div><h4>セキュリティ・認証</h4><p>ISMS、Pマーク、SOC2、ISMAPなどの認証（取得範囲と登録番号も）、暗号化、SSO、IP制限など。セキュリティチェックシートの回答集もダウンロードできるようにします。</p></div><span class="role boss">決裁者</span></li>
       <li><div><h4>FAQ</h4><p>6〜12問をアコーディオンで。料金・契約・解約、既存システムとの連携、データ移行、サポートの時間帯、トライアルの条件など。最初の1〜2問は開いておきます。</p></div><span class="role both">両方</span></li>
-      <li><div><h4>最終CTA</h4><p>資料ダウンロードのフォームをページに埋め込むことが多いセクションです。ボタン周りには不安を消す短い一文（「1分で完了」「営業電話はしません」など）を添えます。</p></div><span class="role both">両方</span></li>
+      <li><div><h4>最終CTA</h4><p>資料ダウンロードのフォームをページに埋め込むことが多いセクションです。ボタン周りには不安を消す短い一文（「入力は1分」「ご連絡はメールのみです」など）を添えます。</p></div><span class="role both">両方</span></li>
       <li><div><h4>会社情報</h4><p>社名、所在地、設立、代表者、資本金、上場区分、認証。運営会社が実在することを示します。</p></div><span class="role boss">決裁者</span></li>
     </ol>
   </div>
@@ -409,8 +431,8 @@ td.why { color: var(--muted); font-size: 13px; }
     <thead><tr><th>項目</th><th>基準値</th><th>根拠</th><th>ルール</th></tr></thead>
     <tbody>
       <tr class="tok-group"><td colspan="4">画面とレイアウト</td></tr>
-      <tr><th>確認する画面幅</th><td><span class="val">1280 / 1366 / 1440 / 1536 / 1920px</span><br>日本のPCで最も多い解像度は1920×1080（約23%）。ただし125%表示で使われるノートPCの1536px幅も多い</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-G-22">G-22</a></td></tr>
-      <tr><th>FVに収める高さ</th><td><span class="val">約650〜680px</span>（1366×768でブラウザの枠を除いた高さ）。この中に見出し・CTA・実績を入れる</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-22">G-22</a></td></tr>
+      <tr><th>確認する画面幅</th><td><span class="val">1280 / 1366 / 1440 / 1536 / 1920px</span><br>日本のPCで最も多い解像度は1920×1080（2026年11月で30.03%、StatCounter）。125%表示で使われるノートPCの1536px幅も多い</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-G-22">G-22</a></td></tr>
+      <tr><th>FVに収める高さ</th><td><span class="val">約650〜680px</span>（1366×768でブラウザの枠を除いた高さ）。この中に見出し・CTA・実績を入れる。WACULは<span class="val">700〜800px</span>を目安にしている（2026年2月）ので、小さい方に合わせる</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-22">G-22</a></td></tr>
       <tr><th>コンテンツ幅</th><td><span class="val">1080〜1200px</span>で中央寄せ。背景の色や写真は画面幅いっぱいに広げる</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-C-24">C-24</a></td></tr>
       <tr><th>本文段落の幅</th><td><span class="val">最大640〜720px</span>（16px×40字＝640px）。比較表とスクリーンショットだけはコンテンツ幅いっぱいまで使ってよい</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-C-24">C-24</a></td></tr>
       <tr><th>左右の最小余白</th><td><span class="val">24〜40px</span></td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-C-24">C-24</a></td></tr>
@@ -433,6 +455,13 @@ td.why { color: var(--muted); font-size: 13px; }
       <tr><th>事例</th><td>LP内は<span class="val">2〜3社</span>のカード。サイト全体では<span class="val">12件以上</span>そろえるとCVRが上がる（WACUL、要原典確認）</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-G-10">G-10</a></td></tr>
       <tr><th>動画</th><td>FVには<span class="val">5〜15秒</span>の無音ループ（字幕付き）。詳しいデモ（<span class="val">1〜3分</span>）は機能セクションに置くか、モーダルで見せる</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-24">G-24</a></td></tr>
       <tr><th>ホバー</th><td>色と影の変化を<span class="val">150〜200ms</span>で。ホバーしないと見えない情報は作らない</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-26">G-26</a></td></tr>
+      <tr class="tok-group"><td colspan="4">コントラストと動き</td></tr>
+      <tr><th>文字のコントラスト</th><td>通常の文字<span class="val">4.5:1以上</span>、大きな文字<span class="val">3:1以上</span>、長く読ませる本文は<span class="val">7:1</span>を狙う</td><td class="ev"><span class="chip ev ev-law">基準</span></td><td class="ref"><a href="#r-I-05">I-05</a></td></tr>
+      <tr><th>文字以外のコントラスト</th><td>ボタンの境界、入力欄の枠、フォーカスリング、グラフは隣の色に対して<span class="val">3:1以上</span></td><td class="ev"><span class="chip ev ev-law">基準</span></td><td class="ref"><a href="#r-I-06">I-06</a> <a href="#r-I-15">I-15</a></td></tr>
+      <tr><th>動きの長さ</th><td>押下・フォーカスへの反応<span class="val">100〜150ms</span>、ホバー<span class="val">150〜200ms</span>、モーダル<span class="val">200〜300ms</span>、大きな移動でも<span class="val">400ms</span>まで（<span class="val">500ms</span>を超えると遅く感じる）</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-H-05">H-05</a> <a href="#r-H-12">H-12</a></td></tr>
+      <tr><th>イージング</th><td>入ってくる要素は<span class="val">ease-out</span>、出ていく要素は<span class="val">ease-in</span>。バウンスや弾む動きは使わない</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-H-06">H-06</a></td></tr>
+      <tr><th>スクロールでの出現</th><td>移動は<span class="val">数十px以内</span>で1回だけ。FVの見出しと画像は動かさない。動かすのは<span class="val">transform</span>と<span class="val">opacity</span>だけ</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-H-07">H-07</a> <a href="#r-H-08">H-08</a></td></tr>
+      <tr><th>動きを減らす設定</th><td><span class="val">prefers-reduced-motion</span>で装飾的な動きを止める。5秒を超えて自動で動くものには停止ボタンを付ける</td><td class="ev"><span class="chip ev ev-law">基準</span></td><td class="ref"><a href="#r-H-11">H-11</a></td></tr>
       <tr><th>表示速度</th><td>LCP <span class="val">2.5秒以下</span>。FVの画像に遅延読み込みは付けない。画像はWebPかAVIFにする</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-C-20">C-20</a> <a href="#r-E-22">E-22</a></td></tr>
     </tbody>
   </table>
@@ -479,13 +508,79 @@ td.why { color: var(--muted); font-size: 13px; }
   <p class="note">観察したのは企業のトップページで、広告用のLPとは構成が違うことがあります。CTAの効果（CVR）を測ったものではなく、多くの会社がどうしているかの記録です。KARTEとSalesforceは描画内容を取得できず、楽楽精算は接続できなかったため除いています。</p>
 </section>
 
+<section class="block" id="microcopy">
+  <h2>マイクロコピー</h2>
+  <p class="intro">ボタン、フォーム、エラー、サンクスページの短い言葉です。クリックや送信の直前に残る「何がもらえるのか」「どれだけ手間か」「その後どうなるか」に答えます。下の文例集は、国内17社の実際の文言とテスト事例をもとに、BtoB向けに書いたものです。</p>
+  <div class="essence">
+    <div><h4>ボタンは「動詞＋得られるもの」</h4><p>「送信」「お問い合わせ」ではなく「資料を受け取る」「30分のデモを予約する」。英語のテストでは「your」を「my」にしてCVRが90%上がりました。日本語では「〜してください」ではなく、読み手が自分で言う「〜する」の形にします。<span class="ref"><a href="#r-J-02">J-02</a> <a href="#r-J-03">J-03</a> <a href="#r-J-17">J-17</a></span></p></div>
+    <div><h4>読み手の頭の中の言葉で書く</h4><p>Veeamは「見積もりを依頼」を「価格を確認」に変えてクリックが161.66%増えました（CXL）。ただし逆の結果のテストもあります。訪問者アンケートや問い合わせ内容から、読み手が使う言葉を拾います。<span class="ref"><a href="#r-J-04">J-04</a></span></p></div>
+    <div><h4>ボタンのすぐ近くに不安を消す1行</h4><p>費用・手間・時間・その後の連絡のどれかに答える1行を、ボタンの上か横に置きます。ボタン本体は短く保ちます。「無料」は、ボタンの先頭かすぐ横に書かないと押す瞬間の判断に効きません。<span class="ref"><a href="#r-J-05">J-05</a> <a href="#r-J-10">J-10</a></span></p></div>
+    <div><h4>資料は中身・分量・時間を書く</h4><p>「3分でわかる」「全24ページ・料金表と事例12社つき」のように書きます。連絡先と引き換えにする価値があるかどうかを、押す前に判断できるようにします。<span class="ref"><a href="#r-J-06">J-06</a> <a href="#r-K-04">K-04</a></span></p></div>
+    <div><h4>必須と任意は両方書く</h4><p>必須と任意の両方を表示しているサイトは14%しかなく、任意だけを示すと32%が入力漏れのエラーを起こしました（Baymard）。電話番号を必須にするなら、使い道を欄の近くに書きます（14%は電話番号を絶対に渡さない）。<span class="ref"><a href="#r-J-13">J-13</a> <a href="#r-J-14">J-14</a></span></p></div>
+    <div><h4>エラーは原因と直し方を欄の近くに</h4><p>98%のサイトが「入力内容に誤りがあります」のような汎用のエラー文を出しています。エラーは欄を離れたときにその欄の近くに出し、何が問題かとどう直すかを、責めない言葉で書きます。<span class="ref"><a href="#r-J-15">J-15</a> <a href="#r-J-16">J-16</a></span></p></div>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>場面</th><th>使える文例</th><th>避ける例</th><th>理由</th></tr></thead>
+      <tbody id="phrase-body"></tbody>
+    </table>
+  </div>
+  <p class="note">要注意: 「スパムは送りません」のように不安の言葉そのものを出すと、登録が18.70%下がったテストがあります（Content Verve）。「営業電話はいたしません」も同じ構造なので、「ご連絡はメールのみです」のような肯定形とテストしてください。「営業電話をしない」と書いた効果を示す公開データは見つかりませんでした。<span class="ref"><a href="#r-J-08">J-08</a> <a href="#r-J-07">J-07</a></span></p>
+</section>
+
+<section class="block" id="rhythm">
+  <h2>動きと色のメリハリ</h2>
+  <p class="intro">メリハリの勝ち筋は、目立たせるものを絞って、それ以外を静かにすることです。セクションの区切りは背景の明るさで、強弱は明度とサイズで、動きは操作への反応と説明だけで作ります。</p>
+
+  <h3 class="sub">セクションの背景のリズム</h3>
+  <div class="rhythm">
+    <ol class="tones" aria-label="背景トーンの並びの例">
+      <li class="t-base">FV<span>白か淡色。次のセクションの頭を画面内にのぞかせる</span></li>
+      <li class="t-base">ロゴ帯<span>白</span></li>
+      <li class="t-tint">課題提起<span>淡色</span></li>
+      <li class="t-base">解決策・機能<span>白</span></li>
+      <li class="t-dark">実績の数字<span>濃色帯（山場その1）</span></li>
+      <li class="t-base">導入事例<span>白</span></li>
+      <li class="t-tint">料金・導入の流れ<span>淡色</span></li>
+      <li class="t-base">FAQ<span>白</span></li>
+      <li class="t-dark">最終CTA<span>濃色帯（山場その2）</span></li>
+    </ol>
+    <ul class="rlist">
+      <li><strong>背景は2〜3トーンだけ。</strong>白・淡色・濃色を、同じ色が隣り合わないように並べます。罫線や装飾ではなく、背景の明るさと共通の上下余白で区切ります。<span class="ref"><a href="#r-H-01">H-01</a> <a href="#r-I-08">I-08</a></span></li>
+      <li><strong>濃色帯は山場だけ。</strong>実績の数字と最終CTAなど1〜2か所に使い、長い説明文は明るい背景に置きます。濃色は真っ黒ではなく、濃いグレーかブランド色の最も暗い色にします。<span class="ref"><a href="#r-I-09">I-09</a></span></li>
+      <li><strong>「偽の底」を作らない。</strong>全幅の太い罫線、広すぎる余白、全画面のヒーロー動画は、ページがそこで終わったように見せます。NN/gの調査では、全画面の動画ヒーローのサイトで8人中6人が下にスクロールできると気づきませんでした。<span class="ref"><a href="#r-H-02">H-02</a></span></li>
+      <li><strong>全幅にするのは読ませない要素だけ。</strong>背景・写真・CTA帯は全幅、本文は中央のコンテナに収めます。広いPC画面でも行が長くなりすぎません。<span class="ref"><a href="#r-H-03">H-03</a></span></li>
+    </ul>
+  </div>
+
+  <h3 class="sub">色の強弱のつけ方</h3>
+  <div class="essence">
+    <div><h4>CTAは「それだけが違う」状態にする</h4><p>CTAが目立つのは色のせいではなく、ページ内で他に同じ見た目のものがないからです（孤立効果）。アクセント色の塗りボタンは1セクションに1つにし、他の要素にその色を使いません。<span class="ref"><a href="#r-I-01">I-01</a> <a href="#r-I-11">I-11</a></span></p></div>
+    <div><h4>強弱は明度・彩度・サイズ・余白で</h4><p>明るさの同じ別の色を並べても強弱は生まれません。サイズ・明度・彩度・余白を同じ方向にそろえて変え、段階は3つまでにします（NN/g）。<span class="ref"><a href="#r-I-02">I-02</a> <a href="#r-I-03">I-03</a></span></p></div>
+    <div><h4>薄いグレーで弱めない</h4><p>重要度の低い要素を淡いグレーにすると読めなくなるだけです。弱めたいときは情報を減らすか、サイズや位置で下げます。<span class="ref"><a href="#r-I-04">I-04</a></span></p></div>
+    <div><h4>実績の数字はサイズと濃い色で</h4><p>数字はサイズと太さで目立たせ、色はメイン色か濃い色（濃色帯の上なら白）にします。CTAの色を数字に使うと、CTAが目立たなくなります。<span class="ref"><a href="#r-I-10">I-10</a></span></p></div>
+    <div><h4>帯の上のCTAはコントラストを2回確かめる</h4><p>ボタンの色と背景の帯で3:1以上、ボタンの文字とボタンの色で4.5:1以上の両方を満たします。<span class="ref"><a href="#r-I-17">I-17</a></span></p></div>
+    <div><h4>エラーの色はブランド色と分ける</h4><p>エラー・警告・成功の色は、ブランド色やCTA色とは別に定義します。必須・任意やエラーを色の違いだけで伝えないのは、日本人男性の約5%に色覚の特性があるためです。<span class="ref"><a href="#r-I-14">I-14</a> <a href="#r-I-12">I-12</a></span></p></div>
+  </div>
+  <p class="note">仕上げの確認方法: 画面をぼかす、グレースケールにする、色覚のシミュレーションをかける。この3つで、見出し → 主CTA → 実績の順に目が行くかを確かめます。色を付ける前のモノクロの段階で強弱が成り立っているのが理想です。<span class="ref"><a href="#r-I-13">I-13</a></span></p>
+
+  <h3 class="sub">動きの使い方</h3>
+  <div class="kd" style="margin-bottom:12px"><div><h4>使う</h4><p class="sides">ボタンの押下・ホバー・フォーカスへの反応、フォームのエラーと送信状態の表示、プロダクトの操作の流れを数秒で見せるUIのループ、タブの切り替え、スクロールでの小さな出現（1回だけ）。<span class="ref"><a href="#r-H-04">H-04</a> <a href="#r-H-12">H-12</a> <a href="#r-H-13">H-13</a> <a href="#r-H-17">H-17</a></span></p></div><div class="call"><span class="label">使わない</span>パララックス、スクロールの速さを奪う演出（スクロールジャック）、CTAの常時の点滅や揺れ、FVの自動カルーセル（NN/gでは各パネルが見られる時間は20%）、全画面の動画背景。<span class="ref"><a href="#r-H-09">H-09</a> <a href="#r-H-10">H-10</a> <a href="#r-H-14">H-14</a> <a href="#r-H-15">H-15</a> <a href="#r-H-16">H-16</a></span></div></div>
+  <div class="motion-demo" aria-label="動きの長さの比較">
+    <div class="md"><button type="button" class="demo-btn d100" id="demo-100">100ms</button><p>押下・チェックへの反応</p></div>
+    <div class="md"><button type="button" class="demo-btn d200" id="demo-200">200ms</button><p>ホバー・小さな表示</p></div>
+    <div class="md"><button type="button" class="demo-btn d500" id="demo-500">500ms</button><p>遅く感じ始める長さ</p></div>
+  </div>
+  <p class="note">ボタンにカーソルを乗せるか押すと、長さの違いを体感できます。国内では、動きとCVRの関係を数値で示した資料は見つかりませんでした。ここに挙げたのは、NN/g、Apple、Google、web.devのガイドラインと実験です。</p>
+</section>
+
 <section class="block" id="transfer">
   <h2>BtoCから持ち込むもの</h2>
   <p class="intro">競争の激しい単品通販などのBtoCのLPで磨かれた手法のうち、BtoBでも効くものを、BtoBでの形に読み替えて並べました。下の表は、手法ごとにBtoBで使えるかを判定したものです。</p>
   <div class="essence">
     <div><h4>ベネフィットに言い換える</h4><p class="from">BtoCでは: 特徴 → メリット → ベネフィット</p><p>「◯◯機能」ではなく「月末の締め作業が3日から半日に」と書きます。見出しにはベネフィットを置き、機能はその根拠として添えます。<span class="ref"><a href="#r-A-21">A-21</a></span></p></div>
     <div><h4>具体的な数字に置き換える</h4><p class="from">BtoCでは: 累計◯万人、最短3分</p><p>導入社数、継続率、削減時間を数字で示し、集計の時点と対象を注記します。「多くの企業」とは書きません。<span class="ref"><a href="#r-B-07">B-07</a> <a href="#r-B-05">B-05</a></span></p></div>
-    <div><h4>ボタンの周りで不安を消す</h4><p class="from">BtoCでは: 「いつでも解約OK」</p><p>「営業電話はしません」「1分で完了」「クレジットカードの登録は不要」など。ボタンを押す直前の不安に一言で答えます。<span class="ref"><a href="#r-B-12">B-12</a></span></p></div>
+    <div><h4>ボタンの周りで不安を消す</h4><p class="from">BtoCでは: 「いつでも解約OK」</p><p>「入力は1分」「クレジットカード登録不要」「ご連絡はメールのみです」など。ボタンを押す直前の不安に一言で答えます。所要時間を書き添えただけでCVRが13.37%から17.35%になった例があります。<span class="ref"><a href="#r-B-12">B-12</a> <a href="#r-J-05">J-05</a></span></p></div>
     <div><h4>主張のすぐ後に根拠を置く</h4><p class="from">BtoCでは: ベネフィットの後にお客様の声</p><p>機能や効果を述べたら、その直後に該当する事例と数値を置きます。事例を独立したセクションにまとめるだけで終わらせません。<span class="ref"><a href="#r-A-13">A-13</a></span></p></div>
     <div><h4>FAQで反論に先回りする</h4><p class="from">BtoCでは: 価格・効果・解約の不安</p><p>稟議で聞かれる質問を想定して書きます。中心はセキュリティ、契約、既存システムとの連携、データ移行です。<span class="ref"><a href="#r-A-16">A-16</a></span></p></div>
     <div><h4>先に価値を渡す</h4><p class="from">BtoCでは: 無料サンプル、診断</p><p>ROIの試算ツールや課題診断、チェックリストで入力してもらい、自社のこととして考えてもらいます。そこから資料請求やデモ予約につなげます。<span class="ref"><a href="#r-D-06">D-06</a> <a href="#r-D-07">D-07</a> <a href="#r-F-16">F-16</a></span></p></div>
@@ -548,11 +643,11 @@ td.why { color: var(--muted); font-size: 13px; }
   <h2>調査方法と限界</h2>
   <div class="method">
     <div>
-      <p><strong>進め方。</strong>7つのテーマを並行して調べました。A 構成・ストーリー、B ファーストビュー・コピー・CTA、C ビジュアル・デザインシステム、D 信頼・心理・法規制、E EFO・LPO・計測、F 業種・形態別の型、G BtoB・PCの深掘りです。国内の制作会社、ツールベンダー、マーケティング系メディア、消費者庁などの公的資料を中心に調べ、2026年12月時点の情報をまとめています。</p>
-      <p><strong>整理のしかた。</strong>調査メモを共通の形式（ルール、具体的な数値、効く理由、根拠の強さ、BtoBに当てはまるか、出典）に変換し、テーマ間で重なったものは1件にまとめました（191件 → 166件）。BtoBに当てはまるかの判定と、原則・標準構成・基準値の部分は、ルール群を統合して書き起こしたものです。</p>
+      <p><strong>進め方。</strong>10のテーマを並行して調べました。A 構成・ストーリー、B ファーストビュー・コピー・CTA、C ビジュアル・デザインシステム、D 信頼・心理・法規制、E EFO・LPO・計測、F 業種・形態別の型、G BtoB・PCの深掘り、H 動き・セクション遷移、I 色のメリハリ、J マイクロコピーです。加えて K として国内BtoB SaaS 17社のトップページを描画し、セクション順とCTAの位置を記録しました。国内の制作会社、ツールベンダー、マーケティング系メディア、消費者庁などの公的資料を中心に調べ、2026年12月時点の情報をまとめています。</p>
+      <p><strong>整理のしかた。</strong>調査メモを共通の形式（ルール、具体的な数値、効く理由、根拠の強さ、BtoBに当てはまるか、出典）に変換し、テーマ間で重なったものは1件にまとめました（253件 → 228件）。BtoBに当てはまるかの判定と、原則・標準構成・基準値の部分は、ルール群を統合して書き起こしたものです。</p>
     </div>
     <div>
-      <p><strong>限界。</strong>今回の調査環境では、多くのサイトで記事の本文を取得できませんでした。そのため数値の多くは検索結果の抜粋をもとにしています。原典の本文を確認できていない数値を含むルールには「要原典確認」を付けています。</p>
+      <p><strong>原典確認。</strong>最初の調査では本文を読めず、検索結果の抜粋に頼っていました。その後ネットワークの許可を広げ、「要原典確認」だった数値を出典の本文と照合しました。本文と一致したものは「原典確認済み」、本文の数値に直したものは「原典で修正済み」と表示しています。Web担当者Forumとストックサンは自動取得を拒否しているため、そこにしか載っていない数値（WACULの相関−0.23など）は「要原典確認」のまま残しています。</p>
       <ul>
         <li>国内のLPの数値は、ほとんどがツール会社や制作会社の自己申告です。第三者が検証したデータは、公的な規制資料を除くとほぼありません。</li>
         <li>WACULのBtoB LP調査はサンプルが30件と小さく、決定的な根拠とは言えません。</li>
