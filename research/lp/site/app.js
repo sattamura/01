@@ -7,7 +7,9 @@
     ["fv", "ファーストビュー"],
     ["copy", "コピー"],
     ["cta", "CTA・オファー"],
-    ["color", "配色"],
+    ["microcopy", "マイクロコピー"],
+    ["color", "配色・メリハリ"],
+    ["motion", "動き・セクション遷移"],
     ["type", "タイポグラフィ"],
     ["layout", "レイアウト・画像"],
     ["trust", "信頼・事例"],
@@ -35,7 +37,8 @@
   };
   var SRC = {
     A: "構成", B: "FV・CTA", C: "ビジュアル", D: "信頼・法規制",
-    E: "EFO・計測", F: "業種別", G: "BtoB・PC"
+    E: "EFO・計測", F: "業種別", G: "BtoB・PC",
+    H: "動き・遷移", I: "色のメリハリ", J: "マイクロコピー", K: "20社観察"
   };
 
   var state = { q: "", cat: "all", ev: {}, fit: {}, verifyOnly: false };
@@ -91,7 +94,9 @@
     var top = el("div", "rule-top");
     top.appendChild(el("span", "chip fit fit-" + r.btob, FIT[r.btob] || r.btob));
     top.appendChild(el("span", "chip ev ev-" + r.evidence, EV[r.evidence] || r.evidence));
-    if (r.verify) top.appendChild(el("span", "chip verify", "要原典確認"));
+    var st = r.check && r.check.status;
+    if (st === "confirmed" || st === "corrected") top.appendChild(el("span", "chip checked", st === "corrected" ? "原典で修正済み" : "原典確認済み"));
+    else if (r.verify) top.appendChild(el("span", "chip verify", st === "unreachable" ? "要原典確認（本文取得不可）" : "要原典確認"));
     top.appendChild(el("span", "rule-id", r.id));
     s.appendChild(top);
     s.appendChild(el("h4", "rule-title", r.title));
@@ -134,6 +139,18 @@
         ol.appendChild(li);
       });
       body.appendChild(ol);
+    }
+    if (r.check && r.check.note) {
+      var ck = el("div", "check-note");
+      ck.appendChild(el("span", "label", "原典確認（" + (r.check.date || "2026-12") + "）"));
+      var cp = el("p", null, r.check.note + " ");
+      if (r.check.url && /^https?:\/\//.test(r.check.url)) {
+        var ca = el("a", null, "確認したページ");
+        ca.href = r.check.url; ca.target = "_blank"; ca.rel = "noopener";
+        cp.appendChild(ca);
+      }
+      ck.appendChild(cp);
+      body.appendChild(ck);
     }
     body.appendChild(el("p", "from", "調査メモ: " + (SRC[r.id.charAt(0)] || "") + "（" + r.id.charAt(0) + "）"));
     d.appendChild(body);
@@ -231,6 +248,8 @@
     var fit = {};
     rules.forEach(function (r) { fit[r.btob] = (fit[r.btob] || 0) + 1; });
     var verify = rules.filter(function (r) { return r.verify; }).length;
+    var checked = rules.filter(function (r) { return r.check && (r.check.status === "confirmed" || r.check.status === "corrected"); }).length;
+    var ck = document.getElementById("stat-checked"); if (ck) ck.textContent = checked;
     var box = document.getElementById("ev-bar");
     if (!box) return;
     box.textContent = "";
@@ -307,6 +326,68 @@
     });
   }
 
+  function renderPhrasebook(rows) {
+    var box = document.getElementById("phrase-body");
+    if (!box || !rows.length) return;
+    rows.forEach(function (p) {
+      var tr = el("tr");
+      tr.appendChild(el("th", null, p.scene));
+      var g = el("td"); var ug = el("ul", "phr good");
+      (p.good || []).forEach(function (x) { ug.appendChild(el("li", null, x)); }); g.appendChild(ug); tr.appendChild(g);
+      var b = el("td"); var ub = el("ul", "phr bad");
+      (p.bad || []).forEach(function (x) { ub.appendChild(el("li", null, x)); }); b.appendChild(ub); tr.appendChild(b);
+      tr.appendChild(el("td", "why", p.why || ""));
+      box.appendChild(tr);
+    });
+  }
+
+  function barList(id, rows, key, total, unit) {
+    var box = document.getElementById(id);
+    if (!box || !rows) return;
+    var max = rows.reduce(function (m, r) { return Math.max(m, r.count); }, 1);
+    rows.forEach(function (r) {
+      var li = el("li");
+      li.appendChild(el("span", "bl-name", r[key]));
+      var track = el("span", "bl-track");
+      var fill = el("span", "bl-fill");
+      fill.style.width = (r.count / max * 100) + "%";
+      track.appendChild(fill);
+      li.appendChild(track);
+      li.appendChild(el("span", "bl-n num", r.count + (unit || "") + (total ? " / " + total : "")));
+      box.appendChild(li);
+    });
+  }
+
+  function renderObservation(o) {
+    if (!o) return;
+    var n = document.getElementById("obs-n"); if (n) n.textContent = o.n_sites;
+    barList("obs-mid", (o.mid_cta_after || []).slice(0, 10), "section", null, "回");
+    barList("obs-labels", (o.cta_labels || []).slice(0, 10), "label", null, "社");
+    barList("obs-presence", (o.section_presence || []).slice(0, 14), "section", o.n_sites, "");
+    var box = document.getElementById("obs-sites");
+    if (!box) return;
+    (o.sites || []).forEach(function (s) {
+      var d = el("details", "site");
+      var sm = el("summary");
+      sm.appendChild(el("strong", null, s.name));
+      sm.appendChild(el("span", "num", " CTA " + (s.ctas || []).length));
+      d.appendChild(sm);
+      var ol = el("ol", "site-flow");
+      var ctaAfter = {};
+      (s.ctas || []).forEach(function (c) { (ctaAfter[c.after] = ctaAfter[c.after] || []).push(c); });
+      (s.sections || []).forEach(function (sec) {
+        var li = el("li", null, sec);
+        (ctaAfter[sec] || []).forEach(function (c) {
+          li.appendChild(el("span", "chip cta-" + (c.role || "secondary"), c.label));
+        });
+        ol.appendChild(li);
+      });
+      d.appendChild(ol);
+      if (s.url) { var a = el("a", "note", s.url); a.href = s.url; a.target = "_blank"; a.rel = "noopener"; d.appendChild(a); }
+      box.appendChild(d);
+    });
+  }
+
   function openRule(id) {
     var target = document.getElementById("r-" + id);
     if (!target) {
@@ -360,6 +441,8 @@
       renderDebates(data.debates || []);
       renderMyths();
       renderTransfer(data.transfer || []);
+      renderPhrasebook(data.phrasebook || []);
+      renderObservation(data.observation);
       var ss = document.getElementById("stat-sources");
       if (ss && data.meta) ss.textContent = data.meta.sources;
       if (location.hash && location.hash.indexOf("#r-") === 0) openRule(location.hash.slice(3));

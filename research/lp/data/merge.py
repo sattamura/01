@@ -36,14 +36,16 @@ FIT_RANK = {"core": 0, "adapt": 1, "avoid": 2, "b2c": 3}
 
 
 def main():
-    rules, debates, transfer = [], [], []
-    for f in sorted(HERE.glob("[A-G].json")):
+    rules, debates, transfer, phrasebook, observation = [], [], [], [], None
+    for f in sorted(HERE.glob("[A-K].json")):
         d = json.loads(f.read_text())
         rules += d["rules"]
         for x in d.get("debates", []):
             x["track"] = f.stem
             debates.append(x)
         transfer += d.get("transfer", [])
+        phrasebook += d.get("phrasebook", [])
+        observation = d.get("observation", observation)
 
     by_id = {r["id"]: r for r in rules}
     missing = [k for k, v in MERGE.items() if k not in by_id or v not in by_id]
@@ -63,13 +65,15 @@ def main():
             if s.get("url") not in urls:
                 dst.setdefault("sources", []).append(s)
                 urls.add(s.get("url"))
-        dst["verify"] = bool(dst.get("verify") or src.get("verify"))
+        if src.get("check", {}).get("status") in ("confirmed", "corrected") and not dst.get("check"):
+            dst["check"] = src["check"]
+        dst["verify"] = bool(dst.get("verify") and src.get("verify")) if dst.get("check") else bool(dst.get("verify") or src.get("verify"))
 
     kept = [r for r in rules if r["id"] not in MERGE]
     for r in kept:
         assert r["category"] in {
             "strategy", "structure", "fv", "copy", "cta", "color", "type", "layout",
-            "trust", "psychology", "form", "measure", "law", "industry"}, r["id"]
+            "trust", "psychology", "form", "measure", "law", "industry", "motion", "microcopy"}, r["id"]
         assert r["evidence"] in {"data", "consensus", "heuristic", "myth", "law"}, r["id"]
         assert r["btob"] in FIT_RANK, r["id"]
 
@@ -77,8 +81,14 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(
         {"rules": kept, "debates": debates, "transfer": transfer,
+         "phrasebook": phrasebook, "observation": observation,
          "meta": {"raw": len(rules), "kept": len(kept), "sources": len(urls)}},
         ensure_ascii=False, separators=(",", ":")))
+    checks = {}
+    for r in kept:
+        st = r.get("check", {}).get("status", "none")
+        checks[st] = checks.get(st, 0) + 1
+    print("checks", checks, "verify", sum(1 for r in kept if r.get("verify")))
     print(f"raw={len(rules)} kept={len(kept)} debates={len(debates)} "
           f"transfer={len(transfer)} sources={len(urls)} bytes={OUT.stat().st_size}")
 

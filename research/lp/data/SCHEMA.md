@@ -29,3 +29,12 @@
 - evidence: data=定量データあり, consensus=複数ソースの定説, heuristic=単一ソース/経験則, myth=出典不明の俗説（否定・注意喚起として残す）, law=法令・公的資料
 - verify: 数値が検索抜粋のみで原典未確認ならtrue
 - btob: core=BtoBでそのまま核になる, adapt=BtoCの知見だが読み替えれば使える, b2c=BtoC固有（参考のみ）, avoid=BtoBでは逆効果/避ける
+
+## 追加（v2）
+- category に `motion`（セクション遷移・アニメーション・スクロール演出）と `microcopy`（マイクロコピー）を追加。色のメリハリは `color`、CTA配置は `cta`。
+- 原典確認の結果を各ルールに `check` として持つ:
+  `"check": {"status": "confirmed|corrected|unreachable|not_found", "note": "確認内容（1〜2文）", "url": "実際に本文を読んだURL", "date": "2026-12-02"}`
+  - confirmed: 本文で数値・主張を確認できた → `verify` を false にする
+  - corrected: 本文の数値が違った → rule/specifics を本文どおりに直し、note に旧値を書く。`verify` を false
+  - unreachable: 403・タイムアウト・許可外で読めなかった → `verify` は true のまま
+  - not_found: 本文を読めたが該当の記述がなかった → `verify` を true のまま、note に書く
