@@ -262,6 +262,7 @@
     debates.forEach(function (d) {
       var art = el("details", "debate");
       var s = el("summary");
+      s.appendChild(el("span", "trk", (d.track || "") + " " + (SRC[d.track] || "")));
       s.appendChild(el("span", "debate-topic", d.topic));
       art.appendChild(s);
       var ul = el("ul", "positions");
@@ -284,17 +285,46 @@
       var li = el("li");
       var a = el("a", null, r.title);
       a.href = "#r-" + r.id;
-      a.addEventListener("click", function (e) {
-        e.preventDefault();
-        var q = document.getElementById("f-reset"); q.click();
-        var target = document.getElementById("r-" + r.id);
-        if (target) { target.open = true; target.scrollIntoView({ behavior: "smooth", block: "center" }); }
-      });
       li.appendChild(a);
       li.appendChild(el("span", null, "　" + r.rule));
       box.appendChild(li);
     });
   }
+
+  function renderTransfer(rows) {
+    var body = document.getElementById("transfer-body");
+    if (!body) return;
+    var V = { core: "そのまま使う", adapt: "読み替えて使う", avoid: "避ける" };
+    var rank = { core: 0, adapt: 1, avoid: 2 };
+    rows.slice().sort(function (a, b) { return rank[a.verdict] - rank[b.verdict]; }).forEach(function (t) {
+      var tr = el("tr");
+      tr.appendChild(el("th", null, t.technique));
+      var td = el("td");
+      td.appendChild(el("span", "verdict " + t.verdict, V[t.verdict] || t.verdict));
+      tr.appendChild(td);
+      tr.appendChild(el("td", null, t.how));
+      body.appendChild(tr);
+    });
+  }
+
+  function openRule(id) {
+    var target = document.getElementById("r-" + id);
+    if (!target) {
+      document.getElementById("f-reset").click();
+      target = document.getElementById("r-" + id);
+    }
+    if (target) {
+      target.open = true;
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#r-"]');
+    if (!a) return;
+    e.preventDefault();
+    openRule(a.getAttribute("href").slice(3));
+  });
 
   function progress(msg) {
     var p = document.getElementById("rule-count");
@@ -329,10 +359,10 @@
       renderList();
       renderDebates(data.debates || []);
       renderMyths();
-      if (location.hash && location.hash.indexOf("#r-") === 0) {
-        var t = document.getElementById(location.hash.slice(1));
-        if (t) { t.open = true; t.scrollIntoView({ block: "center" }); }
-      }
+      renderTransfer(data.transfer || []);
+      var ss = document.getElementById("stat-sources");
+      if (ss && data.meta) ss.textContent = data.meta.sources;
+      if (location.hash && location.hash.indexOf("#r-") === 0) openRule(location.hash.slice(3));
     }).catch(function () {
       progress("ルールを読み込めませんでした。ページを再読み込みしてください。");
     });

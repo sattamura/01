@@ -1,0 +1,670 @@
+{
+  "source_file": "F_industry_patterns.md",
+  "rules": [
+    {
+      "id": "F-01",
+      "category": "industry",
+      "title": "単品通販/D2Cの型",
+      "rule": "健食・化粧品の単品通販は、記事LPで前置きし、超縦長の本LPで悩み共感→原因→解決策→根拠→お客様の声→オファー→FAQ→一体型フォームと説得を積み上げ、確認画面でアップセルする。",
+      "specifics": [
+        "典型構成: （前段）記事LP（体験談・悩みの深掘り・原因解説）→本LP: FV（悩み＋ベネフィット＋オファー＋CTA）→共感→原因→解決策（商品）→成分・開発ストーリー・根拠→お客様の声/UGC→実績（販売数・受賞）→比較→オファー（初回価格・定期条件）→FAQ→フォーム（LP一体型が多い）",
+        "構成要素を「FV／ボディ（導入文・商品情報・実績・お客様の声）／クロージング（Q&A・フォーム）」の3ブロックで整理するのが定番（stock-sun）",
+        "CV設計: 主CVは初回購入。「お試し低価格→本商品・定期へ引上げ」の2ステップ、または初回から定期の1ステップ",
+        "確認画面・サンクスでアップセル（定期・まとめ買い）/クロスセル。「アップセルは確認画面を用いよ」（売れるネット広告社）、引上率がKPI",
+        "近年はLINE登録（クーポン・診断）を挟んで購入に戻す導線も併用",
+        "トンマナ: 女性向けは「キレイ」系・柔らかい色・人物写真。シニア向け健食は大きな文字・電話CTA併記が通例（経験則）",
+        "信頼要素: お客様の声（実在購入者の声は企業の主張より信頼されやすい：stock-sun）、実績数値（累計販売数・ランキング・リピート率、根拠必須）、成分・エビデンス・開発者/専門家",
+        "規制: 薬機法（効能効果の表現制限）、景表法（No.1・ステマ）、特商法（最終確認画面）"
+      ],
+      "why": "低単価・感情購買では読み進めるほど欲しくなる説得の積み上げが効き、確認画面は購入意思が固まった瞬間なので引上げが通りやすい。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoBに盗めるエッセンス: 「FV／ボディ／クロージング」の3ブロック整理、主張より第三者の声を重視する姿勢、サンクスページを次アクション（追加資料・相談予約）への引上げ面として使う発想。超縦長の感情訴求や定期縛り型オファーはBtoBには持ち込まない。",
+      "caution": "No.1・累計販売数・リピート率を並べたLPが景表法の措置命令対象になった事例があり、実績数値は根拠と出典の併記が必須。",
+      "sources": [
+        {"label": "ステックサン（LP構成）", "url": "https://stock-sun.com/column/lp-configuration/"},
+        {"label": "ステックサン（記事LP事例）", "url": "https://stock-sun.com/example/ad/article-lp-cvr-improvement-beauty-d2c/"},
+        {"label": "ステックサン（記事LP）", "url": "https://stock-sun.com/column/article_lp/"},
+        {"label": "ECのミカタ（売れるネット広告社）", "url": "https://ecnomikata.com/column/36458/"},
+        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/60433"},
+        {"label": "MarkeZine（確認画面アップセル）", "url": "https://markezine.jp/article/detail/63317"},
+        {"label": "国民生活センター", "url": "https://www.kokusen.go.jp/news/data/n-20220609_1.html"},
+        {"label": "ネットショップ担当者フォーラム（改正特商法）", "url": "https://netshop.impress.co.jp/node/9750"},
+        {"label": "ネットショップ担当者フォーラム（ステマ規制）", "url": "https://netshop.impress.co.jp/node/11429"},
+        {"label": "コマースピック", "url": "https://www.commercepick.com/?p=96722"}
+      ]
+    },
+    {
+      "id": "F-02",
+      "category": "industry",
+      "title": "BtoB SaaSの型",
+      "rule": "BtoB SaaSは「課題→解決策→根拠→アクション」の論理構成で、ロゴ帯付きFVから事例・導入の流れ・料金・FAQまで網羅し、資料DLを主CVに検討段階別の複数出口を置く。",
+      "specifics": [
+        "典型構成: FV（ヘッドライン＋CTA、導入社数・ロゴ帯）→課題提起（悩み3〜5個）→解決策（サービス概要）→特長・機能（3〜5個）→導入事例（2〜3社）→導入の流れ（3〜5ステップ）→料金（または目安）→FAQ（5〜8問）→CTA（onamae.com）",
+        "導入実績・事例・第三者評価を前面に（issoh、imitsu ほか）",
+        "CV設計: 主CVは資料請求/資料DL。体験型として無料トライアル・デモ申込が加わる",
+        "検討段階別に複数の出口（資料DL＝低ハードル、デモ/相談＝高ハードル）（start-link、issoh）",
+        "CTA階層の例: トライアル（主）／デモ予約（副）／動画視聴（補助）。「クレジットカード不要」「14日間無料」等で摩擦を下げる（rework、leadfeeder＝海外寄り）",
+        "トンマナ: 信頼・誠実、青/ネイビー系、図解・UIスクリーンショット中心（経験則）",
+        "信頼要素: 導入企業ロゴ＋事例・口コミ・受賞の組み合わせ、定量効果（工数◯%削減）、セキュリティ認証、サポート体制",
+        "LPのURLや資料は上長に転送される前提で、決裁者が金額と効果を判断できる情報も同一ページに置く（issoh）",
+        "CVR目安: デモ/トライアル 0.5〜1.5%、問い合わせ/見積 0.5〜1.0%（start-link、算出条件不明＝参考値）",
+        "規制: 景表法（比較・No.1）。BtoCの健食・医療・金融に比べ相対的に軽い"
+      ],
+      "why": "BtoBは比較検討の時点で既に情報を持っており、感情の積み上げより必要情報への到達しやすさと、社内稟議に耐える根拠が効く。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "本集のベースとなる型。PCでは課題・機能・事例を横並びのカード/表で一覧させ、ロゴ帯と主CTAをFVに収める。料金掲載の可否は対象（エンタープライズ/SMB）で決める。",
+      "caution": "料金掲載の是非は論争点で、海外調査ではSaaS 250社の80%が具体的料金を非公開（2018年、古いデータ）。",
+      "sources": [
+        {"label": "お名前.com", "url": "https://www.onamae.com/business/article/335567/"},
+        {"label": "ISSOH", "url": "https://www.issoh.co.jp/column/details/16288/"},
+        {"label": "start-link（BtoB LP最適化）", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/btob-lp-optimization-guide"},
+        {"label": "start-link（CVR改善）", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/cvr-improvement-btob-15"},
+        {"label": "funnel-ai", "url": "https://funnel-ai.jp/media/lp-cvr/"},
+        {"label": "アイミツ", "url": "https://imitsu.jp/matome/hp-design/btob-lp"},
+        {"label": "ステックサン（BtoB LP）", "url": "https://stock-sun.com/column/btob-company-lp/"},
+        {"label": "rework", "url": "https://resources.rework.com/ja/libraries/saas-growth/pricing-page-optimization"},
+        {"label": "Leadfeeder", "url": "https://www.leadfeeder.com/blog/8-tips-for-designing-b2b-saas-pricing-pages-that-convert/"}
+      ]
+    },
+    {
+      "id": "F-03",
+      "category": "industry",
+      "title": "美容医療・クリニックの型",
+      "rule": "美容医療は施術単位で「施術内容・料金・主なリスク/副作用・医師」を揃え、カウンセリング予約（Web/LINE/電話）を主CVにする。体験談・B/A写真に頼る単品通販型は流用できない。",
+      "specifics": [
+        "典型構成: FV（施術名＋悩み＋料金/モニター価格＋予約CTA）→悩み・施術説明→特長・機器→料金表→主なリスク・副作用→施術の流れ・ダウンタイム→医師紹介（経歴・資格）→院内写真・アクセス→FAQ→予約（Web/LINE/電話）",
+        "自由診療ページは「施術内容・料金・主なリスク/副作用・医師」の4情報を施術単位で揃えるのが基本（uravation：AI検索対策の観点だが規制対応とも一致）",
+        "CV設計: 主CVは無料カウンセリング予約。LINE公式アカウント経由の予約・相談が一般化。ただしLINE単体では予約管理を完結しにくく予約システム連携が前提（lme.jp）",
+        "事例: Instagram→LINE登録特典（来院時3,000円分クーポン）で友だち数2.4倍・予約タップ1.7倍（Lステップ事例、自己申告）",
+        "トンマナ: 清潔感・高級感（白・ベージュ・ゴールド）、女性向けは「キレイ」系",
+        "信頼要素: 医師の顔・経歴・専門医資格、症例数、料金の透明性、リスク表記そのもの",
+        "規制: 2018年改正医療法でウェブサイト/LPも広告規制対象。厚労省事例解説書（第6版、2026年3月）で体験談は省令禁止事項、B/A写真も省令上の禁止事項として整理（限定解除要件を満たす場合の扱いは原文確認要）、加工・修正した術前術後写真は虚偽広告、「医療広告ガイドラインを遵守している」旨の表示も誇大広告例",
+        "自由診療は限定解除要件（治療内容・費用・主なリスク・副作用等の情報提供、問い合わせ先等）を満たす必要。リスティング・バナー広告は限定解除不可"
+      ],
+      "why": "規制上「お客様の声＋B/A」が使えないため、リスク・料金・医師情報の透明性そのものが信頼要素になる。",
+      "evidence": "law",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoBに盗めるエッセンス: リスク・制約・料金を隠さず明示することが信頼になるという設計思想と、「内容・料金・リスク・担当者」を単位ごとに揃える構造化（AI検索対策にも有効）。BtoBでは導入時の前提条件・制約・サポート担当者の明示に読み替える。",
+      "caution": "B/A写真の限定解除下での掲載可否は原典確認が必要で、制作会社記事の解釈はまちまち。",
+      "sources": [
+        {"label": "厚生労働省 事例解説書（第6版）", "url": "https://www.mhlw.go.jp/content/001683116.pdf"},
+        {"label": "厚生労働省", "url": "https://www.mhlw.go.jp/content/10800000/001680061.pdf"},
+        {"label": "厚生労働省", "url": "https://www.mhlw.go.jp/content/001439423.pdf"},
+        {"label": "厚生労働省", "url": "https://www.mhlw.go.jp/content/10800000/000796779.pdf"},
+        {"label": "media-radar", "url": "https://media-radar.jp/mediapicks/?p=13371"},
+        {"label": "L Message", "url": "https://lme.jp/media/line/beauty-clinic/"},
+        {"label": "uravation", "url": "https://uravation.com/llmo/biyou-clinic-jiyu-shinryo-llmo-taisaku/"},
+        {"label": "Lステップ（美容クリニック事例）", "url": "https://linestep.jp/2026/05/13/lstep-case-beauty-clinic-2/"}
+      ]
+    },
+    {
+      "id": "F-04",
+      "category": "industry",
+      "title": "スクール・教育の型",
+      "rule": "スクールは「得られる未来」をFVで示し、料金目安・授業時間・体験後の流れを早めに出して不安を潰し、無料体験/説明会予約を主CVにターゲット別のCTAを用意する。",
+      "specifics": [
+        "典型構成: FV（得られる未来＋体験/説明会CTA）→料金目安・授業時間・体験後の流れ（FV直下に置く提案あり）→選ばれる理由・カリキュラム→講師紹介→受講生の声/実績（根拠付き）→料金詳細（入会金・教材費など月謝以外も）→FAQ（体験後の勧誘有無、振替、解約）→最終CTA",
+        "CV設計: 主CVは無料体験予約・説明会（オンライン含む）予約。副CVは資料請求、LINE相談",
+        "ターゲット別にCTAを分ける（保護者向け／社会人向けで不安が違う。社会人はレベル・予約の取りやすさ・解約・仕事との両立）（claudecode-lab）",
+        "高単価オンラインスクールで「LP→LINE→審査制の説明会」で質を絞り、説明会からの入学率68%（Lステップ事例、自己申告）",
+        "KPIは予約数だけでなくフォーム到達率・体験参加率・入会率まで追う",
+        "トンマナ: 親しみ・前向き、講師や生徒の実写。子ども向けは明るい色（経験則）",
+        "信頼要素: 受講生の声、講師の経歴、合格・転職実績（根拠の明示）、料金とキャンペーン条件の本文一致"
+      ],
+      "why": "体験申込の障壁は「勧誘されないか・総額はいくらか」といった不安なので、それを先回りして開示すると予約が進む。",
+      "evidence": "heuristic",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoBに盗めるエッセンス: 「申込後の流れ（営業連絡の有無・所要時間）」と隠れコスト（初期費用・オプション）を早めに開示すること、読み手の立場（現場担当/決裁者）別にCTAや訴求を分けること、審査制説明会のように後工程の質で評価すること。",
+      "caution": "合格実績・転職成功率は景表法上の根拠が問われ、料金の「隠れコスト」は離脱と不信の原因。",
+      "sources": [
+        {"label": "claudecode-lab（英会話スクールLP）", "url": "https://claudecode-lab.com/blog/english-school-trial-lesson-lp-claude-code/"},
+        {"label": "claudecode-lab（学習塾LP）", "url": "https://claudecode-lab.com/blog/cram-school-trial-lesson-lp-claude-code/"},
+        {"label": "Lステップ（オンラインスクール事例）", "url": "https://linestep.jp/2025/06/30/lstep-case-online-school/"},
+        {"label": "L Message", "url": "https://lme.jp/manual/interview-bestway/"},
+        {"label": "Framer", "url": "https://www.framer.com/community/marketplace/templates/lp-02/"}
+      ]
+    },
+    {
+      "id": "F-05",
+      "category": "industry",
+      "title": "人材・採用LPの型",
+      "rule": "採用LPは特定ターゲット・職種に絞り、仕事内容→社員の声→数字・制度→募集要項の順で「応募前の迷い」を減らし、エントリーへ1アクションで誘導する。",
+      "specifics": [
+        "典型構成: FV（誰に向けた募集か＋働く人の写真＋応募CTA）→仕事内容→社員の声/インタビュー→数字・制度（給与・休日・離職率・福利厚生）→募集要項→CTA。「この順序がずれると応募前に離脱されやすい」（shopowner-support）",
+        "社長メッセージ、集合写真、1日の流れなどを差し込む",
+        "CV設計: 主CVはエントリー。低ハードル副CVはカジュアル面談、説明会予約、資料請求",
+        "採用サイトとの違い: 採用LPは特定ターゲット・特定職種に絞り1アクションへ誘導",
+        "トンマナ: 人物写真中心、職場のリアル感。新卒は学生目線、中途は条件・キャリアの具体性（経験則）",
+        "信頼要素: 社員インタビュー・座談会（「自分に合うか」の不安解消）、具体的な数字、職場写真",
+        "規制: 職業安定法（求人の的確表示）"
+      ],
+      "why": "LPの役割は会社をきれいに見せることではなく、応募前の迷い（自分に合うか・条件はどうか）を減らすことにある。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBに盗めるエッセンス: 「誰向けか」をFVで明言して対象を絞ること、利用者（現場担当者）の声で「自社に合うか」の不安を解消すること、カジュアル面談に当たる低ハードルの副CV（相談・短時間デモ）を置くこと。",
+      "caution": "LPを作っただけでは人は来ないため、求人広告・SNS・Indeed等からの流入設計が前提。",
+      "sources": [
+        {"label": "shopowner-support（採用LP構成）", "url": "https://www.shopowner-support.net/hr/recruitment-measures/recruit-site/recruitment-lp-structure/"},
+        {"label": "shopowner-support（新卒採用LP）", "url": "https://www.shopowner-support.net/hr/recruitment-measures/recruit-site/new-graduate-recruitment-lp/"},
+        {"label": "Indeed", "url": "https://jp.indeed.com/hire/c/info/benefits-of-creating-a-recruitment-lp"},
+        {"label": "Indeed", "url": "https://jp.indeed.com/lead/learn-from-5-examples-create-unique-recruitment-content"},
+        {"label": "ステックサン（採用LP）", "url": "https://stock-sun.com/column/lp-recruitment/"},
+        {"label": "バイトル", "url": "https://www.baitoru.com/solution/?p=12159"}
+      ]
+    },
+    {
+      "id": "F-06",
+      "category": "industry",
+      "title": "不動産・住宅の型",
+      "rule": "不動産は資料請求→来場予約の2段階CVを前提に、スペック羅列ではなく生活価値と会社の信用で訴求し、ゴールに合わせて訴求・フォーム・CTA文言・サンクスまで一貫させる。",
+      "specifics": [
+        "分譲マンション物件LP: FV（外観CG・コンセプトコピー）→立地→交通アクセス→周辺環境→間取り・設備→構造・品質→会社・ブランド→資料請求/来場予約。価格は「予定」や資料請求後の開示が多い",
+        "注文住宅/工務店: FV→生活価値（暮らしのイメージ）→施工事例→性能・保証→会社の想い・実績→見学会/相談会→資料請求",
+        "売却査定: FV（査定フォーム直置き）→実績→流れ→FAQ",
+        "CV設計: 主CVは資料請求→来場（モデルルーム/見学会）予約の2段階",
+        "近年の新築マンションでは「会員登録→Webセミナー視聴→アンケート回答→見学予約（空き枠選択）」とLP外でゲート化が進む（ダイヤモンド不動産研究所）",
+        "ゴール（資料請求か見学か）を決め、訴求・フォーム・CTA文言・サンクスページまで一貫させる（shopowner-support）",
+        "トンマナ: LP ARCHIVE集計で住宅・不動産は「信頼・安心」が最多イメージ。高級物件は黒・金・ゴシック/明朝の上質系（経験則）",
+        "信頼要素: 会社の信用・実績（大手か地元実績か）、施工事例、第三者評価。よくある失敗はスペック列挙で終わること",
+        "規制: 宅建業法・不動産の表示に関する公正競争規約（「徒歩◯分」の算出、「最高」等の特定用語制限）"
+      ],
+      "why": "高単価・長い検討期間の商材では一度で成約させず、資料→来場と段階を踏んでリードを育成する方が取りこぼしが少ない。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoBに盗めるエッセンス: 資料請求→商談（来場）の2段階設計、ウェビナー視聴→アンケート→商談予約（空き枠選択）というゲート化、スペック表より「導入後の業務イメージ」で語ること、売却査定型のようにフォームをFVに直置きする型（見積・診断系）。",
+      "caution": "公正競争規約への準拠は業界常識だが本調査では原文未確認。",
+      "sources": [
+        {"label": "ダイヤモンド不動産研究所", "url": "https://diamond-fudosan.jp/articles/-/1112630"},
+        {"label": "shopowner-support（LP）", "url": "https://www.shopowner-support.net/contact/landing-page/"},
+        {"label": "ステックサン（不動産LP）", "url": "https://stock-sun.com/column/lp-real-estate/"},
+        {"label": "biz.ne.jp", "url": "https://www.biz.ne.jp/matome/2007293/"},
+        {"label": "全日本不動産協会", "url": "https://www.zennichi.or.jp/column/fudosan-response-rate/"},
+        {"label": "ココナラ", "url": "https://coconala.com/blogs/3845457/717048"},
+        {"label": "PC Watch（LP ARCHIVE集計）", "url": "https://pc.watch.impress.co.jp/docs/release/atpress/2154964.html"}
+      ]
+    },
+    {
+      "id": "F-07",
+      "category": "industry",
+      "title": "金融・保険の型",
+      "rule": "金融・保険はFVで数値メリット（金利・最短審査時間・特典）を示し、シミュレーションを中間CVに「自分ごと化」させ、運営会社・登録番号・注意事項の明示で信頼を担保する。",
+      "specifics": [
+        "典型構成: FV（メリット＋数値：金利・最短審査時間・キャンペーン特典＋申込CTA）→選ばれる理由→他社比較/プラン→シミュレーション→申込の流れ（必要書類・最短◯分）→FAQ→注意事項（手数料・リスク・登録番号）→CTA",
+        "CV設計: 主CVは口座開設/申込/資料請求。保険は無料相談予約（FP）型も多い。シミュレーターは「自分ごと化」の中間CV",
+        "トンマナ: 信頼・堅実（青・緑）。カードローン等は「最短」「即日」を大きく扱う比較サイト型の強いトーン",
+        "信頼要素: 運営会社・登録番号（貸金業者/金融商品取引業者/保険代理店）、大手グループの後ろ盾、注意事項の明示",
+        "規制: 金商法・保険業法・貸金業法の広告規制。投資性保険（特定保険契約）には金商法の広告規制が準用（保険業法300条の2）",
+        "シミュレーションには「将来の結果を保証しない」等の免責表示（金融庁シミュレータの例）",
+        "大手のAI LPO導入事例が多い（電通デジタル∞AI LPの導入先に金融・保険・不動産・通信）"
+      ],
+      "why": "金額と条件が意思決定の中心なので、数値と自分の場合の試算が早く出るほど申込が進み、登録番号等の公的情報が不安を消す。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBに盗めるエッセンス: ROI・コスト削減額の試算シミュレーターを中間CVにする設計、免責表示の添え方、運営会社情報・認証番号（セキュリティ認証等）を信頼要素として明示すること。比較サイト型の強いトーンはBtoBでは避ける。",
+      "sources": [
+        {"label": "金融庁（特定保険契約パブコメ）", "url": "https://www.fsa.go.jp/news/19/hoken/20070813-1/01.pdf"},
+        {"label": "金融庁（監督資料）", "url": "https://www.fsa.go.jp/news/r6/shouken/20250207/14.pdf"},
+        {"label": "金融庁（つみたてシミュレーター）", "url": "https://www.fsa.go.jp/policy/nisa2/tsumitate-simulator/index.html"},
+        {"label": "Web担当者Forum（∞AI LP）", "url": "https://webtan.impress.co.jp/n/2025/09/17/50069"},
+        {"label": "ダイヤモンド・オンライン", "url": "https://diamond.jp/articles/-/64706"}
+      ]
+    },
+    {
+      "id": "F-08",
+      "category": "industry",
+      "title": "アプリDLの型",
+      "rule": "アプリDL LPは端末モックアップとストアバッジを軸にした短めの構成で、LPとストアページの訴求を一致させる。",
+      "specifics": [
+        "典型構成: FV（端末モックアップ＋一言ベネフィット＋ストアバッジ）→できること3つ（画面キャプチャ）→評価・DL数・メディア掲載→使い方ステップ→FAQ→バッジ再掲",
+        "CVはストア遷移。最終インストール率はストアページ（ASO：スクショ・評価・説明文）に依存するため、LPとストアの訴求一致が重要",
+        "Apple公式ガイドライン: 複数ストアのバッジを並べる場合はApp Storeバッジを先頭に。OS判定で片方のみ出す実装も一般的（経験則）",
+        "LP→ストア→インストールの計測は分断される（MMP等で補完）",
+        "LPを経由せずストア直行の広告も多く、LPの役割は「比較検討層の説得」に限定されがち（経験則）"
+      ],
+      "why": "最終CVの場がLP外（ストア）にあるため、LPは遷移前の期待値をストアと揃えることが最も効く。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "b2c",
+      "btob_note": "BtoBに盗めるエッセンス: 製品UIの画面キャプチャをデバイスモックアップで見せ「できること3つ」に絞る見せ方、LPと遷移先（資料・トライアル画面）の訴求一致。PCメインのBtoBではPCブラウザ画面のモックアップに読み替える。",
+      "sources": [
+        {"label": "Apple マーケティングガイドライン", "url": "https://developer.apple.com/app-store/marketing/guidelines/jp"},
+        {"label": "Apple Tech Talks", "url": "https://developer.apple.com/jp/videos/play/tech-talks/110365/"},
+        {"label": "AppTweak", "url": "https://www.apptweak.com/ja/aso-blog/app-store-conversion-rate"}
+      ]
+    },
+    {
+      "id": "F-09",
+      "category": "industry",
+      "title": "イベント/セミナー集客の型",
+      "rule": "セミナーLPはFVに日時・形式・参加費・申込CTAを揃え、登壇者の肩書・実績で信頼を借り、フォームは最小限にして詳細はアンケートで取る。",
+      "specifics": [
+        "典型構成: FV（タイトル・日時・形式（会場/オンライン）・参加費無料・申込CTA）→こんな方におすすめ→学べること（アジェンダ）→登壇者（肩書・実績）→過去参加者の声→開催概要→申込フォーム",
+        "申込フォームは必要最小限の項目、詳細はアンケートで取得する役割分担（mobinc）",
+        "告知は約4週間前開始、1週間前・前日・1時間前にリマインド（aurant-technologies）",
+        "参加率・商談化までを設計対象にする",
+        "信頼要素: 登壇者の肩書・実績＋過去参加者コメント。共催・登壇者自身の発信は「信頼の借り入れ」",
+        "LPの長さは短〜中、トンマナは主催者ブランド準拠"
+      ],
+      "why": "申込判断は「誰が何を話すか」と「日時が合うか」に集約されるため、それをFVと登壇者情報で即座に示すと申込が進む。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBのウェビナー・展示会集客LPにそのまま使える。PCでは日時・形式・費用・CTAをFV内の1ブロックにまとめ、登壇者を顔写真付きカードで横並びにする。",
+      "sources": [
+        {"label": "mobinc", "url": "https://mobinc.jp/column/?p=1538"},
+        {"label": "aurant-technologies", "url": "https://aurant-technologies.com/blog/webinar-lead-generation-guide/"},
+        {"label": "funnel-ai（ウェビナー集客）", "url": "https://funnel-ai.jp/media/webinar-promotion/"},
+        {"label": "tatap", "url": "https://tatap.jp/knowledge/seminar-webinar-marketing/"}
+      ]
+    },
+    {
+      "id": "F-10",
+      "category": "industry",
+      "title": "店舗来店の型",
+      "rule": "店舗LPは雰囲気写真と初回特典・予約CTAをFVに置き、口コミとアクセス情報で来店を後押しし、LINE登録→クーポン→予約→リピート配信の導線を組む。",
+      "specifics": [
+        "典型構成: FV（店舗の雰囲気写真＋初回クーポン/特典＋予約CTA）→メニュー・料金→こだわり/スタッフ→口コミ→アクセス（Googleマップ埋め込み・駐車場）→予約（Web/LINE/電話タップ）",
+        "CV設計: 主CVは予約・クーポン取得・電話。LINE登録→クーポン→予約→リピート配信が典型的な日本型導線",
+        "事例: 美容室がサイト上で「LINEで予約できる」を明示→友だち追加数が月平均約3倍（LINEヤフー公式事例、自社調べ）。脱毛サロンでLINE登録からの来店率25%超（Lステップ事例）",
+        "実際の流入はLPよりGoogleマップ（MEO）・ホットペッパー等ポータル経由が大きい。MEO順位は関連性・距離・知名度で決まる",
+        "Googleマップで飲食店を検索した人の73%が来店（1社調査、n=1,090）",
+        "トンマナ: 地域性・雰囲気写真。信頼要素は口コミ評価、地図・アクセス"
+      ],
+      "why": "来店型は近さと雰囲気・評判で選ばれるため、写真・口コミ・アクセスを揃え、低ハードルなLINE登録で再接触の機会を作ると効く。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "b2c",
+      "btob_note": "BtoBに盗めるエッセンス: 「何で申し込めるか（LINE/電話/Web）」を明示するだけで反応が変わるという点、獲得後のリピート配信（ナーチャリング）を前提にCVを設計する点。LP単体より外部チャネル（検索・ポータル）の流入設計が先という発想は、BtoBの比較サイト・展示会流入に通じる。",
+      "caution": "数値はLINEヤフー・Lステップ等の自社調べ/ベンダー事例で第三者検証なし。",
+      "sources": [
+        {"label": "LINEヤフー for Business（事例）", "url": "https://www.lycbiz.com/jp/case-study/line-official-account/llacitta/"},
+        {"label": "Lステップ", "url": "https://linestep.jp/?p=32780"},
+        {"label": "assist-all（MEO）", "url": "https://assist-all.co.jp/note/meo-checklist-guide-google-map-ranking/"},
+        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/8970"}
+      ]
+    },
+    {
+      "id": "F-11",
+      "category": "strategy",
+      "title": "LPの長さは不安の量で決める",
+      "rule": "LPの長さは「行動前に解消すべき不安・疑問の量」で決める。高単価・低認知・長い検討期間・複数決裁者ほど長く、低単価・高認知・指名検索・リターゲティング流入ほど短くする。",
+      "specifics": [
+        "単品通販のお試し/定期オファーは超縦長が定石。売れるネット広告社は1,200回以上のA/Bテストから「縦長LPのほうがROASが高い」と主張（縦長版は7つの商品訴求段落、他要素は同一で比較）",
+        "WACULのBtoB LP 30件調査では、縦の長さとCVRの相関係数は約−0.23（弱い負の相関）、「FVで完結する型がむしろ良い」との結論（2019年）",
+        "アプリDL・セミナー・店舗は短〜中が一般的。資料請求型BtoBは「課題→解決→事例→料金→FAQ」で中程度",
+        "Yahoo!広告公式解説: LPは主に顕在層向けで、商品以外の情報や他ページリンクは載せない",
+        "長くするなら途中CTA・目次・フォーム一体型で離脱を抑える"
+      ],
+      "why": "低単価・感情購買は説得の積み上げが効くが、BtoBは比較検討時点で既に情報を持っており、長さより必要情報への到達しやすさが効く。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB・PCでは中程度の長さを基本に、FVで価値・実績・CTAが完結するよう設計し、詳細はセクション見出し・アンカー目次で拾い読みできるようにする。縦長化でCVRが上がる前提は置かない。",
+      "caution": "両データとも調査主体が1社ずつで条件が異なる。長さそのものより構成順序が効く（スワイプLPで順序が悪いとCVR低下）。",
+      "sources": [
+        {"label": "ECのミカタ（売れるネット広告社）", "url": "https://ecnomikata.com/column/36458/"},
+        {"label": "MarkeZine", "url": "https://markezine.jp/article/detail/60433"},
+        {"label": "Web担当者Forum（WACUL調査）", "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"},
+        {"label": "LINEヤフー for Business", "url": "https://www.lycbiz.com/jp/column/ly-ads/marketing/how-to-use-lp-search-ads/"},
+        {"label": "ISSOH", "url": "https://www.issoh.co.jp/md/column/13006"}
+      ]
+    },
+    {
+      "id": "F-12",
+      "category": "structure",
+      "title": "記事LP→本LPの二段構成",
+      "rule": "潜在層（悩みはあるが商品を知らない）は、読み物形式の記事LPで悩みの顕在化と商品必然性の納得を済ませてから本LPへ送る。ただし広告主体の明示（PR表記）は必須。",
+      "specifics": [
+        "化粧水で直接遷移CVR 2.26%→記事LP経由の最終CVR 2.43%（ステックサン事例・自己申告）",
+        "美容ドリンクで1日CV 0.10→0.86件（ステックサン事例・自己申告）",
+        "D2C健食でCPA約90%改善（約1年検証、ステックサン事例・自己申告）",
+        "テキスト中心で納得して買うためLTVが高いとの主張もある（制作会社の主張、検証データなし）",
+        "2023年10月のステマ規制で「広告と気づかれにくい」設計はリスク。PR表記が必須",
+        "2022年改正特商法の最終確認画面要件と合わせ、「記事LPで煽り→定期縛りを目立たせない」旧来型は法的に成立しにくい"
+      ],
+      "why": "広告への心理的抵抗を下げ、悩みの顕在化→商品必然性の納得を前段で済ませられる。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoBではホワイトペーパー・課題解説記事・オウンドメディア記事を前段の「教育コンテンツ」とし、本LP（資料DL/デモ）へ送る構成に読み替える。第三者を装わず、自社発信であることを明示した上で成立する内容にする。",
+      "caution": "数値はいずれも制作会社の自己申告で第三者検証なし。",
+      "sources": [
+        {"label": "ステックサン（記事LP事例）", "url": "https://stock-sun.com/example/ad/article-lp-cvr-improvement-beauty-d2c/"},
+        {"label": "ステックサン（記事LP）", "url": "https://stock-sun.com/column/article_lp/"},
+        {"label": "media-radar", "url": "https://media-radar.jp/detail19654.html"},
+        {"label": "アライドアーキテクツ", "url": "https://www.aainc.co.jp/service/dl-contents/letro/dl_letro_0016.php"}
+      ]
+    },
+    {
+      "id": "F-13",
+      "category": "cta",
+      "title": "LINE誘導LP（日本特有）",
+      "rule": "LPのCVを購入/予約ではなく「LINE友だち追加」に置き、LINE上でセグメント配信・診断・クーポン・予約へつなぐ。登録特典を明示し、クリックと実際の追加を分けて計測する。",
+      "specifics": [
+        "登録特典の明示例: 3,000円分クーポンで友だち2.4倍、予約タップ1.7倍（ベンダー事例・自己申告）",
+        "「LINEで予約できる」の明示で友だち追加 月平均約3倍（自社調べ）",
+        "広告→LP→LINE自動化でCPA約1/3（ベンダー事例・自己申告）",
+        "計測の乖離: 広告側はボタンクリックをCV計上、LINE側は追加完了で計上→クリック率と実際の追加率を分けて見る",
+        "lin.ee遷移でUTM/GCLIDが引き継がれないため、コンバージョンAPI等の連携が必要",
+        "LINE友だち追加広告（CPF）は2026年5月にリニューアル、認証済アカウントが条件",
+        "美容・クリニック・スクール・店舗・高単価講座で特に普及。LP訪問者に対する登録率の業界平均は見つからず"
+      ],
+      "why": "日本のLINE普及率が高く、フォーム入力より心理的ハードルが低く、獲得後に何度も接触（ナーチャリング）できる。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "b2c",
+      "btob_note": "BtoB SaaSでは主流ではない（メール・資料DLが主）。盗めるエッセンスは「低ハードルな登録を入口にして後工程で育成する」設計と、登録特典の明示、広告側CVと実際の完了CVを分けて計測する姿勢で、BtoBではメルマガ登録・資料DLに読み替える。",
+      "caution": "LINE単体では予約管理を完結しにくい。登録数だけでなく開封率・CVR・売上寄与まで見る。",
+      "sources": [
+        {"label": "Lステップ（LINE×Google広告）", "url": "https://linestep.jp/2025/09/30/line-google-ad/"},
+        {"label": "L Message（友だち追加広告）", "url": "https://lme.jp/media/line/friend-ads/"},
+        {"label": "ligla", "url": "https://ligla.jp/blog/ad/friendads/"},
+        {"label": "LINEヤフー for Business（友だち追加）", "url": "https://www.lycbiz.com/jp/service/line-ads/lp/gain-friends"},
+        {"label": "Lステップ（美容クリニック事例）", "url": "https://linestep.jp/2026/05/13/lstep-case-beauty-clinic-2/"},
+        {"label": "LINEヤフー for Business（事例）", "url": "https://www.lycbiz.com/jp/case-study/line-official-account/llacitta/"}
+      ]
+    },
+    {
+      "id": "F-14",
+      "category": "measure",
+      "title": "AI活用でLPOを高速化",
+      "rule": "LP分析→改善案→デザイン/コード生成→多パターン自動配信をAIで回し、テスト回数（検証速度）を増やす。規制業種ではリーガルチェックを人が担う。",
+      "specifics": [
+        "電通デジタル×DLPO「∞AI LP」: テスト導入LPでCVR 141%改善・制作工数50時間削減（2025年3月）",
+        "∞AI LP: GPT-5搭載で改善案作成10分、金融・不動産・通信・保険でCVR 108〜163%改善（2025年9月）",
+        "オプト×LeanGo「shioume AI」: 従来A/Bの5倍（10パターン）以上を同時テストし勝ちパターンへ自動配分",
+        "中小はChatGPT＋Canva等で構成・コピー作成",
+        "生成画像は著作権・肖像権リスクから人が仕上げる運用",
+        "AI検索（LLMO）向けに料金・リスク・医師等の構造化情報を揃える動きも（美容医療）"
+      ],
+      "why": "テスト回数を増やせ、バンディット型配分で負けパターンへの配信による機会損失を減らせる。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoBは流入数が少なくA/Bが回りにくいため、AIは改善案・コピー・パターン生成の高速化に主に使い、評価はCVRだけでなく商談化率で行う。AI検索向けに料金目安・機能・導入条件を構造化して載せる考え方はBtoBにも有効。",
+      "caution": "数値は提供企業の発表値で第三者検証なし。薬機法・医療広告等の規制業種ではAI生成表現のリーガルチェックが必須。",
+      "sources": [
+        {"label": "Web担当者Forum（∞AI LP 2025年3月）", "url": "https://webtan.impress.co.jp/n/2025/03/14/48827"},
+        {"label": "Web担当者Forum（∞AI LP 2025年9月）", "url": "https://webtan.impress.co.jp/n/2025/09/17/50069"},
+        {"label": "Web担当者Forum（shioume AI）", "url": "https://webtan.impress.co.jp/n/2025/09/19/50088"},
+        {"label": "sungrove", "url": "https://www.sungrove.co.jp/lp-ai-sakusei/"}
+      ]
+    },
+    {
+      "id": "F-15",
+      "category": "layout",
+      "title": "スワイプ型LP・動画LP",
+      "rule": "ショート動画広告から流入するユーザーには、同じ縦型・スワイプUIで続きを見せて文脈の断絶を減らす。ただし高単価・情報量の多い商材には不向き。",
+      "specifics": [
+        "スワイプ型で構成順を見直しCVR 1.3倍（下着メーカー）、2.5倍以上（大手化粧品）（ネットショップ担当者フォーラム、ベンダー寄稿）",
+        "画面単位で到達率・離脱率・CTAクリック率を取得でき改善箇所を特定しやすい",
+        "インフルエンサー動画クリエイティブは静止画よりROAS 30%以上改善（ステックサン）",
+        "国内TikTok MAU 4,200万人超・広告主48万社超（TikTok発表）",
+        "シナリオ順序が悪いとスワイプ型はむしろCVR低下",
+        "制作会社自身も「通常LP・記事LP・スワイプ型を商材特性・価格帯・必要情報量で使い分ける」と明言"
+      ],
+      "why": "1画面1メッセージで認知負荷が低く、広告と体験が連続し、ステップごとの離脱計測が可能。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "avoid",
+      "btob_note": "PCメイン・情報量の多いBtoBでは採用しない。盗めるのは「1画面（1セクション）1メッセージ」の設計と、セクション単位で到達率・離脱率を計測して改善箇所を特定する考え方。",
+      "caution": "数値はベンダー事例で、ベンダー自身が順序次第で縦スクロールより下がると述べている。",
+      "sources": [
+        {"label": "ネットショップ担当者フォーラム（スワイプ型LP）", "url": "https://netshop.impress.co.jp/node/14474"},
+        {"label": "ネットショップ担当者フォーラム（スワイプ型LP）", "url": "https://netshop.impress.co.jp/node/14585"},
+        {"label": "Web担当者Forum（スワイプ型動画LP）", "url": "https://webtan.impress.co.jp/r/prtimes/items/000000011.000157192"},
+        {"label": "TikTok for Business Next 2026", "url": "https://ads.tiktok.com/business/ja/next-trends-report"},
+        {"label": "digital-gorilla", "url": "https://digital-gorilla.co.jp/gorilla-swipe/"}
+      ]
+    },
+    {
+      "id": "F-16",
+      "category": "psychology",
+      "title": "診断・シミュレーションで自分ごと化",
+      "rule": "診断コンテンツやシミュレーター（料金・ローン・積立）で訪問者に入力させて自分ごと化し、結果画面からCV/登録へつなぐ。",
+      "specifics": [
+        "定量データは今回見つからず",
+        "美容クリニックのLINE活用で診断コンテンツが標準機能として挙げられる",
+        "金融ではシミュレーション＋免責表示が定番",
+        "入力項目が多すぎると離脱",
+        "結果表示前に個人情報入力を強制する設計は不信を招く（経験則）"
+      ],
+      "why": "能動的な入力がコミットメントを生み、結果がパーソナライズされた提案になる。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBではROI・コスト削減試算、料金見積シミュレーター、課題診断に読み替え、資料DLや商談予約の手前の中間CVとして置く。結果は個人情報入力前に見せる。",
+      "caution": "効果の数値根拠は未確認。",
+      "sources": [
+        {"label": "L Message", "url": "https://lme.jp/media/line/beauty-clinic/"},
+        {"label": "金融庁（つみたてシミュレーター）", "url": "https://www.fsa.go.jp/policy/nisa2/tsumitate-simulator/index.html"}
+      ]
+    },
+    {
+      "id": "F-17",
+      "category": "law",
+      "title": "規制強化による誠実設計",
+      "rule": "特商法改正・ステマ規制・No.1表記への措置命令・医療広告事例解説書改版と規制が連続して強化されており、煽り型より「条件を明示しても売れる」設計を勝ちパターンとする。",
+      "specifics": [
+        "特商法改正（2022年6月施行）: 最終確認画面に分量・価格・支払時期・引渡時期・申込期間・解約条件等の明示が義務化、誤認表示による申込は取消可能（国民生活センター）",
+        "ステマ規制（2023年10月施行）: 第三者を装った記事型広告・口コミは「広告である旨」の表示が必要",
+        "No.1表記: ランキング1位・累計販売数・リピート率を並べたLPが景表法の措置命令対象になった事例あり。No.1は調査根拠と出典を併記",
+        "医療広告: 事例解説書第6版（2026年3月）でB/A・体験談の取扱い制限",
+        "薬機法: 効能効果の表現制限。制作会社側で「薬機法対応」を売りにするサービスが多数＝実務上の必須対応"
+      ],
+      "why": "違反時の措置命令・取消リスクを回避できるうえ、解約・クレーム減でLTVが安定する。",
+      "evidence": "law",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoB SaaSでは規制は相対的に軽いが、景表法（比較・No.1）は適用される。「No.1」「◯社導入」等は調査根拠・時点・出典を併記し、条件を明示しても選ばれる誠実な設計を基本姿勢とする。",
+      "caution": "規制はBtoCの健食・化粧品・医療・金融で特に重い。",
+      "sources": [
+        {"label": "国民生活センター", "url": "https://www.kokusen.go.jp/news/data/n-20220609_1.html"},
+        {"label": "ネットショップ担当者フォーラム（ステマ規制）", "url": "https://netshop.impress.co.jp/node/11429"},
+        {"label": "コマースピック", "url": "https://www.commercepick.com/?p=96722"},
+        {"label": "厚生労働省 事例解説書（第6版）", "url": "https://www.mhlw.go.jp/content/001683116.pdf"}
+      ]
+    },
+    {
+      "id": "F-18",
+      "category": "cta",
+      "title": "主CV1つ＋低ハードル副CV",
+      "rule": "CVポイントは「主CV1つ＋検討段階に応じた低ハードル副CV」で設計する。主CVのハードルが高い業種（BtoB・不動産・高単価スクール・医療）ほど副CVが重要。",
+      "specifics": [
+        "BtoBは資料DL/デモ/相談の複数出口",
+        "不動産は資料請求→来場の2段階",
+        "スクールは体験/説明会＋LINE",
+        "D2Cは購入＋LINE（クーポン）",
+        "LPは「1ページ1目的」が原則なので、副CVは視覚的に主CVより弱くする",
+        "評価はCVRだけでなく商談化率・来店率・入会率など後工程まで"
+      ],
+      "why": "「今は買わない人」を取りこぼさずリスト化し、後工程で育成できる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoB・PCでは主CTA（例: デモ/相談）をプライマリボタン、副CTA（資料DL）をセカンダリボタンとして並置し、ヘッダー固定CTAにも同じ階層を適用する。",
+      "sources": [
+        {"label": "ISSOH", "url": "https://www.issoh.co.jp/column/details/16288/"},
+        {"label": "start-link", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/btob-lp-optimization-guide"},
+        {"label": "ダイヤモンド不動産研究所", "url": "https://diamond-fudosan.jp/articles/-/1112630"},
+        {"label": "Lステップ（オンラインスクール事例）", "url": "https://linestep.jp/2025/06/30/lstep-case-online-school/"}
+      ]
+    },
+    {
+      "id": "F-19",
+      "category": "form",
+      "title": "フォーム項目は商談化率で決める",
+      "rule": "BtoBのフォーム項目削減はCVRを上げるが商談化率を下げうるため、項目数はCVRではなく商談化率で評価して決める。",
+      "specifics": [
+        "フォーム項目の削減はCVRを上げるが商談化率を下げうる（issoh）",
+        "一般的なLPOの「項目は少ないほど良い」と衝突する",
+        "セミナー申込では必要最小限の項目にして詳細はアンケートで取得する役割分担（mobinc）"
+      ],
+      "why": "項目を減らすと入力の摩擦は下がるが、リードの質を判定する情報が失われる。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBではCVRと商談化率の両方をKPIにし、必須項目を絞る一方で、商談判定に必要な情報はサンクスページのアンケートや後続ステップで取得する。",
+      "sources": [
+        {"label": "ISSOH", "url": "https://www.issoh.co.jp/column/details/16288/"},
+        {"label": "mobinc", "url": "https://mobinc.jp/column/?p=1538"}
+      ]
+    },
+    {
+      "id": "F-20",
+      "category": "trust",
+      "title": "ロゴ帯は事例とセットで",
+      "rule": "導入企業ロゴは単体では「導入の事実」止まりなので、導入事例・口コミ・受賞・定量効果と組み合わせて信頼要素にする。",
+      "specifics": [
+        "導入企業ロゴ（社会的証明）＋導入事例・口コミ・受賞の組み合わせ（funnel-ai）",
+        "定量効果（工数◯%削減）、セキュリティ認証、サポート体制を併記",
+        "FVに導入社数・ロゴ帯、本文に導入事例（2〜3社）を置く（onamae.com）"
+      ],
+      "why": "ロゴは「誰が使っているか」は示すが「どう効いたか」は示さないため、事例と数値で補う必要がある。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PCではFVの下にロゴ帯を横一列で置き、その直後または事例セクションで同じ企業の課題→成果（数値）を示すカードにつなげる。",
+      "sources": [
+        {"label": "funnel-ai", "url": "https://funnel-ai.jp/media/lp-cvr/"},
+        {"label": "お名前.com", "url": "https://www.onamae.com/business/article/335567/"}
+      ]
+    },
+    {
+      "id": "F-21",
+      "category": "trust",
+      "title": "決裁者向け情報も同一ページに",
+      "rule": "BtoBのLPや資料は読み手から上長へ転送される前提で、決裁者が金額と効果を判断できる情報も同じページに置く。",
+      "specifics": [
+        "読み手と決裁者の分離: LPのURLや資料は上長に転送される前提（issoh）",
+        "決裁者が金額と効果を判断できる情報（料金または目安、定量効果）を同一ページに置く（issoh）"
+      ],
+      "why": "BtoBは読み手と決裁者が別人であることが多く、転送先で判断材料が欠けると検討が止まる。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PCで転送・共有される想定で、料金目安・ROI・セキュリティ・導入実績をまとめた「決裁者向けサマリー」ブロックを設ける。",
+      "caution": "料金そのものの掲載はエンタープライズ向けかSMB向けかで判断が分かれる（論争点）。",
+      "sources": [
+        {"label": "ISSOH", "url": "https://www.issoh.co.jp/column/details/16288/"}
+      ]
+    },
+    {
+      "id": "F-22",
+      "category": "color",
+      "title": "業種別トンマナ傾向",
+      "rule": "トンマナは業種の期待イメージに合わせる。LP全体の最多は「シンプル」、住宅・不動産は「信頼・安心」、美容は「キレイ」、BtoB SaaSは信頼・誠実の青/ネイビー系。",
+      "specifics": [
+        "LP ARCHIVE掲載46,670件の業種別集計（Ryuki Design、2026年11月）: 住宅・不動産=「信頼・安心」、美容・スキンケア=「キレイ」、スポーツ=「かっこいい」が最多、全体最多は「シンプル」",
+        "BtoB SaaS: 信頼・誠実、青/ネイビー系、シンプル（経験則）",
+        "美容医療: 清潔感・高級感（白・ベージュ・ゴールド）",
+        "金融・保険: 信頼・堅実（青・緑）",
+        "高級物件: 黒・金・ゴシック/明朝の上質系（経験則）",
+        "スクール: 親しみ・前向き、子ども向けは明るい色（経験則）"
+      ],
+      "why": "業種ごとに訪問者が期待するイメージがあり、それに沿うと違和感なく信頼を得やすい。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB・PCではシンプル＋信頼系（青/ネイビー基調）を出発点にし、高単価・エンタープライズ向けは上質系の要素（落ち着いた配色・余白）を足す判断材料にする。",
+      "caution": "掲載は運営スタッフ選定でLP全体の母集団ではない。",
+      "sources": [
+        {"label": "PC Watch（LP ARCHIVE 46,670件集計）", "url": "https://pc.watch.impress.co.jp/docs/release/atpress/2154964.html"}
+      ]
+    },
+    {
+      "id": "F-23",
+      "category": "measure",
+      "title": "業種別数値は自己申告と心得る",
+      "rule": "業種別LPのCVR改善率・CPA削減・友だち追加倍率などの数値の大半はツール提供会社・制作会社の自己申告であり、目安として扱い自社で検証する。",
+      "specifics": [
+        "第三者検証済みのデータは厚労省・国民生活センターなどの規制情報以外ほぼなかった",
+        "BtoB SaaSのCVR目安（デモ/トライアル0.5〜1.5%、問い合わせ/見積0.5〜1.0%）も算出条件不明の参考値（start-link）",
+        "主要国内メディアの本文は取得できず、記述は検索結果の要約・抜粋に基づく"
+      ],
+      "why": "ベンダー発表値は成功事例が選ばれやすく、条件も開示されないため、そのまま自社の目標値にすると判断を誤る。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBでは外部の改善率を根拠に施策を決めず、自社のCVR・商談化率をベースラインにしてテストする。",
+      "sources": [
+        {"label": "start-link（CVR改善）", "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/cvr-improvement-btob-15"}
+      ]
+    }
+  ],
+  "debates": [
+    {
+      "topic": "縦長LP vs 短いLP",
+      "positions": [
+        "縦長がROASが高い（売れるネット広告社、D2C、1,200回以上のA/Bテスト）",
+        "長さとCVRは弱い負の相関（約−0.23）、FV完結型が良い（WACUL、BtoB LP 30件、2019年）"
+      ],
+      "takeaway": "業種・オファー・母数が異なり両立しうる。BtoB・PCでは中程度の長さでFV完結を目指し、長さは検討プロセスで決める。"
+    },
+    {
+      "topic": "記事LPの有効性 vs ステマ規制",
+      "positions": [
+        "記事LPは「広告と気づかれにくい」のが利点（制作会社）",
+        "2023年10月以降は広告主体明示が義務、「記事型広告はオワコンか」との論調（ネットショップ担当者フォーラム）"
+      ],
+      "takeaway": "PR表記をしても成立する教育コンテンツへ変質中。BtoBでは自社名義のホワイトペーパー・解説記事として前段に置く。"
+    },
+    {
+      "topic": "BtoB SaaSの料金掲載",
+      "positions": [
+        "決裁者が金額を判断できる情報を置け（issoh）／セルフサーブなら料金明示＋トライアル",
+        "SaaSの80%は料金非公開（海外、2018年）"
+      ],
+      "takeaway": "エンタープライズ向けは非公開＋資料/商談、SMB向けは公開が実務的な落とし所（元ファイルでも推論扱い）。非公開でも料金目安や決まり方は示す。"
+    },
+    {
+      "topic": "フォーム項目の削減",
+      "positions": [
+        "項目削減でCVRは上がるが商談化率（リードの質）は下がる（issoh）",
+        "一般的なLPOの「項目は少ないほど良い」"
+      ],
+      "takeaway": "BtoBでは商談化率で評価し、必須項目は絞りつつ判定情報はアンケート等の後工程で取る。"
+    },
+    {
+      "topic": "スワイプ型LPの優位性",
+      "positions": [
+        "CVR 1.3〜2.5倍の事例（ネットショップ担当者フォーラム、ベンダー寄稿）",
+        "シナリオ順序が悪いと縦スクロールより下がる（ベンダー自身）"
+      ],
+      "takeaway": "万能ではなく、PCメイン・高情報量のBtoBでは採用しない。1セクション1メッセージの考え方だけ取り入れる。"
+    },
+    {
+      "topic": "LINE誘導のCV計測",
+      "positions": [
+        "広告管理画面のCVはボタンクリックで計上",
+        "LINE側は友だち追加完了で計上し、実数は乖離する"
+      ],
+      "takeaway": "LINE誘導LPのCVRはどちらで測るかで大きく変わる。BtoBでも広告側CVと実際の完了・商談化を分けて計測する。"
+    },
+    {
+      "topic": "美容医療の症例写真",
+      "positions": [
+        "マーケ実務では症例写真が最強の信頼要素",
+        "医療広告ガイドラインではB/A写真・体験談が省令上の制限対象（厚労省事例解説書第6版）"
+      ],
+      "takeaway": "限定解除下での掲載可否は原典確認が必要。BtoBでは事例・効果の表示も根拠と条件を明示する誠実設計を基本にする。"
+    },
+    {
+      "topic": "数値の信頼性全般",
+      "positions": [
+        "CVR改善率・CPA削減・友だち追加倍率などの事例数値（ツール提供会社・制作会社の自己申告）",
+        "第三者検証済みデータは規制情報（厚労省・国民生活センター）以外ほぼない"
+      ],
+      "takeaway": "業種別の数値は目安に留め、自社ベースラインでのテストで判断する。"
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+<title>BtoB LP設計ルールブック</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="国内LPのセオリーを7観点で調査し、BtoB・PCメインのLP設計ルールとして整理したリファレンス">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: 仕様書型。左に固定目次、右に本文1000px。上から「原則 → 構成 → 基準値 → CV設計 → 転用 → 全ルール → 論点 → 俗説 → 調査方法」 */
+:root {
+  --paper: #f5f6f8;
+  --sheet: #ffffff;
+  --ink: #15203a;
+  --muted: #5b6577;
+  --line: #d8dde6;
+  --accent: #1d4fd8;
+  --accent-ink: #ffffff;
+  --tint: #e9eefb;
+  --ev-data: #157a55;
+  --ev-law: #6a44c2;
+  --ev-consensus: #2563c9;
+  --ev-heuristic: #a76a12;
+  --ev-myth: #8b909a;
+  --fit-avoid: #c23b2a;
+  --role-staff: #e6f1ec;
+  --role-staff-ink: #145c41;
+  --role-boss: #efe9fa;
+  --role-boss-ink: #4d2f9a;
+  --font-display: "Zen Kaku Gothic New", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+  --font-body: "BIZ UDPGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f1420; --sheet: #161c2b; --ink: #e6eaf2; --muted: #9aa4b6; --line: #2b3446;
+    --accent: #7fa2ff; --accent-ink: #0d1424; --tint: #1c2640;
+    --ev-data: #4cc597; --ev-law: #b294ff; --ev-consensus: #78a6ff; --ev-heuristic: #e2a64a; --ev-myth: #8f96a3;
+    --fit-avoid: #ff7b68;
+    --role-staff: #173327; --role-staff-ink: #8fe0bc; --role-boss: #2a2145; --role-boss-ink: #cbb6ff;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f1420; --sheet: #161c2b; --ink: #e6eaf2; --muted: #9aa4b6; --line: #2b3446;
+  --accent: #7fa2ff; --accent-ink: #0d1424; --tint: #1c2640;
+  --ev-data: #4cc597; --ev-law: #b294ff; --ev-consensus: #78a6ff; --ev-heuristic: #e2a64a; --ev-myth: #8f96a3;
+  --fit-avoid: #ff7b68;
+  --role-staff: #173327; --role-staff-ink: #8fe0bc; --role-boss: #2a2145; --role-boss-ink: #cbb6ff;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.35; text-wrap: balance; font-feature-settings: "palt"; margin: 0; }
+.num, .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.label {
+  display: block; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: var(--muted);
+  margin: 14px 0 2px;
+}
+
+.shell {
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px;
+  max-width: 1320px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 96px;
+}
+.toc {
+  position: sticky; top: env(safe-area-inset-top, 0px); align-self: start;
+  padding-block: 32px; max-height: 100vh; overflow-y: auto;
+}
+.toc .brand { font-family: var(--font-display); font-weight: 900; font-size: 15px; line-height: 1.4; margin-bottom: 20px; display: block; color: var(--ink); text-decoration: none; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; counter-reset: toc; }
+.toc ol a {
+  display: flex; gap: 10px; padding: 6px 10px; border-radius: 6px; color: var(--muted);
+  text-decoration: none; font-size: 14px; line-height: 1.5;
+}
+.toc ol a::before { counter-increment: toc; content: counter(toc, decimal-leading-zero); font-family: var(--font-mono); font-size: 12px; padding-top: 1px; color: var(--line); }
+.toc ol a:hover { background: var(--tint); color: var(--ink); }
+main { min-width: 0; max-width: 1000px; }
+
+/* hero */
+.hero { padding-block: 56px 40px; border-bottom: 1px solid var(--line); }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
+.hero h1 { font-size: clamp(30px, 4.2vw, 46px); font-weight: 900; margin: 12px 0 16px; letter-spacing: -.01em; }
+.hero p.lead { max-width: 40em; color: var(--muted); margin: 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 28px; }
+.stat b { display: block; font-family: var(--font-mono); font-size: 30px; font-weight: 500; line-height: 1.1; }
+.stat span { font-size: 13px; color: var(--muted); }
+.evbar { margin-top: 28px; }
+#ev-bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; gap: 2px; }
+#ev-bar .seg { flex-basis: 0; }
+#ev-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; padding: 0; margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+#ev-legend li { display: flex; align-items: center; gap: 6px; }
+#ev-legend b { color: var(--ink); font-weight: 500; }
+.dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.seg.ev-data, .dot.ev-data { background: var(--ev-data); }
+.seg.ev-law, .dot.ev-law { background: var(--ev-law); }
+.seg.ev-consensus, .dot.ev-consensus { background: var(--ev-consensus); }
+.seg.ev-heuristic, .dot.ev-heuristic { background: var(--ev-heuristic); }
+.seg.ev-myth, .dot.ev-myth { background: var(--ev-myth); }
+
+section.block { padding-block: 64px 8px; }
+section.block > h2 { font-size: clamp(24px, 2.6vw, 30px); font-weight: 700; }
+section.block > .intro { color: var(--muted); max-width: 42em; margin: 10px 0 28px; }
+.ref { font-family: var(--font-mono); font-size: 12px; white-space: nowrap; }
+.ref a { text-decoration: none; padding: 1px 5px; border-radius: 4px; background: var(--tint); }
+
+/* principles */
+.principles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; counter-reset: p; }
+.principles li { background: var(--sheet); padding: 22px 24px 20px; counter-increment: p; display: grid; gap: 6px; align-content: start; }
+.principles li::before { content: counter(p, decimal-leading-zero); font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+.principles h3 { font-size: 18px; font-weight: 700; }
+.principles p { margin: 0; font-size: 15px; line-height: 1.75; color: var(--muted); }
+
+/* wireframe */
+.wf { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; align-items: start; }
+.mock {
+  position: sticky; top: 24px; background: var(--sheet); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px; display: grid; gap: 4px;
+}
+.mock .bar { border-radius: 3px; font-family: var(--font-mono); font-size: 10px; color: var(--muted); display: flex; align-items: center; justify-content: space-between; padding: 0 6px; background: var(--tint); line-height: 1; }
+.mock .bar.fv { display: grid; grid-template-columns: 1fr 1.3fr; gap: 4px; padding: 4px; background: transparent; border: 1px dashed var(--line); }
+.mock .bar.fv i { background: var(--tint); border-radius: 2px; }
+.mock .bar.fv i:first-child { background: linear-gradient(var(--tint) 0 60%, transparent 60% 70%, var(--accent) 70% 82%, transparent 82%); }
+.mock .bar.cta { background: var(--accent); color: var(--accent-ink); }
+.mock .bar.staff { background: var(--role-staff); color: var(--role-staff-ink); }
+.mock .bar.boss { background: var(--role-boss); color: var(--role-boss-ink); }
+.mock .cap { font-size: 11px; color: var(--muted); text-align: center; margin-top: 6px; line-height: 1.5; }
+.sections { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: s; border-top: 1px solid var(--line); }
+.sections li { display: grid; grid-template-columns: 36px minmax(0, 1fr) 88px; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); counter-increment: s; }
+.sections li::before { content: counter(s); font-family: var(--font-mono); font-size: 20px; color: var(--accent); line-height: 1.3; }
+.sections h4 { font-size: 16px; font-weight: 700; }
+.sections p { margin: 2px 0 0; font-size: 14px; line-height: 1.7; color: var(--muted); }
+.role { justify-self: end; align-self: start; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.role.staff { background: var(--role-staff); color: var(--role-staff-ink); }
+.role.boss { background: var(--role-boss); color: var(--role-boss-ink); }
+.role.both { background: var(--tint); color: var(--accent); }
+
+/* tables */
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--sheet); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.65; }
+th, td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+thead th { font-size: 12px; letter-spacing: .06em; color: var(--muted); font-weight: 700; background: var(--paper); position: sticky; top: 0; }
+tbody th { font-weight: 700; white-space: nowrap; }
+td .val { font-family: var(--font-mono); font-size: 14px; color: var(--ink); }
+td.ev { white-space: nowrap; }
+.tok-group td { background: var(--paper); font-family: var(--font-display); font-weight: 700; font-size: 13px; color: var(--muted); padding-block: 8px; }
+
+/* chips */
+.chip { display: inline-flex; align-items: center; font-size: 12px; font-weight: 700; line-height: 1; padding: 5px 8px; border-radius: 5px; white-space: nowrap; }
+.chip.ev { background: transparent; border: 1px solid currentColor; }
+.ev-data { color: var(--ev-data); }
+.ev-law { color: var(--ev-law); }
+.ev-consensus { color: var(--ev-consensus); }
+.ev-heuristic { color: var(--ev-heuristic); }
+.ev-myth { color: var(--ev-myth); }
+.chip.fit-core { background: var(--ink); color: var(--sheet); }
+.chip.fit-adapt { background: var(--tint); color: var(--accent); }
+.chip.fit-b2c { background: var(--paper); color: var(--muted); border: 1px solid var(--line); }
+.chip.fit-avoid { background: transparent; color: var(--fit-avoid); border: 1px solid var(--fit-avoid); }
+.chip.verify { background: transparent; color: var(--muted); border: 1px dashed var(--muted); font-weight: 400; }
+
+/* essence + transfer */
+.essence { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-bottom: 28px; }
+.essence div { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; min-width: 0; }
+.essence h4 { font-size: 15px; }
+.essence .from { font-size: 12px; color: var(--muted); margin: 2px 0 6px; }
+.essence p { margin: 0; font-size: 14px; line-height: 1.7; }
+.verdict { font-weight: 700; white-space: nowrap; }
+.verdict.core { color: var(--ev-data); }
+.verdict.adapt { color: var(--accent); }
+.verdict.avoid { color: var(--fit-avoid); }
+
+/* filters */
+.filters {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: var(--paper); padding: 14px 0; border-bottom: 1px solid var(--line);
+  display: grid; gap: 10px;
+}
+.frow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.frow .fl { font-size: 12px; color: var(--muted); font-weight: 700; min-width: 64px; }
+input[type="search"], select {
+  font: inherit; font-size: 14px; color: var(--ink); background: var(--sheet);
+  border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; min-width: 0;
+}
+input[type="search"] { flex: 1 1 260px; }
+.toggle {
+  font: inherit; font-size: 13px; padding: 5px 10px; border-radius: 999px; cursor: pointer;
+  background: var(--sheet); border: 1px solid var(--line); color: var(--muted);
+}
+.toggle[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--sheet); }
+.btn {
+  font: inherit; font-size: 13px; padding: 7px 12px; border-radius: 8px; cursor: pointer;
+  background: transparent; border: 1px solid var(--line); color: var(--ink);
+}
+.btn:hover, .toggle:hover { border-color: var(--accent); }
+.check { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; color: var(--muted); }
+#rule-count { font-family: var(--font-mono); font-size: 13px; color: var(--muted); margin-left: auto; }
+
+.rule-group { padding-top: 32px; }
+.group-title { font-size: 18px; display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+.group-n { font-family: var(--font-mono); font-size: 13px; color: var(--muted); font-weight: 400; }
+.rule-grid { display: grid; gap: 8px; }
+.rule { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; scroll-margin-top: 230px; }
+.rule[data-fit="b2c"] { background: transparent; }
+.rule summary { list-style: none; cursor: pointer; padding: 16px 20px; display: grid; gap: 6px; }
+.rule summary::-webkit-details-marker { display: none; }
+.rule summary:hover .rule-title { color: var(--accent); }
+.rule-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.rule-id { margin-left: auto; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.rule-title { font-size: 16px; font-weight: 700; }
+.rule-lead { margin: 0; font-size: 14px; line-height: 1.75; color: var(--muted); }
+.rule[open] .rule-lead { color: var(--ink); }
+.rule-body { padding: 0 20px 18px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.75; }
+.rule-body p { margin: 0; }
+.btob-note { margin-top: 14px; background: var(--tint); border-radius: 8px; padding: 10px 14px; }
+.btob-note .label { margin-top: 0; color: var(--accent); }
+.specifics, .sources { margin: 0; padding-left: 1.2em; }
+.specifics li { margin: 2px 0; }
+.sources { font-size: 13px; }
+.sources a { word-break: break-all; }
+.caution { color: var(--muted); }
+.from { margin-top: 14px !important; font-size: 12px; color: var(--muted); }
+.empty { color: var(--muted); padding: 32px 0; }
+
+/* debates + myths */
+.keydebates { display: grid; gap: 10px; margin-bottom: 28px; }
+.kd { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 0; background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.kd > div { padding: 16px 20px; min-width: 0; }
+.kd h4 { font-size: 16px; margin-bottom: 4px; }
+.kd .sides { font-size: 14px; color: var(--muted); line-height: 1.7; margin: 0; }
+.kd .call { background: var(--tint); font-size: 14px; line-height: 1.75; }
+.kd .call .label { margin-top: 0; color: var(--accent); }
+.debate { border-bottom: 1px solid var(--line); }
+.debate summary { cursor: pointer; padding: 10px 0; font-size: 14px; display: flex; gap: 10px; }
+.debate summary .trk { font-family: var(--font-mono); font-size: 12px; color: var(--muted); padding-top: 2px; }
+.positions { margin: 0 0 8px; padding-left: 1.2em; font-size: 14px; color: var(--muted); }
+.takeaway { margin: 0 0 14px; font-size: 14px; }
+.takeaway .label { display: inline; margin-right: 8px; color: var(--accent); }
+#myth-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+#myth-list li { background: var(--sheet); border: 1px solid var(--line); border-left: 3px solid var(--ev-myth); border-radius: 0 8px 8px 0; padding: 12px 16px; font-size: 14px; line-height: 1.7; }
+#myth-list a { font-weight: 700; }
+#myth-list span { color: var(--muted); }
+
+.method { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; font-size: 14px; line-height: 1.8; }
+.method p { margin: 0 0 10px; }
+.method ul { margin: 0; padding-left: 1.2em; }
+.note { font-size: 13px; color: var(--muted); }
+
+@media (max-width: 1080px) {
+  .shell { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .toc { position: static; max-height: none; padding-block: 16px 0; overflow: visible; }
+  .toc .brand { margin-bottom: 8px; }
+  .toc ol { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; }
+  .toc ol a { white-space: nowrap; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+  .toc ol a::before { display: none; }
+}
+@media (max-width: 760px) {
+  .principles, .method { grid-template-columns: minmax(0, 1fr); }
+  .wf { grid-template-columns: minmax(0, 1fr); }
+  .mock { display: none; }
+  .sections li { grid-template-columns: 28px minmax(0, 1fr); }
+  .sections .role { grid-column: 2; justify-self: start; }
+  .kd { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-block: 32px 28px; }
+  section.block { padding-block: 48px 8px; }
+  .filters { position: static; }
+  .rule { scroll-margin-top: 16px; }
+}
+</style>
+
+<div class="shell">
+<nav class="toc" aria-label="目次">
+  <a class="brand" href="#top">BtoB LP<br>設計ルールブック</a>
+  <ol>
+    <li><a href="#principles">10の原則</a></li>
+    <li><a href="#structure">標準構成</a></li>
+    <li><a href="#tokens">PCデザイン基準値</a></li>
+    <li><a href="#cv">CVとフォーム設計</a></li>
+    <li><a href="#transfer">BtoCから持ち込むもの</a></li>
+    <li><a href="#rules">全ルール一覧</a></li>
+    <li><a href="#debates">割れている論点</a></li>
+    <li><a href="#myths">使ってはいけない俗説</a></li>
+    <li><a href="#method">調査方法と限界</a></li>
+  </ol>
+</nav>
+
+<main id="top">
+<header class="hero">
+  <div class="eyebrow">BtoB · PC-first · 国内LPセオリー調査 2026.12</div>
+  <h1>BtoB LP設計ルールブック</h1>
+  <p class="lead">国内LPのセオリーを7つの観点（構成、FV・CTA、ビジュアル、信頼・法規制、EFO・計測、業種別、BtoB・PC）で並行調査し、企業向け・PCメインのLPで使える設計ルールに整理しました。BtoCのLPで磨かれた手法も、BtoBでの使い方に読み替えて収録しています。各ルールには根拠の強さを付けています。</p>
+  <div class="stats">
+    <div class="stat"><b id="stat-total">166</b><span>設計ルール</span></div>
+    <div class="stat"><b id="stat-core">107</b><span>BtoBの核になるルール</span></div>
+    <div class="stat"><b id="stat-sources">515</b><span>参照した出典URL</span></div>
+    <div class="stat"><b id="stat-verify">81</b><span>要原典確認の数値を含むルール</span></div>
+  </div>
+  <div class="evbar">
+    <div id="ev-bar" aria-hidden="true"></div>
+    <ul id="ev-legend"></ul>
+  </div>
+</header>
+
+<section class="block" id="principles">
+  <h2>10の原則</h2>
+  <p class="intro">166件のルールから、BtoB・PCメインのLPで外せないものを10に絞りました。右下の番号から根拠のルールに飛べます。</p>
+  <ol class="principles">
+    <li><h3>ファーストビューで完結させる</h3><p>サービス名とカテゴリ、誰のどんな課題を解決するか、主CTA、導入社数などの実績を1画面に収めます。基準は1366×768のノートPCで見える高さ（約650px）です。BtoBのLP 30件の調査では、FVで完結するLPのCVRが1.64倍でした。</p><span class="ref"><a href="#r-G-07">G-07</a> <a href="#r-G-08">G-08</a> <a href="#r-G-22">G-22</a></span></li>
+    <li><h3>読むのは担当者、決めるのは決裁者</h3><p>LPは上長に転送される前提で作ります。担当者向けには課題への共感と機能、決裁者向けには金額・ROI・リスク・実績を同じページに置きます。比較表やROI試算など、稟議で使える資料もダウンロードできるようにします。</p><span class="ref"><a href="#r-G-01">G-01</a> <a href="#r-G-02">G-02</a></span></li>
+    <li><h3>CVは検討段階ごとに用意する</h3><p>ホワイトペーパー、サービス資料、デモ予約と、検討の温度に合わせて入口を分けます。同じ画面に出すのは主CTA（塗り）1つと副CTA（線）1つまでにし、強弱をはっきりさせます。</p><span class="ref"><a href="#r-G-03">G-03</a> <a href="#r-G-04">G-04</a></span></li>
+    <li><h3>証拠はロゴ・事例・数値のセットで</h3><p>ロゴだけでは「導入した事実」しか伝わりません。業種・規模・導入前の課題・定量効果（例「工数70%削減」）・担当者の顔と役職をまとめた事例カードにして、自社に近い会社を探せるようにします。</p><span class="ref"><a href="#r-G-09">G-09</a> <a href="#r-G-10">G-10</a></span></li>
+    <li><h3>決裁の不安を先回りして消す</h3><p>料金（公開、下限表示、料金表のダウンロードのいずれか）、セキュリティ認証、導入ステップと期間、サポート体制、FAQ 6〜12問を置きます。情報システム部門と稟議の審査を通すための情報です。</p><span class="ref"><a href="#r-G-11">G-11</a> <a href="#r-G-12">G-12</a> <a href="#r-G-13">G-13</a> <a href="#r-G-14">G-14</a></span></li>
+    <li><h3>フォームは短く、リードの質は後で取る</h3><p>必須項目は5つ前後にし、確認画面は作らず、ヘッダーやフッターのリンクも外します。部署・役職などはサンクスページのアンケートで聞きます（約6割が回答）。デモ予約はフォーム送信後、その場でカレンダー予約まで済ませます。</p><span class="ref"><a href="#r-G-15">G-15</a> <a href="#r-G-16">G-16</a> <a href="#r-G-19">G-19</a></span></li>
+    <li><h3>評価はCVRではなく商談化率で</h3><p>CVRだけを上げると、商談にならないリードが増えます。UTMやオファー名をフォームの隠し項目でMAに渡し、受注まで追える状態でABテストします。</p><span class="ref"><a href="#r-G-27">G-27</a> <a href="#r-G-18">G-18</a> <a href="#r-E-07">E-07</a></span></li>
+    <li><h3>見た目は落ち着かせ、目立たせるのはCTAだけ</h3><p>配色はベース70%・メイン25%・アクセント5%で、アクセント色はCTAにしか使いません。勝ち色というものは無く、効くのは背景とのコントラストと、他で使わないことです。メインはコーポレートカラーを軸にします。</p><span class="ref"><a href="#r-C-01">C-01</a> <a href="#r-C-29">C-29</a> <a href="#r-B-13">B-13</a></span></li>
+    <li><h3>煽らない、盛らない</h3><p>期限は理由のあるもの（補助金の締切、開催日、価格改定）だけに使います。No.1表示は消費者庁の4要件、比較表は比較広告の3要件、事例の転載はステマ規制を満たす必要があります。景品表示法はBtoBにも適用されます。</p><span class="ref"><a href="#r-G-30">G-30</a> <a href="#r-D-22">D-22</a> <a href="#r-D-20">D-20</a> <a href="#r-D-24">D-24</a></span></li>
+    <li><h3>他社の数値は仮説として扱う</h3><p>国内のLP改善の数値は、ほとんどがツール会社や制作会社の自己申告です。ユーザーが最も多く抜けている区間から改善し、必要なサンプル数を事前に計算します。流入が少ないLPでは、差が大きく出る案からテストします。</p><span class="ref"><a href="#r-E-15">E-15</a> <a href="#r-E-16">E-16</a> <a href="#r-E-17">E-17</a> <a href="#r-E-24">E-24</a></span></li>
+  </ol>
+</section>
+
+<section class="block" id="structure">
+  <h2>BtoB LPの標準構成</h2>
+  <p class="intro">上から順に、担当者が持つ疑問から決裁者が持つ疑問へと並べます。右端は、主にそのセクションを読む人です。<span class="ref"><a href="#r-G-06">G-06</a> <a href="#r-F-02">F-02</a> <a href="#r-A-11">A-11</a></span></p>
+  <div class="wf">
+    <div class="mock" aria-hidden="true">
+      <div class="bar" style="height:14px">header<span>■ ■</span></div>
+      <div class="bar fv" style="height:70px"><i></i><i></i></div>
+      <div class="bar" style="height:12px">logos</div>
+      <div class="bar staff" style="height:30px">課題</div>
+      <div class="bar staff" style="height:22px">解決策</div>
+      <div class="bar staff" style="height:58px">機能 ×3〜6</div>
+      <div class="bar boss" style="height:24px">導入効果</div>
+      <div class="bar" style="height:44px">事例</div>
+      <div class="bar cta" style="height:12px">CTA</div>
+      <div class="bar boss" style="height:28px">料金</div>
+      <div class="bar boss" style="height:24px">導入の流れ</div>
+      <div class="bar boss" style="height:20px">セキュリティ</div>
+      <div class="bar" style="height:36px">FAQ</div>
+      <div class="bar cta" style="height:30px">最終CTA</div>
+      <div class="bar" style="height:12px">会社情報</div>
+      <div class="cap">緑＝担当者向け　紫＝決裁者向け</div>
+    </div>
+    <ol class="sections">
+      <li><div><h4>ヘッダー（追従）</h4><p>ロゴ、アンカーナビ3〜5項目（機能・事例・料金・FAQ）、CTAを2つまで（主CTA＝塗り、副CTA＝線）。広告用のLPならナビを外し、ロゴとCTAだけにします。</p></div><span class="role both">両方</span></li>
+      <li><div><h4>ファーストビュー（2カラム）</h4><p>左にカテゴリ名、30字前後のベネフィット見出し、60〜80字のサブコピー、主CTAと副CTA、実績数字（注記付き）。右に実際のプロダクト画面。すぐ下に6〜10社のロゴ帯を置きます。</p></div><span class="role staff">担当者</span></li>
+      <li><div><h4>課題提起</h4><p>「こんなお悩みはありませんか」を3〜4項目。担当者の業務で使う言葉で書きます。</p></div><span class="role staff">担当者</span></li>
+      <li><div><h4>解決策・コンセプト</h4><p>1文と1枚の図で、どう解決するかを示します。</p></div><span class="role staff">担当者</span></li>
+      <li><div><h4>主要機能・特徴</h4><p>3〜6個。スクリーンショットと説明を左右交互に並べ（3〜4ブロックまで）、画面には見てほしい箇所にだけ注釈を入れます。</p></div><span class="role staff">担当者</span></li>
+      <li><div><h4>導入効果</h4><p>削減時間、削減コスト、売上の変化など、決裁の判断材料になる定量KPI。</p></div><span class="role boss">決裁者</span></li>
+      <li><div><h4>導入事例＋中間CTA</h4><p>2〜3社をカードで見せます（業種、規模、課題、定量効果、担当者の写真と役職）。続けて「業種別の事例を見る」と資料ダウンロードへの導線を置きます。</p></div><span class="role both">両方</span></li>
+      <li><div><h4>料金</h4><p>公開する、「月額◯万円〜」と下限だけ示す、料金表をダウンロードにする、のいずれか。どれにするかは顧客の規模で決めます。</p></div><span class="role boss">決裁者</span></li>
+      <li><div><h4>導入の流れ・サポート</h4><p>3〜5ステップと期間の目安（例: 最短2週間）。専任CS、問い合わせ窓口、オンボーディングなどのサポート体制。</p></div><span class="role boss">決裁者</span></li>
+      <li><div><h4>セキュリティ・認証</h4><p>ISMS、Pマーク、SOC2、ISMAPなどの認証（取得範囲と登録番号も）、暗号化、SSO、IP制限など。セキュリティチェックシートの回答集もダウンロードできるようにします。</p></div><span class="role boss">決裁者</span></li>
+      <li><div><h4>FAQ</h4><p>6〜12問をアコーディオンで。料金・契約・解約、既存システムとの連携、データ移行、サポートの時間帯、トライアルの条件など。最初の1〜2問は開いておきます。</p></div><span class="role both">両方</span></li>
+      <li><div><h4>最終CTA</h4><p>資料ダウンロードのフォームをページに埋め込むことが多いセクションです。ボタン周りには不安を消す短い一文（「1分で完了」「営業電話はしません」など）を添えます。</p></div><span class="role both">両方</span></li>
+      <li><div><h4>会社情報</h4><p>社名、所在地、設立、代表者、資本金、上場区分、認証。運営会社が実在することを示します。</p></div><span class="role boss">決裁者</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="tokens">
+  <h2>PCデザイン基準値</h2>
+  <p class="intro">デザインシステムにそのまま入れられる数値です。経験則も多く含むので、「根拠」欄を見て扱いの強さを変えてください。</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>項目</th><th>基準値</th><th>根拠</th><th>ルール</th></tr></thead>
+    <tbody>
+      <tr class="tok-group"><td colspan="4">画面とレイアウト</td></tr>
+      <tr><th>確認する画面幅</th><td><span class="val">1280 / 1366 / 1440 / 1536 / 1920px</span><br>日本のPCで最も多い解像度は1920×1080（約23%）。ただし125%表示で使われるノートPCの1536px幅も多い</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-G-22">G-22</a></td></tr>
+      <tr><th>FVに収める高さ</th><td><span class="val">約650〜680px</span>（1366×768でブラウザの枠を除いた高さ）。この中に見出し・CTA・実績を入れる</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-22">G-22</a></td></tr>
+      <tr><th>コンテンツ幅</th><td><span class="val">1080〜1200px</span>で中央寄せ。背景の色や写真は画面幅いっぱいに広げる</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-C-24">C-24</a></td></tr>
+      <tr><th>本文段落の幅</th><td><span class="val">最大640〜720px</span>（16px×40字＝640px）。比較表とスクリーンショットだけはコンテンツ幅いっぱいまで使ってよい</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-C-24">C-24</a></td></tr>
+      <tr><th>左右の最小余白</th><td><span class="val">24〜40px</span></td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-C-24">C-24</a></td></tr>
+      <tr><th>余白の単位</th><td>8pxグリッド <span class="val">8 / 16 / 24 / 32 / 48 / 64 / 80 / 96</span>。セクション間は<span class="val">80〜120px</span>、見出しと本文の間は<span class="val">24〜40px</span></td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-C-12">C-12</a></td></tr>
+      <tr><th>FVの左右比</th><td>左にコピー、右に実際のプロダクト画面。比率は<span class="val">5:7</span>から<span class="val">1:1</span>。CTAは左カラムのコピーのすぐ下</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-24">G-24</a></td></tr>
+      <tr><th>固定ヘッダー</th><td>高さ<span class="val">56〜80px</span>、ボタンの高さ<span class="val">40〜48px</span>、CTAは2つまで</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-26">G-26</a></td></tr>
+      <tr class="tok-group"><td colspan="4">文字</td></tr>
+      <tr><th>本文</th><td><span class="val">16px</span>（16〜18px）、補足は<span class="val">14px</span>、注記は<span class="val">12px以上</span></td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-G-23">G-23</a></td></tr>
+      <tr><th>1行の文字数</th><td>全角<span class="val">35〜40字以内</span>（JLREQ、WCAG 1.4.8）</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-G-23">G-23</a> <a href="#r-C-06">C-06</a></td></tr>
+      <tr><th>行間</th><td>本文<span class="val">1.7〜1.9</span>、見出し<span class="val">1.3〜1.5</span></td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-G-23">G-23</a></td></tr>
+      <tr><th>字間</th><td>本文は<span class="val">0〜0.05em</span>、見出しは<span class="val">palt</span>で詰める</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-C-05">C-05</a></td></tr>
+      <tr><th>見出しサイズ</th><td>H1 <span class="val">32〜48px</span> / H2 <span class="val">28〜32px</span> / H3 <span class="val">20〜24px</span>。本文との比率は中程度（H1で2〜3倍）にし、BtoCのLP（3〜4倍）より抑える</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-C-26">C-26</a> <a href="#r-C-07">C-07</a></td></tr>
+      <tr><th>フォント</th><td>表示速度を優先するならOS標準フォントの指定、見た目を揃えたいならNoto Sans JPを使う文字だけに絞って自社サーバーに置く。和文フォントは全文字だと数MBある</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-C-08">C-08</a></td></tr>
+      <tr><th>強調</th><td>全体の<span class="val">1割以下</span>。使うのは太字とアクセント色だけ、数字は大きく見せる</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-C-10">C-10</a></td></tr>
+      <tr class="tok-group"><td colspan="4">色・部品・速度</td></tr>
+      <tr><th>配色比率</th><td>ベース<span class="val">70</span>：メイン<span class="val">25</span>：アクセント<span class="val">5</span>。メインはコーポレートカラー、アクセントはCTA専用の1色</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-C-01">C-01</a> <a href="#r-C-29">C-29</a></td></tr>
+      <tr><th>CTAの色</th><td>色相は決め打ちしない。背景とのコントラストを確保し、ページの他の場所で同じ色を使わない</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-B-13">B-13</a></td></tr>
+      <tr><th>クリック領域</th><td>高さ<span class="val">44〜48px以上</span>、隣の要素との間隔<span class="val">8px以上</span></td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-B-15">B-15</a></td></tr>
+      <tr><th>ロゴ帯</th><td>PCで<span class="val">6〜10社</span>を横一列に。グレースケールで統一し、導入社数には時点を注記する</td><td class="ev"><span class="chip ev ev-consensus">定説</span></td><td class="ref"><a href="#r-G-09">G-09</a></td></tr>
+      <tr><th>事例</th><td>LP内は<span class="val">2〜3社</span>のカード。サイト全体では<span class="val">12件以上</span>そろえるとCVRが上がる（WACUL、要原典確認）</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-G-10">G-10</a></td></tr>
+      <tr><th>動画</th><td>FVには<span class="val">5〜15秒</span>の無音ループ（字幕付き）。詳しいデモ（<span class="val">1〜3分</span>）は機能セクションに置くか、モーダルで見せる</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-24">G-24</a></td></tr>
+      <tr><th>ホバー</th><td>色と影の変化を<span class="val">150〜200ms</span>で。ホバーしないと見えない情報は作らない</td><td class="ev"><span class="chip ev ev-heuristic">経験則</span></td><td class="ref"><a href="#r-G-26">G-26</a></td></tr>
+      <tr><th>表示速度</th><td>LCP <span class="val">2.5秒以下</span>。FVの画像に遅延読み込みは付けない。画像はWebPかAVIFにする</td><td class="ev"><span class="chip ev ev-data">データあり</span></td><td class="ref"><a href="#r-C-20">C-20</a> <a href="#r-E-22">E-22</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="block" id="cv">
+  <h2>CVとフォーム設計</h2>
+  <p class="intro">BtoBは検討に数週間から数か月かかります。入口となるオファーの重さにフォーム項目の数を合わせるのが基本です。<span class="ref"><a href="#r-G-03">G-03</a> <a href="#r-G-16">G-16</a> <a href="#r-G-17">G-17</a></span></p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>検討段階</th><th>オファー（CVの入口）</th><th>フォーム項目</th><th>フリーメール</th></tr></thead>
+    <tbody>
+      <tr><th>情報収集</th><td>お役立ち資料、ホワイトペーパー、録画ウェビナー</td><td><span class="val">4〜5項目</span>（会社名、氏名、会社メール、電話番号、従業員規模）</td><td>受け付けて、フラグを付ける</td></tr>
+      <tr><th>比較検討</th><td>サービス資料、料金表、事例集、比較資料</td><td><span class="val">5〜7項目</span>（上記に部署・役職をプルダウンで追加）</td><td>受け付けて、フラグを付ける</td></tr>
+      <tr><th>選定・評価</th><td>デモ予約、無料トライアル、個別相談、見積もり</td><td><span class="val">7〜10項目</span>（上記に検討時期、課題、日程予約を追加）</td><td>会社のメールアドレスを求める（入力時にエラーで伝える）</td></tr>
+      <tr><th>稟議・社内調整</th><td>セキュリティ資料、稟議用の資料、導入スケジュール</td><td>すでに獲得したリードに送る</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">どの段階でも共通: 確認画面は作らない。フォームのページではヘッダーとフッターのリンクを外す。最初の項目は迷わず答えられるもの（会社名かメール）にする。必須でない項目は送信後のアンケートで聞く。デモ予約は、送信した直後にその場でカレンダーから日程を確定させる。</p>
+</section>
+
+<section class="block" id="transfer">
+  <h2>BtoCから持ち込むもの</h2>
+  <p class="intro">競争の激しい単品通販などのBtoCのLPで磨かれた手法のうち、BtoBでも効くものを、BtoBでの形に読み替えて並べました。下の表は、手法ごとにBtoBで使えるかを判定したものです。</p>
+  <div class="essence">
+    <div><h4>ベネフィットに言い換える</h4><p class="from">BtoCでは: 特徴 → メリット → ベネフィット</p><p>「◯◯機能」ではなく「月末の締め作業が3日から半日に」と書きます。見出しにはベネフィットを置き、機能はその根拠として添えます。<span class="ref"><a href="#r-A-21">A-21</a></span></p></div>
+    <div><h4>具体的な数字に置き換える</h4><p class="from">BtoCでは: 累計◯万人、最短3分</p><p>導入社数、継続率、削減時間を数字で示し、集計の時点と対象を注記します。「多くの企業」とは書きません。<span class="ref"><a href="#r-B-07">B-07</a> <a href="#r-B-05">B-05</a></span></p></div>
+    <div><h4>ボタンの周りで不安を消す</h4><p class="from">BtoCでは: 「いつでも解約OK」</p><p>「営業電話はしません」「1分で完了」「クレジットカードの登録は不要」など。ボタンを押す直前の不安に一言で答えます。<span class="ref"><a href="#r-B-12">B-12</a></span></p></div>
+    <div><h4>主張のすぐ後に根拠を置く</h4><p class="from">BtoCでは: ベネフィットの後にお客様の声</p><p>機能や効果を述べたら、その直後に該当する事例と数値を置きます。事例を独立したセクションにまとめるだけで終わらせません。<span class="ref"><a href="#r-A-13">A-13</a></span></p></div>
+    <div><h4>FAQで反論に先回りする</h4><p class="from">BtoCでは: 価格・効果・解約の不安</p><p>稟議で聞かれる質問を想定して書きます。中心はセキュリティ、契約、既存システムとの連携、データ移行です。<span class="ref"><a href="#r-A-16">A-16</a></span></p></div>
+    <div><h4>先に価値を渡す</h4><p class="from">BtoCでは: 無料サンプル、診断</p><p>ROIの試算ツールや課題診断、チェックリストで入力してもらい、自社のこととして考えてもらいます。そこから資料請求やデモ予約につなげます。<span class="ref"><a href="#r-D-06">D-06</a> <a href="#r-D-07">D-07</a> <a href="#r-F-16">F-16</a></span></p></div>
+    <div><h4>広告の約束をFVで受ける</h4><p class="from">BtoCでは: 広告クリエイティブとLPの組み合わせでテスト</p><p>広告グループごとに、少なくともFVのコピーは広告の訴求に合わせます。業種別・課題別にFVを出し分けます。<span class="ref"><a href="#r-E-19">E-19</a></span></p></div>
+    <div><h4>記事LPをナーチャリングに使う</h4><p class="from">BtoCでは: 記事LP → 本LP</p><p>まだ課題をはっきり意識していない層には、読み物形式のコンテンツで課題に気づいてもらってからLPへ送ります。広告であることは明記します（ステマ規制）。<span class="ref"><a href="#r-A-22">A-22</a> <a href="#r-F-12">F-12</a></span></p></div>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>BtoCの手法</th><th>判定</th><th>BtoBでの使い方、避ける理由</th></tr></thead>
+      <tbody id="transfer-body"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block" id="rules">
+  <h2>全ルール一覧</h2>
+  <p class="intro">7つの調査で集めたルールを、重複を統合して並べています。カードを開くと、BtoB・PCでの使い方、具体的な数値、効く理由、出典が見られます。同じカテゴリの中では「BtoBの核」になるものを先に並べています。</p>
+  <div class="filters" role="search">
+    <div class="frow">
+      <input id="f-q" type="search" placeholder="キーワードで検索（例: フォーム、No.1、事例）" aria-label="キーワードで検索">
+      <select id="f-cat" aria-label="カテゴリ"></select>
+    </div>
+    <div class="frow"><span class="fl">BtoB適合</span><span id="f-fit" class="frow"></span></div>
+    <div class="frow"><span class="fl">根拠</span><span id="f-ev" class="frow"></span></div>
+    <div class="frow">
+      <label class="check"><input id="f-verify" type="checkbox"> 要原典確認のみ</label>
+      <button id="f-expand" class="btn" type="button">すべて開く</button>
+      <button id="f-reset" class="btn" type="button">絞り込みを解除</button>
+      <span id="rule-count" aria-live="polite">ルールを読み込み中…</span>
+    </div>
+  </div>
+  <div id="rule-list"></div>
+</section>
+
+<section class="block" id="debates">
+  <h2>割れている論点</h2>
+  <p class="intro">調査した資料の間で意見が割れている点と、BtoB・PCのLPではどう判断するかです。</p>
+  <div class="keydebates">
+    <div class="kd"><div><h4>LPは縦長か、短くまとめるか</h4><p class="sides">D2Cでは「縦長のほうが広告費あたりの売上が高い」（売れるネット広告社、ABテスト1,200回以上）。BtoBでは「長さとCVRに相関なし、FVで完結するLPはCVRが1.64倍」（WACUL、LP30件）。</p></div><div class="call"><span class="label">判断</span>FVだけでCVできる状態にし、下の部分は決裁者が確認に使う資料として置きます。長さは、読み手が解消すべき不安の量で決めます。</div></div>
+    <div class="kd"><div><h4>フォーム項目は減らすか</h4><p class="sides">項目を減らすとCVRは上がりますが、商談化率が下がることがあります。電話番号を必須にするかどうかも組織によって分かれます。</p></div><div class="call"><span class="label">判断</span>必須項目は最小限にして、足りない情報は送信後のアンケートや企業データの補完で取ります。項目数はオファーごとに段階を付け、商談化率で評価します。</div></div>
+    <div class="kd"><div><h4>料金は公開するか</h4><p class="sides">海外のSaaSは約8割が料金を非公開でした（2018年の古いデータ）。国内で効果を比べたデータは見つかりませんでした。</p></div><div class="call"><span class="label">判断</span>中小企業向けでユーザーが自分で導入できるサービスなら公開します。大企業向けなら下限だけ示すか、料金表をダウンロードにします。料金表のダウンロード自体もCVの入口になります。</div></div>
+    <div class="kd"><div><h4>CTAは何色が勝つか</h4><p class="sides">「赤は緑より21%良い」は海外の一事例を又引きしたものです。勝つ色は存在しないという集計もあります。</p></div><div class="call"><span class="label">判断</span>背景とのコントラストを確保し、ページの他の場所で同じ色を使わないことを優先します。色の比較より文言のテストを先にやります。</div></div>
+    <div class="kd"><div><h4>「青＝信頼」か、他社との差別化か</h4><p class="sides">青・ネイビーは信頼感の定番ですが、同業他社と見分けがつかなくなります。</p></div><div class="call"><span class="label">判断</span>コーポレートカラーを軸にし、CTA専用のアクセント色を別に決めます。コーポレートカラーが青でなければ、無理に青へ寄せません。</div></div>
+    <div class="kd"><div><h4>SPはどこまで重視するか</h4><p class="sides">「BtoBはPCが7割」という定番の数字は、一次出典が見つかりませんでした。検討段階ではSPでの閲覧が約5割という調査（2018年）があります。</p></div><div class="call"><span class="label">判断</span>デザインはPC基準で作り、SPで崩れないことを必須の品質基準にします。実際の比率は流入チャネルごとに自社データで確かめます。</div></div>
+  </div>
+  <details class="debate" open>
+    <summary><strong>7つの調査の論点をすべて見る</strong></summary>
+    <div id="debate-list"></div>
+  </details>
+</section>
+
+<section class="block" id="myths">
+  <h2>使ってはいけない俗説</h2>
+  <p class="intro">国内のLPの記事で定説のように引用されていますが、一次データが見つからなかった数字やルールです。社内の資料や提案書の根拠には使わないでください。</p>
+  <ul id="myth-list"></ul>
+  <p class="note">ほかにも「CTAは3回置く」「キャッチは13文字以内」「QUEST・CREMAの定義」は出典が確認できず、ルールの中で根拠の弱いものとして扱っています。</p>
+</section>
+
+<section class="block" id="method">
+  <h2>調査方法と限界</h2>
+  <div class="method">
+    <div>
+      <p><strong>進め方。</strong>7つのテーマを並行して調べました。A 構成・ストーリー、B ファーストビュー・コピー・CTA、C ビジュアル・デザインシステム、D 信頼・心理・法規制、E EFO・LPO・計測、F 業種・形態別の型、G BtoB・PCの深掘りです。国内の制作会社、ツールベンダー、マーケティング系メディア、消費者庁などの公的資料を中心に調べ、2026年12月時点の情報をまとめています。</p>
+      <p><strong>整理のしかた。</strong>調査メモを共通の形式（ルール、具体的な数値、効く理由、根拠の強さ、BtoBに当てはまるか、出典）に変換し、テーマ間で重なったものは1件にまとめました（191件 → 166件）。BtoBに当てはまるかの判定と、原則・標準構成・基準値の部分は、ルール群を統合して書き起こしたものです。</p>
+    </div>
+    <div>
+      <p><strong>限界。</strong>今回の調査環境では、多くのサイトで記事の本文を取得できませんでした。そのため数値の多くは検索結果の抜粋をもとにしています。原典の本文を確認できていない数値を含むルールには「要原典確認」を付けています。</p>
+      <ul>
+        <li>国内のLPの数値は、ほとんどがツール会社や制作会社の自己申告です。第三者が検証したデータは、公的な規制資料を除くとほぼありません。</li>
+        <li>WACULのBtoB LP調査はサンプルが30件と小さく、決定的な根拠とは言えません。</li>
+        <li>SmartHR・freee・kintoneなど個社のLP改善の数値は公開されていませんでした。</li>
+      </ul>
+      <p class="note">調査メモの原本と変換後のデータは、リポジトリの <span class="mono">research/lp/</span> にあります。</p>
+    </div>
+  </div>
+</section>
+</main>
+</div>
+<script src="app.js"></script>

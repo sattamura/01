@@ -1,0 +1,913 @@
+{
+  "source_file": "C_visual_system.md",
+  "rules": [
+    {
+      "id": "C-01",
+      "category": "color",
+      "title": "配色比率70:25:5と3色ルール",
+      "rule": "色はベース・メイン・アクセントの3役に分け、面積比に強い差をつける。アクセントはCTAなど最も目立たせたい1点に限定する。",
+      "specifics": [
+        "ベース:メイン:アクセント＝70:25:5が定番（6:3:1と表す資料もある）",
+        "ベース＝背景・余白、メイン＝見出し・帯・主要パーツ、アクセント＝CTAボタン・価格・限定訴求",
+        "色数はベース・メイン・アクセントの3色＋無彩色（文字の黒・グレー）に抑える",
+        "比率は厳密な面積ではなく目安。写真の多いLPでは写真の色も面積に含まれる"
+      ],
+      "why": "面積の小さい色ほど異物として目に入る（孤立効果／フォン・レストルフ効果）。アクセントを乱用すると強調力が薄まる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBでは「ベース白・ライトグレー／メイン＝コーポレートカラー／アクセント＝CTA専用1色」としてそのまま採用する（C-30参照）。",
+      "caution": "5%の色を「メイン」と呼ぶ資料と「アクセント」と呼ぶ資料があり呼称が揺れるため、社内では「役割名＋比率」で定義する。比率そのものの効果検証データはない。",
+      "sources": [
+        {"label": "HP（日本HP）", "url": "https://jp.ext.hp.com/techdevice/technologysc/creator_018/"},
+        {"label": "g-hill", "url": "https://g-hill.jp/lp/4940/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/183/"},
+        {"label": "Speaker Deck（6:3:1）", "url": "https://speakerdeck.com/i35_267/web-desin-marketing"},
+        {"label": "The News Lens", "url": "https://www.thenewslens.com/article/70718"}
+      ]
+    },
+    {
+      "id": "C-02",
+      "category": "color",
+      "title": "業種・ターゲット別の色傾向",
+      "rule": "第1色・第2色は業種を問わず白＋青系が多く、業種の個性は第3色以降に出る。業種の慣れた色はカテゴリー認識を速めるが、成果の証明ではない。",
+      "specifics": [
+        "LPアーカイブ掲載46,670件の集計（Ryuki Design、2026年11月）: 全体で白とブルーが多い",
+        "美容はピンク、健康食品はグリーン、高級感狙いはブラック＋ゴールドが多い",
+        "イメージ（20種）は全体で「シンプル」が最多。住宅・不動産＝信頼・安心、美容＝キレイ、スポーツ＝かっこいい",
+        "一般的な対応: 青＝信頼（金融・士業・BtoB）、緑＝健康・安心（医療・食品）",
+        "BtoBは「コーポレートカラー＋アクセント1色＋多めの余白」"
+      ],
+      "why": "業種で慣れた色はカテゴリーを瞬時に認識させ（処理流暢性）、色の連想（青→誠実、緑→自然）も働く。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBは青系が定番だが同業が青だらけで埋もれやすい。白＋コーポレートカラー＋CTA専用アクセントで信頼と識別性を両立させる（C-30）。",
+      "caution": "出現頻度はギャラリー掲載作の集計でありCVRとの相関ではない。年齢層別の色嗜好の国内定量ソースは見つかっていない。",
+      "sources": [
+        {"label": "RDLP（Ryuki Design）", "url": "https://rdlp.jp/lp-article/200317/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/79134/"},
+        {"label": "PC Watch（@Press）", "url": "https://pc.watch.impress.co.jp/docs/release/atpress/2154964.html"},
+        {"label": "ferret", "url": "https://ferret-plus.com/14782"},
+        {"label": "NSグラフィックス", "url": "https://nsgraphics.jp/lp-color-scheme/"},
+        {"label": "lp-web", "url": "https://lp-web.com/blog/beauty-clinic-lp/"}
+      ]
+    },
+    {
+      "id": "C-03",
+      "category": "cta",
+      "title": "CTA色はコントラストと孤立で決める",
+      "rule": "「何色が勝つか」ではなく、背景とのコントラストを確保し、その色をページ内でCTAにしか使わない（孤立させる）。",
+      "specifics": [
+        "メインカラーの補色、またはページ内で最も目立つ色を使う（例: メインが青ならオレンジ）",
+        "国内LPでは緑とオレンジが定番。赤はエラー・警告の連想からオレンジ寄りを推す記事もある",
+        "HubSpot/Performableの「赤が緑に21%勝った」事例もCXLはコントラストと孤立の効果と解釈",
+        "Midaの集計では「普遍的な勝ち色はない」",
+        "単発事例（建設SaaSでオレンジ→緑で問い合わせ+31%）は再現性が保証されない"
+      ],
+      "why": "色そのものより周囲から浮くこと（顕著性）が視線を集める。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBではコーポレートカラーと被らないCTA専用色を1色決め、固定ヘッダー・FV・各セクション末のCTAで統一する。",
+      "caution": "色の優劣は経験則・俗説（A/Bテスト結果は事例ごとに逆向きにもなる）。色だけを変えるより文言・配置・視覚的な重さを含めた検証のほうが効果が大きいとされる。",
+      "sources": [
+        {"label": "Web学", "url": "https://www.webgaku.jp/column-detail/4be9c8ff-18d4-4fa9-a9fb-9ed0582c55f0"},
+        {"label": "naoq", "url": "https://naoq.net/cta-button-color/"},
+        {"label": "zero-s", "url": "https://zero-s.jp/labo/?p=10926"},
+        {"label": "SwipeKit", "url": "https://swipekit.link/lp/cta-button/"},
+        {"label": "STS Digital", "url": "https://sts-d.com/blog/web-asset/lpo/lp-cta-optimization-guide/"},
+        {"label": "CXL", "url": "https://cxl.com/blog/which-color-converts-the-best/"},
+        {"label": "Mida", "url": "https://mida.so/change-types/cta-color"},
+        {"label": "HubSpot", "url": "https://blog.hubspot.com/marketing/ab-testing-ctas"}
+      ]
+    },
+    {
+      "id": "C-04",
+      "category": "type",
+      "title": "スマホ本文16pxと行間",
+      "rule": "スマホ本文は16pxを基準にし、14pxは下限扱い。和文本文の行間は1.7〜1.8前後、見出しは1.2〜1.5に詰める。",
+      "specifics": [
+        "本文16px推奨（下限14pxとする記事もある）。高齢者・子ども向けは17〜18px",
+        "補足・注釈は12〜14px、10pxは避ける。単位はrem/em推奨（ブラウザの文字拡大に追従）",
+        "本文行間1.5〜2.0、中心は1.7〜1.8（1.7〜1.9とする記事もある）。スマホは1.6〜1.8が無難",
+        "見出しの行間は1.2〜1.5程度",
+        "画像書き出しLP（750px書き出し・375px表示）ではデータ上32px程度で表示16px相当"
+      ],
+      "why": "iOS Safariは16px未満の入力欄でズームする。和文は字面が正方形で密度が高く、行が詰まると次の行頭を見失いやすい。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "PCでは本文16〜18px（意思決定層・中高年が多いBtoBは16〜17pxも可）、行間1.7〜1.8、見出し1.3〜1.5を採用（C-26）。フォーム入力欄の16px以上はスマホ流入用に維持する。",
+      "caution": "14pxを許容するかは意見が割れる。デザインデータ上のpxと表示pxを混同しない。注釈を小さくしすぎると打消し表示として不適切とされるリスクがある。",
+      "sources": [
+        {"label": "RDLP", "url": "https://rdlp.jp/qa/lp-font-size-lineheight-0219"},
+        {"label": "RDLP", "url": "https://rdlp.jp/qa/smartphone-lp-ui-size-0436"},
+        {"label": "STS Digital", "url": "https://sts-d.com/blog/web-asset/lp-production/mobile-first-lp-design/"},
+        {"label": "withcode", "url": "https://withcode.tech/media/webdesign-fontsize-optimization-description/"},
+        {"label": "omniweb", "url": "https://omniweb.jp/74-2/"},
+        {"label": "note", "url": "https://note.com/takerc/n/nfee75a2d4708"},
+        {"label": "brainy", "url": "https://brainy.ink/paper/mobile-font-size/ja"},
+        {"label": "nextage-tech", "url": "https://nextage-tech.com/blog/2026/05/26/post-6573/"},
+        {"label": "naoq", "url": "https://naoq.net/line-height-length-typography/"},
+        {"label": "withcode", "url": "https://withcode.tech/media/css-line-height-letter-spacing/"},
+        {"label": "remedia", "url": "https://www.remedia.co.jp/blog/posts/2023-05-web-typography/"},
+        {"label": "W3C jlreq-d", "url": "https://github.com/w3c/jlreq-d/discussions/110"}
+      ]
+    },
+    {
+      "id": "C-05",
+      "category": "type",
+      "title": "字間と見出しのpalt詰め",
+      "rule": "本文の字間はごく僅か（0〜0.05em）にし、見出しはpaltで約物・かなを詰めて締まった印象にする。",
+      "specifics": [
+        "本文は0.05em派と0〜0.02em派がある",
+        "見出しは font-feature-settings: \"palt\" で詰め、詰まりすぎたらletter-spacingで戻す",
+        "paltの効き方はブラウザ（SafariとChrome/Firefox）やフォントで差がある"
+      ],
+      "why": "和文フォントは全角ボックスで設計されており、見出しサイズでは約物（「」、。）の空きが目立って間延びして見える。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PCでも同値（字間0〜0.05em）。BtoBの大きめのFVキャッチ・H2にpaltを適用し、長い本文には適用しない。",
+      "caution": "字間の数値は出典間で不一致の経験則（paltは技術仕様ありの定説）。長い本文にpaltをかけると読みにくくなるという意見がある。",
+      "sources": [
+        {"label": "kumifont", "url": "https://www.kumifont.com/article/letter-spacing-japanese"},
+        {"label": "wunderstand", "url": "https://wunderstand.net/379/"},
+        {"label": "sakitoo", "url": "https://sakitoo.com/letter-spacing-keisan/"},
+        {"label": "hpbuild", "url": "https://www.hpbuild.net/blog/css/2025-12-21-css-letter-spacing"},
+        {"label": "ICS MEDIA", "url": "https://ics.media/en/entry/14087/"},
+        {"label": "W3C public-i18n-japanese", "url": "https://lists.w3.org/Archives/Public/public-i18n-japanese/2023JanMar/0004.html"}
+      ]
+    },
+    {
+      "id": "C-06",
+      "category": "type",
+      "title": "1行の文字数と改行制御",
+      "rule": "PC本文は全角35〜40字、スマホは画面幅で決まり約20〜21字。改行は<br>固定ではなくメディアクエリやword-break: auto-phraseで制御する。",
+      "specifics": [
+        "PC: 全角35〜40字前後",
+        "スマホ（375px幅・左右余白16px・本文16px）: 343÷16≒21字（本調査による計算）",
+        "メール分野では20字前後が目安",
+        "<br>固定改行は端末幅が変わるとガタガタの折り返しになる",
+        "1行の字数が少なすぎ改行ばかりの文章はかえって読みにくい（神田昌典）"
+      ],
+      "why": "行が長すぎると行頭に戻る視線移動が負担になり、短すぎると改行が増えて文のまとまりが崩れる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PCメインのBtoBでは35〜40字（約560〜720px）を本文ブロック幅の上限として設計に組み込む（C-25）。",
+      "caution": "スマホの字数は計算による推定と単一分野（メール）の目安。word-break: auto-phraseは対応ブラウザ限定。",
+      "sources": [
+        {"label": "naoq", "url": "https://naoq.net/line-height-length-typography/"},
+        {"label": "withcode", "url": "https://withcode.tech/media/css-line-height-letter-spacing/"},
+        {"label": "Benchmark Email", "url": "https://www.benchmarkemail.com/jp/blog/blogsgood_text_email_for_smart_phone/"},
+        {"label": "ダイヤモンド・オンライン（神田昌典）", "url": "https://diamond.jp/articles/-/330098"}
+      ]
+    },
+    {
+      "id": "C-07",
+      "category": "type",
+      "title": "ジャンプ率の一般則",
+      "rule": "LPはジャンプ率（見出し÷本文）を高くしてインパクトと階層を明確にし、高級・士業・BtoB・コーポレートは低めにする。",
+      "specifics": [
+        "LP・広告のFV: 3〜4倍",
+        "記事などの読み物: 1.5〜2.5倍",
+        "高級ブランド・士業・コーポレート: 1.0〜1.5倍",
+        "スマホ実寸例: H1 24〜28px、中見出し18〜22px、本文16〜18px、補足12〜14px",
+        "スマホで見出し3倍（48px）だと1行7字前後になるため、1.5〜2倍（24〜32px）が実用上の上限"
+      ],
+      "why": "高いとダイナミック・ポップ、低いとフォーマル・上品な印象になる。サイズ差は情報の優先順位を一瞬で伝え流し読みを助ける。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoB・PCは一般LP（3〜4倍）とコーポレート（1.0〜1.5倍）の中間に置く。具体値はC-27（H1 36〜48px、H2 28〜32px）。",
+      "caution": "数値の幅は出典ごとに差がある。",
+      "sources": [
+        {"label": "ブラザー", "url": "https://www.brother.co.jp/product/printer/home/magazine/kiji65/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/70111/"},
+        {"label": "l-works", "url": "https://l-works.design/blog/jump-rate/"},
+        {"label": "webdesign-mame", "url": "https://webdesign-mame.com/design-basics/jump-rate/"},
+        {"label": "mo-no design", "url": "https://mo-no.design/blog/article/jumps/"},
+        {"label": "envision", "url": "https://envision-inc.jp/insights/column20"}
+      ]
+    },
+    {
+      "id": "C-08",
+      "category": "type",
+      "title": "和文フォント選定とWebフォント容量",
+      "rule": "速度優先ならOS標準フォントのスタック、見た目の統一優先ならNoto Sans JPをサブセット化して自前ホストする。",
+      "specifics": [
+        "速度優先例: font-family: \"Hiragino Sans\", \"Hiragino Kaku Gothic ProN\", \"Noto Sans JP\", Meiryo, sans-serif;（iOS/Macはヒラギノ、AndroidはNoto）",
+        "游ゴシックはWindowsで細く表示される問題があり、使うならfont-weight: 500指定などの対策が必要",
+        "欧文フォント約200KBに対し和文フルセットは数MB〜20MB前後。実例: Noto Sans 3ウェイトで計6.05MB",
+        "サブセット化で90%以上削減できる",
+        "見出しだけ装飾フォントを使うなら使用文字だけのサブセットか画像・SVGにする"
+      ],
+      "why": "和文フォントは漢字が数千字あり重く、LCPの悪化に直結する。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB閲覧者は会社支給のWindowsノートPCが多いと想定されるため、游ゴシックの細さ問題とWindows表示（Meiryo等）の確認を必須にする。",
+      "caution": "容量は実サイトでの計測例。フォント選定の好みは複数ソースの定説レベル。",
+      "sources": [
+        {"label": "ICS MEDIA", "url": "https://ics.media/entry/250718/"},
+        {"label": "Zenn", "url": "https://zenn.dev/tak_dcxi/articles/588fbc205251043dc357"},
+        {"label": "vhcinfo", "url": "https://vhcinfo.org/post-5846/"},
+        {"label": "r-jc", "url": "https://www.r-jc.jp/news-blog/2454/"},
+        {"label": "ideamans notes", "url": "https://notes.ideamans.com/posts/2026/japanese-webfont-optimization.html"},
+        {"label": "Qiita", "url": "https://qiita.com/miyanaga/items/27c50ff9b53a799d05a8"},
+        {"label": "長谷川浩史", "url": "https://hasegawahiroshi.jp/4659"}
+      ]
+    },
+    {
+      "id": "C-09",
+      "category": "type",
+      "title": "明朝体とゴシック体の役割分担",
+      "rule": "画面の本文はゴシック体が基本。明朝体は見出し・キャッチに限定し、高級感・女性らしさ・和・伝統の表現に使う。",
+      "specifics": [
+        "明朝体の連想: 高級感・大人・女性的・和・伝統",
+        "ゴシック体の連想: 力強さ・視認性・カジュアル",
+        "細い明朝体を小サイズで使うと横線がかすれて読みにくい（Adobe）",
+        "明朝とゴシックを無秩序に混ぜず、見出し＝明朝・本文＝ゴシックのように役割で分ける"
+      ],
+      "why": "書体には連想がありブランドの人格づけになる。画面上の可読性はストロークの太さで決まる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBは「信頼・論理」のトンマナのためゴシック中心が基本。明朝は高級・士業・コンサル系の見出しなど、ブランド人格を出したい箇所に限定する。",
+      "caution": "印刷物の「長文は明朝」をWebにそのまま持ち込まない。",
+      "sources": [
+        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/u/2014/10/31/18576"},
+        {"label": "富士フイルム", "url": "https://www.fujifilm.com/fb/ja/support/colorprint/howto/design/seminar-05"},
+        {"label": "Benchmark Email", "url": "https://www.benchmarkemail.com/jp/blog/how-to-choose-a-font-for-your-news-letter/"},
+        {"label": "Adobe", "url": "https://www.adobe.com/jp/creativecloud/roc/blog/design/web-fonts.html"},
+        {"label": "@IT", "url": "https://atmarkit.itmedia.co.jp/ait/articles/2008/13/news003.html"}
+      ]
+    },
+    {
+      "id": "C-10",
+      "category": "type",
+      "title": "強調は少数・役割固定",
+      "rule": "太字・マーカー・色文字の強調は少数に絞り、役割を固定する。全部を強調すると何も強調されない。",
+      "specifics": [
+        "強調箇所は全体の1割以下（経験則）",
+        "記事LPでは太字・マーカーは見出し（セクション）ごとに1つ程度（経験則）",
+        "装飾は「太字＋マーカー1〜2色」まで",
+        "赤文字は価格・キャンペーン・注意など役割を決めて使う",
+        "長文の強調は太字より色を変えるほうが効くという説がある",
+        "色弱者への配慮として赤色だけに頼らず太さも併用する"
+      ],
+      "why": "孤立効果。強調が多いと押し売り感が出て、視線の行き先もばらける。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBは「強調少なめ」側を採用し、数字（実績・削減率など）と結論文に限定する。通販型のマーカー多用は信頼感を損ねるため持ち込まない。",
+      "caution": "単品通販の記事LPでは黄色マーカー＋赤太字多用の文法が今も広く使われ、シニア・流し読み層には有効という実務感覚もある（検証データなし、論争点）。",
+      "sources": [
+        {"label": "RDLP", "url": "https://rdlp.jp/qa/lp-emphasis-expression-0223"},
+        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/8519/"},
+        {"label": "NSグラフィックス", "url": "https://nsgraphics.jp/lp-font-size/"},
+        {"label": "東洋美術印刷", "url": "https://www.toyobijutsu-prt.co.jp/com-design/graphic-190/"},
+        {"label": "timewitch note", "url": "https://note.timewitch.jp/n/ne211e34883e5"},
+        {"label": "attonote", "url": "https://attonote.com/"}
+      ]
+    },
+    {
+      "id": "C-11",
+      "category": "layout",
+      "title": "スマホ基準幅375pxと2倍書き出し",
+      "rule": "スマホは375px（iPhone論理幅）で設計し、画像は2倍の750pxで書き出す。ただし可変幅を前提にし360pxでも確認する。",
+      "specifics": [
+        "スマホLPの横幅は640〜750pxが一般的、全幅画像は750〜828px（DPR 2x）",
+        "スワイプLPツール例: 780×1400px（Retina対応）",
+        "srcsetで複数サイズを出し分ける",
+        "360px端末で左右16pxならコンテンツ幅328px",
+        "最近のiPhoneは論理幅390〜430px。3倍書き出しは容量増でLCPを悪化させる"
+      ],
+      "why": "日本はiPhoneシェアが高く375〜393pxが最頻の画面幅帯。2倍書き出しならRetinaでもぼやけない。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "PCメインでは基準幅を1920pxデザイン＋1280〜1920pxの実幅検証に読み替える（C-23）。2倍書き出しの考え方はプロダクトUIのスクリーンショットに適用する（C-30）。スマホ流入分は375px・360pxで崩れ確認のみ行う。",
+      "sources": [
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/41607/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/200111/"},
+        {"label": "soreiine", "url": "https://soreiine.jp/magazine/design/smartphone-design-size-2026/"},
+        {"label": "HATCH LAB", "url": "https://lab.tryhatch.co.jp/lp/smartphon/"},
+        {"label": "SwipeKit", "url": "https://swipekit.link/lp/smartphon/"},
+        {"label": "Swipe LP Builder", "url": "http://swipe-lp-builder.net/"},
+        {"label": "HubSpot Japan", "url": "https://blog.hubspot.jp/website/landing-page-smartphone"}
+      ]
+    },
+    {
+      "id": "C-12",
+      "category": "layout",
+      "title": "8pxグリッドの余白体系（PC・BtoB）",
+      "rule": "余白は8pxの倍数（4px補助）で体系化する。BtoBでは余白多めを基本トンマナとし、PCはスマホの1.5〜2倍程度にする。",
+      "specifics": [
+        "段階: 8 / 16 / 24 / 32 / 48 / 64 / 80 / 96px",
+        "セクション間: PC 80〜120px（3-2では80〜96px）、スマホ48〜64px程度（出典で差あり）",
+        "見出しと本文の間: 24〜40px。カード同士の間: 24〜32px",
+        "FV直下のロゴ帯は上下40〜48px",
+        "スマホの左右パディング16〜24px（375px基準なら16px）、コンポーネント間8/16/24/32px、タップ要素間8px以上"
+      ],
+      "why": "一定単位で刻むとリズムが揃い、デザイナーと実装者の解釈のずれも減る。余白は近接の法則でグループ化を明確にし、情報密度の高いBtoBの説明を整理して見せる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "情報は網羅したまま余白でグループ化して整理するのがBtoBの落としどころ。1366×768ではFV内の縦余白を控えめにする。",
+      "caution": "8pxグリッドは定説だが具体的なpx値は経験則。余白が多すぎると冗長でスクロール負担が増える。",
+      "sources": [
+        {"label": "withcode", "url": "https://withcode.tech/media/web-design-multiples-of-8/"},
+        {"label": "rkpg", "url": "https://rkpg.net/web-design-whitespace/"},
+        {"label": "note（sui_pro）", "url": "https://note.com/sui_pro/n/ndf1f8cefd36b"},
+        {"label": "note（takerc）", "url": "https://note.com/takerc/n/nfee75a2d4708"},
+        {"label": "FASTCODING", "url": "https://fastcoding.jp/blog/all/html-css/css-spacing-design/"},
+        {"label": "shimizu-create", "url": "https://shimizu-create.com/2024/04/4299/"},
+        {"label": "g-hill", "url": "https://g-hill.jp/lp/4940/"}
+      ]
+    },
+    {
+      "id": "C-13",
+      "category": "cta",
+      "title": "タップ領域と追従CTA",
+      "rule": "押せる要素は44〜48px以上、間隔8px以上にする。スマホでは画面下部に追従CTAを親指の届く範囲に置く。",
+      "specifics": [
+        "48×48pxでLighthouse監査に通る。WCAG 44px、Apple 44pt、Google 48px",
+        "隣のボタンとは8px以上離す",
+        "スマホのFVはデスクトップの約半分の面積",
+        "追従バナーの高さは60px前後に収める（経験則）"
+      ],
+      "why": "誤タップを減らし、スクロールのどの位置からでも行動できる。",
+      "evidence": "data",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "PCでは下部追従の代わりに固定ヘッダー右端のCTA（ボタン高40〜48px）が相当する（C-28）。スマホ流入用には44〜48pxを維持する。",
+      "caution": "追従バナーが本文を覆う面積が大きすぎると閲覧の邪魔になり離脱を招く。",
+      "sources": [
+        {"label": "web.dev", "url": "https://web.dev/articles/accessible-tap-targets?hl=ja"},
+        {"label": "Chrome Developers（Lighthouse）", "url": "https://developer.chrome.com/docs/lighthouse/seo/tap-targets?hl=ja"},
+        {"label": "Woobox", "url": "https://cdn.woobox.com/articles/mobile-landing-page-optimization"}
+      ]
+    },
+    {
+      "id": "C-14",
+      "category": "layout",
+      "title": "視線パターン（Z型・F型・N型）",
+      "rule": "図版主体のFVやバナーはZ型、テキスト主体の長文はF型を前提に重要要素を配置する。縦書きならN型。",
+      "specifics": [
+        "Z型: 左上→右上→左下→右下。終点（右下）にCTA",
+        "F型: 左端に沿って縦に流し読み。行頭・左側に要点を置く（NN/gのアイトラッキング）",
+        "国内アイトラッキング（NeUro+）: 視線の順番は配色より配置が優先される傾向。Z/N型は条件で効き方が変わる",
+        "スマホ縦1カラムでは実質「上から下への1列の流れ」"
+      ],
+      "why": "横書き文化の読み順に沿っている。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "横幅のあるPCこそZ/F型が使える。FVは左テキスト・右ビジュアルの2カラム（C-27）、長文説明はF型を前提に見出し・行頭に要点を置く。",
+      "caution": "「Z型が普遍的」という説には検証によって否定的な結果もあり条件依存。",
+      "sources": [
+        {"label": "NeUro+（ニューロブレインズ）", "url": "https://neu-brains.co.jp/neuro-plus/information/column/2317/"},
+        {"label": "anagrams", "url": "https://anagrams.jp/blog/visual-guidance/"},
+        {"label": "グラッドキューブ", "url": "https://www.glad-cube.com/blog/?p=61643"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/41604/"},
+        {"label": "FAXDM屋", "url": "https://www.faxdmya.com/saleswords/eyeflow"}
+      ]
+    },
+    {
+      "id": "C-15",
+      "category": "layout",
+      "title": "人物写真の視線をコピー・CTAへ",
+      "rule": "人物の視線や顔の向きをコピーやCTAのほうへ向け、ページの外側を向かせない。モデルはターゲットと同じ年齢層・雰囲気にする。",
+      "specifics": [
+        "モデルの「目線の先」にキャッチコピーやボタンを置く",
+        "アイトラッキング比較: 顔が内側（文字方向）を向くと、文字を読む途中で顔へ視線が移る割合が高い。外側向きでは顔への遷移が少ない",
+        "人物はターゲットと同じ年齢層・雰囲気のモデルにする（複数ソースの定説）"
+      ],
+      "why": "人は他人の視線の先を無意識に追う（共同注意）。顔は最も強く視線を集める刺激で、ターゲットとモデルが似ていると自分ごと化しやすい。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "adapt",
+      "btob_note": "BtoBでは実在の導入担当者・自社スタッフの写真で、決裁者・担当者層と近い人物を使い、目線をFVキャッチや資料DLボタンへ向ける。",
+      "caution": "正面を向いた顔をコピーを読ませたいエリアの近くに置くと本文の読了を邪魔することがある。",
+      "sources": [
+        {"label": "NeUro+（ニューロブレインズ）", "url": "https://neu-brains.co.jp/neuro-plus/information/column/2317/"},
+        {"label": "anagrams", "url": "https://anagrams.jp/blog/visual-guidance/"},
+        {"label": "note", "url": "https://note.com/serene_ram573/n/nc5d6a7e816c6"},
+        {"label": "vrz-design", "url": "https://vrz-design.com/eye-tracking-psychology-design/"},
+        {"label": "ACworks", "url": "https://blog.acworks.co.jp/lp-image-selection-guide/"}
+      ]
+    },
+    {
+      "id": "C-16",
+      "category": "layout",
+      "title": "写真とイラストの使い分け・素材の質",
+      "rule": "信頼・リアリティは写真、抽象概念・無形サービス・親しみやすさはイラスト。実在の商品・スタッフ・実績の写真を優先し、フリー素材感を避ける。",
+      "specifics": [
+        "実際の商品・スタッフ・実績の写真は信頼を高める",
+        "「よく見るフリー素材」は信頼を下げる",
+        "顔写真が出せない口コミは業種アイコンやイニシャルのアバターで実在感を補う",
+        "解像度の低い画像は信頼を損なう",
+        "人が関わるサービス（医療・美容・転職）は実写が基本"
+      ],
+      "why": "実在する証拠は社会的証明として働き、使い回しの素材は作り物と見抜かれる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBでは実在の人物・オフィス・実画面を基本にし、導入事例の担当者写真は会社名・役職とセットで見せる。見せる画面がないコンサル・SIは図解・イラストで代替（C-30）。",
+      "caution": "CVRへの定量データは見つかっていない。AI生成人物画像は商用条件や実在人物誤認のリスク、架空人物を体験談に使うと景表法・ステマ規制の論点になる。",
+      "sources": [
+        {"label": "ACworks", "url": "https://blog.acworks.co.jp/lp-image-selection-guide/"},
+        {"label": "rdbnr", "url": "https://rdbnr.jp/article/59"},
+        {"label": "マーケティング・サポート", "url": "https://www.mktg-support.co.jp/lp-image/"},
+        {"label": "undergraffiti", "url": "https://undergraffiti.com/insights/brand-visual-selection-three-layers"},
+        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/widget_introduction_2/"},
+        {"label": "leango", "url": "https://leango.co.jp/dejam/blog/article0375/"}
+      ]
+    },
+    {
+      "id": "C-17",
+      "category": "layout",
+      "title": "装飾は情報構造を示す記号に",
+      "rule": "吹き出し・帯・矢印・リボン・図解は情報の構造を示す記号として使い、単なる飾りとして重ねない。",
+      "specifics": [
+        "帯（色ベタの見出し帯）: セクションの区切り",
+        "矢印・三角: 次のセクションやCTAへの誘導",
+        "吹き出し: 悩みの声や口コミの会話感",
+        "リボン・バッジ: 「No.1」「限定」など権威・希少性",
+        "図解: 比較や仕組みの説明",
+        "記事LPの健康・美容系では3〜5行に1枚の画像（図解含む）が推奨される（単一ソース）"
+      ],
+      "why": "流し読みでは文字より記号のほうが速く処理される（形・色によるチャンク化）。吹き出しは一人称の声を可視化し共感を生む。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBでは図解（仕組み・比較・導入フロー）と区切りの帯を中心にし、吹き出しは「現場の課題の声」に限定。リボン・矢印の多用は煽り感が出るため控える。",
+      "caution": "「No.1」リボンなどは根拠表示がないと景表法上のリスクがある。装飾過多は強調過多（C-10）と同じ問題を起こす。",
+      "sources": [
+        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/kijilp_sakusei/"},
+        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/8519/"},
+        {"label": "article-pro", "url": "https://article-pro.com/column/article-design/article-lp-design/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/70111/"}
+      ]
+    },
+    {
+      "id": "C-18",
+      "category": "fv",
+      "title": "FVで価値を完結させる",
+      "rule": "1画面の中にキャッチ・ベネフィット・ビジュアル・権威づけ（またはCTA）を収める。縦の長さよりFVで価値が伝わるかが重要。",
+      "specifics": [
+        "スマホ1画面は論理高さ約667〜844px",
+        "WACUL（2019、BtoBのLP30件）: 縦の長さとCVRの相関は約-0.23で明確な傾向なし",
+        "同調査: FVで内容が完結しているLPはCVR 1.64倍"
+      ],
+      "why": "FVで価値を判断できないとスクロールされずに離脱される。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB調査が根拠のため核になる。PCでは実際に見える高さ（約700〜750px、FV目安550〜750px）にキャッチ・ベネフィット・実績数字・CTAを収める（C-23、C-27）。",
+      "caution": "サンプル30件と小さくBtoB限定。通販系では縦長LPのほうがROASが高いという実務報告（1200回以上のA/Bテストと主張）があり業態で逆の結論になりうる。",
+      "sources": [
+        {"label": "Web担当者Forum（WACUL）", "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"},
+        {"label": "ECのミカタ", "url": "https://ecnomikata.com/ecnews/24023/"},
+        {"label": "anagrams", "url": "https://anagrams.jp/blog/lp-firstview-7-tips/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/200111/"}
+      ]
+    },
+    {
+      "id": "C-19",
+      "category": "layout",
+      "title": "テキストはHTML・ビジュアルは画像の折衷",
+      "rule": "見出し・本文・CTA・価格はHTMLテキストにし、デザイン性の高いキャッチやビジュアルだけを最適化画像（WebP/AVIF）にする。",
+      "specifics": [
+        "画像LPの利点: デザイン再現・和文Webフォント回避・端末ごとの崩れなし・LPツールで差し替え/A/Bテストが容易",
+        "画像LPの欠点: SEOに効かない・alt不十分だとアクセシビリティが低い・LCP悪化・修正に再書き出し・拡大/翻訳/コピー不可",
+        "日本で画像LPが広まった背景: 和文フォントの重さ、広告流入前提で自然検索を狙わない、チラシ・DMの文法移植、画像差し替えでA/Bテスト",
+        "HTML化を推す理由: Core Web Vitals、アクセシビリティ、SEO、運用の改修性"
+      ],
+      "why": "折衷によりデザイン性と速度・SEO・アクセシビリティ・改修性を両立できる。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBは自然検索・比較検討・社内共有（コピー・翻訳）もあり得るためHTMLテキスト中心が前提。画像は製品UI・図解・ロゴに限定する。",
+      "caution": "画像LPとHTML LPのCVRを直接比較したデータは見つかっていない（普及背景は複数ソースからの推論）。広告審査は画像内の文字もOCRで確認される前提で管理する。",
+      "sources": [
+        {"label": "サングローブ", "url": "https://www.sungrove.co.jp/lp-attracting-customers/"},
+        {"label": "Google 検索セントラル", "url": "https://developers.google.com/search/docs/advanced/guidelines/google-images?hl=ja"},
+        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/16034/"},
+        {"label": "長谷川浩史", "url": "https://hasegawahiroshi.jp/4659"},
+        {"label": "Wix", "url": "https://ja.wix.com/blog/2023/02/what-is-web-font/"},
+        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/14474"}
+      ]
+    },
+    {
+      "id": "C-20",
+      "category": "measure",
+      "title": "表示速度とLCPの基準",
+      "rule": "LCP 2.5秒以下を基準に画像を軽量化し、LCP要素の画像は遅延読み込みしない。",
+      "specifics": [
+        "人材紹介の単一事例: モバイル表示6.2秒→2.8秒で直帰率47%→31%、CVR 1.2%→2.1%",
+        "LCPの基準は2.5秒以下",
+        "JPEG/PNGをWebPにすると30〜50%削減",
+        "LCP要素の画像にloading=\"lazy\"を付けない",
+        "スワイプ型LP（画像主体）はCVR 1.3倍〜2.5倍以上の事例がある一方、シナリオの順序が悪いと下がる報告もある"
+      ],
+      "why": "表示が遅いと直帰が増えCVRが下がる。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBでも和文Webフォント・製品動画・高解像度スクリーンショットが重さの主因になるため、PCでもLCP 2.5秒以下を受け入れ基準にする。",
+      "caution": "速度とCVRの関係は単一事例が中心。",
+      "sources": [
+        {"label": "Squad beyond", "url": "https://squadbeyond.com/blog/lp_hyoujisokudo/"},
+        {"label": "ideamans notes", "url": "https://notes.ideamans.com/posts/2026/lcp-image-priority-loading.html"},
+        {"label": "e-pace", "url": "https://e-pace.co.jp/column/lp-improvement/"},
+        {"label": "web.dev", "url": "https://web.dev/articles/choose-the-right-image-format?hl=ja"},
+        {"label": "ネットショップ担当者フォーラム", "url": "https://netshop.impress.co.jp/node/14474"}
+      ]
+    },
+    {
+      "id": "C-21",
+      "category": "strategy",
+      "title": "コンセプト語から決めるトンマナ",
+      "rule": "ターゲットと提供価値からコンセプト語を言語化し、色・書体・ジャンプ率・余白・写真のトーン・文体を一貫させる。広告クリエイティブとLPのトンマナも一致させる。",
+      "specifics": [
+        "高級・信頼: 低彩度・黒金・白／ジャンプ率低（1.0〜1.5倍）／明朝／余白多め",
+        "活気・お得: 高彩度・赤黄／ジャンプ率高（3〜4倍）／太ゴシック／詰め気味",
+        "BtoBのトンマナ（8-7）: 余白多め、ジャンプ率中、写真は実在の人物・オフィス・実画面、文体は「です・ます」で数字多め"
+      ],
+      "why": "一貫性は処理流暢性と信頼を生む。広告とLPがずれると「違うページに来た」と感じて離脱する。基準の明文化で制作のすり合わせ工数も減る。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBは「高級・信頼」寄りの軸を基本に、ジャンプ率だけ中程度にする。広告バナー・展示会資料・営業資料とLPのトンマナを揃える。",
+      "caution": "業種の定番に寄せすぎると差別化できない。",
+      "sources": [
+        {"label": "KWM", "url": "https://www.kwm.co.jp/blog/tone-and-manner/"},
+        {"label": "Web担当者Forum", "url": "https://webtan.impress.co.jp/e/2021/06/23/40364"},
+        {"label": "LINEヤフー for Business", "url": "https://www.lycbiz.com/jp/column/yahoo-ads/marketing/what-is-tone_manner/"},
+        {"label": "Speaker Deck", "url": "https://speakerdeck.com/i35_267/web-desin-marketing"}
+      ]
+    },
+    {
+      "id": "C-22",
+      "category": "strategy",
+      "title": "日本の「情報量の多い」デザイン",
+      "rule": "日本の消費者向けLP（特に通販・シニア向け）の高密度は「誠実に説明している・不安が解消される」と受け取られることと結びつく。ただし業態とターゲット次第。",
+      "specifics": [
+        "説明仮説1: 紙媒体（新聞・チラシ・通販カタログ）の文法の継承",
+        "説明仮説2: リスク回避傾向（購入前に多くの情報を求め、Q&A・比較・保証で不安を潰す）",
+        "説明仮説3: 社内の合意形成で「これも載せて」が積み重なる",
+        "説明仮説4: 和文フォントの制約で文字を画像化しデザイン文字を多用",
+        "説明仮説5: 漢字の情報密度（一般に言われる説）",
+        "説明仮説6: 大手サイトが2000年代から大きく変わらない慣性",
+        "若年層向け・D2C・ブランド系では余白の多いミニマルなLPも増えている"
+      ],
+      "why": "情報の多さが網羅性・誠実さ・安心のシグナルになり、比較検討しながらの流し読みにも向く。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "adapt",
+      "btob_note": "BtoBでも機能比較表・料金・セキュリティ要件・FAQなどで網羅性が求められる。情報は削らず余白でグループ化して整理する（C-12）。",
+      "caution": "「ハイコンテクスト文化だから情報が多い」という説明は論理的に逆向きで裏付けもない（俗説）。BtoBのWACUL調査では縦長とCVRに相関はなかった。",
+      "sources": [
+        {"label": "livedoor news", "url": "https://news.livedoor.com/article/detail/23282128/"},
+        {"label": "s-bokan", "url": "https://www.s-bokan.com/blog/post-43034/"},
+        {"label": "galactus", "url": "https://galactus.co.jp/blog/japanese-website-information-density/"},
+        {"label": "note（tishow）", "url": "https://note.com/tishow/n/n550e4f5e971e"},
+        {"label": "note（hiradairaheipei）", "url": "https://note.com/hiradairaheipei/n/n37741f67f91f"},
+        {"label": "replware", "url": "https://replware.substack.com/p/context"}
+      ]
+    },
+    {
+      "id": "C-23",
+      "category": "layout",
+      "title": "PC想定ビューポートと検証幅",
+      "rule": "デザインは1920px幅で作るが、検証は実際に表示される幅と高さで行う。1366〜1536px幅でも崩れずFVが収まることを必須条件にする。",
+      "specifics": [
+        "日本のデスクトップ解像度シェア（StatCounter、2026年6〜7月）: 1920×1080 約20〜23%（最多）、1536×864 約7%、2560×1440 約5.5%、1366×768 約4%、1280×720 約4%",
+        "1536×864は1920のノートPCを125%拡大表示したときの論理解像度",
+        "1440×900（MacBook系）は上位に出ないがデザイナーの作業環境としては多い",
+        "確認幅: 1280 / 1366 / 1440 / 1536 / 1920px",
+        "1536×864でもブラウザUIを除くと見えるのは約700〜750px（本調査による推定）",
+        "PC FVの高さ目安: 550〜650px、または550〜750px（出典で差あり）",
+        "2560px以上は背景を全幅で伸ばしコンテンツ幅は固定"
+      ],
+      "why": "FVの評価は実際に見える領域で決まり、フルHDでもブラウザを全画面で見ているとは限らない。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB閲覧者は会社支給のWindowsノートPC（表示倍率125%）が多いと想定し、1366×768・1536×864を最重要の検証環境にする。",
+      "caution": "StatCounterは全サイト集計でBtoB閲覧者に限らない。「BtoBは社用ノートPCが多い」は経験則のため、自社GA4で解像度・ビューポートを必ず確認する。",
+      "sources": [
+        {"label": "StatCounter", "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/japan"},
+        {"label": "StatCounter", "url": "https://gs.statcounter.com/screen-resolution-stats/desktop-tablet-console/japan"},
+        {"label": "WACUL", "url": "https://wacul-ai.com/blog/access-analysis/lp-fastreview/"},
+        {"label": "スピリッツ", "url": "https://spirits-ltd.com/media/lp-first-view/"},
+        {"label": "note（WACUL）", "url": "https://note.com/wacul/n/naa1009fb9614"}
+      ]
+    },
+    {
+      "id": "C-24",
+      "category": "layout",
+      "title": "コンテンツ幅1000〜1200px",
+      "rule": "背景は全幅、コンテンツは1000〜1200pxで中央寄せ、本文テキストのブロックはさらに640〜800pxに制限する。",
+      "specifics": [
+        "コンテンツ幅1000〜1200px（1200px前後が一般的）",
+        "1366px画面で左右に余白が残るよう1080〜1160pxにする選択肢もある",
+        "本文段落幅は最大640〜720px程度（16px×40字＝640px、本調査による計算）",
+        "左右の最小パディング24〜40px（経験則）",
+        "比較表・料金表・プロダクトのスクリーンショットは1200pxいっぱいまで使ってよい"
+      ],
+      "why": "1行が長すぎると行頭へ戻る視線移動が増えて読みにくい。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PC・BtoBの基本グリッドとしてそのまま採用。幅を制限するのは文章ブロックだけにする。",
+      "caution": "段落幅は行長（35〜40字）からの推論。",
+      "sources": [
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/41607/"},
+        {"label": "SwipeKit", "url": "https://swipekit.link/lp/first-view/"},
+        {"label": "HATCH LAB", "url": "https://lab.tryhatch.co.jp/lp/first-view/"},
+        {"label": "monochrome17", "url": "https://monochrome17.com/webdesign/web-design-strory07/"},
+        {"label": "shimizu-create", "url": "https://shimizu-create.com/2024/04/4299/"}
+      ]
+    },
+    {
+      "id": "C-25",
+      "category": "type",
+      "title": "PC本文の文字組み基準",
+      "rule": "PC本文は16px（〜18px）、1行は全角35〜40字、行間1.7〜1.8を基準にする。",
+      "specifics": [
+        "本文16px以上（意思決定層・中高年の読者が多いBtoBでは16〜17pxも可）",
+        "キャッチコピー24px以上",
+        "注釈12〜13px",
+        "行間: 本文1.7〜1.8、見出し1.3〜1.5",
+        "行長: 全角35〜40字（約560〜720px）",
+        "字間: 0〜0.05em"
+      ],
+      "why": "PCは視距離が長いため16pxでも小さく感じない。行長の制限は可読性の基本。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PC・BtoBのタイポグラフィ基準値としてそのまま採用する。",
+      "caution": "行間1.5を目安とする出典もあるが、和文では詰まって見えるため1.7前後を推奨。",
+      "sources": [
+        {"label": "SwipeKit", "url": "https://swipekit.link/lp/first-view/"},
+        {"label": "HATCH LAB", "url": "https://lab.tryhatch.co.jp/lp/first-view/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/qa/lp-font-size-lineheight-0219"},
+        {"label": "naoq", "url": "https://naoq.net/line-height-length-typography/"},
+        {"label": "withcode", "url": "https://withcode.tech/media/css-line-height-letter-spacing/"}
+      ]
+    },
+    {
+      "id": "C-26",
+      "category": "type",
+      "title": "BtoB・PCのジャンプ率は中程度",
+      "rule": "BtoBは「信頼・論理」のトンマナのためジャンプ率を中程度にし、FVのキャッチだけ大きく、セクション見出しは抑える。",
+      "specifics": [
+        "本文16pxの場合: FVキャッチ（H1）36〜48px（2.25〜3倍）",
+        "セクション見出し（H2）28〜32px（1.75〜2倍）",
+        "H3 20〜22px、本文16px",
+        "一般LP 3〜4倍と士業・コーポレート1.0〜1.5倍の中間に置く"
+      ],
+      "why": "高すぎるとポップで煽った印象になりBtoBの信頼感と衝突し、低すぎると流し読みで情報の階層が伝わらない。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PC・BtoBの見出しスケールとしてそのまま採用する。",
+      "caution": "BtoB特化の数値は一般則からの推論。広告流入向けのリード獲得LP（資料DL目的）ではキャッチを3倍超にして「課題＋ベネフィット」を一言で打ち出す例も多い。",
+      "sources": [
+        {"label": "l-works", "url": "https://l-works.design/blog/jump-rate/"},
+        {"label": "envision", "url": "https://envision-inc.jp/insights/column20"},
+        {"label": "webdesign-mame", "url": "https://webdesign-mame.com/design-basics/jump-rate/"},
+        {"label": "ブラザー", "url": "https://www.brother.co.jp/product/printer/home/magazine/kiji65/"}
+      ]
+    },
+    {
+      "id": "C-27",
+      "category": "fv",
+      "title": "PCのFVは左テキスト・右ビジュアル",
+      "rule": "PCのFVは左にテキスト（課題・キャッチ・ベネフィット・実績数字・CTA）、右にビジュアル（プロダクトUI）の2カラムが定番。リード獲得型では右をフォームにするFV完結型も有力。",
+      "specifics": [
+        "FVの要素はキャッチ・ビジュアル・CTAの3つに絞る",
+        "信頼要素（導入社数・シェアなどの数字、導入企業ロゴ3〜5社）をFV内か直下に置く。ロゴは社名テキストでなく画像で",
+        "CVは1つに絞る（例: 資料DLのみ）",
+        "WACUL: FVで内容が完結するLPはCVR 1.64倍（BtoB 30件）",
+        "左右比率5:5〜6:4程度（経験則）",
+        "フォーム一体型は項目を最小限にし、1366×768で見切れないようにする",
+        "スマホでは1カラムに落とし、テキスト→ビジュアル→CTAの順、フォームはFVの下"
+      ],
+      "why": "F型・Z型の視線では左上から読むためテキストが最初に読まれ、右の画面イメージは何のツールかを一瞬で伝える。フォーム一体型はスクロールせずに行動できる。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB・PCのFVの標準型としてそのまま採用する。",
+      "caution": "フォーム一体型の効果は単一ソース（制作会社の推奨）。検討初期の訪問者には押しつけに見える可能性があり、資料DLのような軽いCVと組み合わせるのが無難。",
+      "sources": [
+        {"label": "社構", "url": "https://shakou-inc.co.jp/lp/btob-lp-create/"},
+        {"label": "renue", "url": "https://renue.co.jp/posts/btob-landing-page-creation-high-cvr-structure-design-guide"},
+        {"label": "dmcj", "url": "https://dmcj.jp/list/lp/lp-btob-create/"},
+        {"label": "stock-sun", "url": "https://stock-sun.com/column/btob-company-lp/"},
+        {"label": "x-buzz", "url": "https://x-buzz.co.jp/lp/blog-lp/3975/"},
+        {"label": "semuis", "url": "https://semuis.jp/btob-landing-page/"},
+        {"label": "stock-sun", "url": "https://stock-sun.com/column/lp-first-view/"},
+        {"label": "Web担当者Forum（WACUL）", "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"}
+      ]
+    },
+    {
+      "id": "C-28",
+      "category": "cta",
+      "title": "固定ヘッダー右端のCTA",
+      "rule": "PCでは固定ヘッダーの右端にCTAを置き、主CTA（資料DL等）を塗りボタン、副CTA（問い合わせ・デモ等）を線ボタンにして2つまでに抑える。",
+      "specifics": [
+        "ヘッダーの高さ60〜80px、ボタンの高さ40〜48px",
+        "主CTAはアクセント色で塗る",
+        "スマホの下部追従CTAに当たるのがPCの固定ヘッダー",
+        "広告用LPではグローバルナビを置かず、ロゴとCTAだけにする",
+        "1366×768では縦領域が貴重なのでヘッダーは低めにする"
+      ],
+      "why": "BtoBの閲覧者は比較検討のために長く読み進めるため、読み終えた位置ですぐ行動できるとCVの取りこぼしが減る。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "PC・BtoBのCTA配置の標準としてそのまま採用する。",
+      "caution": "PCの固定ヘッダーCTAに関する国内の定量データは見つかっていない。グローバルナビは離脱の出口になる。",
+      "sources": [
+        {"label": "Woobox", "url": "https://cdn.woobox.com/articles/mobile-landing-page-optimization"},
+        {"label": "local-mp", "url": "https://local-mp.co.jp/media/columns/btob-lp-design/"},
+        {"label": "studio-goro", "url": "https://studio-goro.com/column/knowledge/btob_lp"}
+      ]
+    },
+    {
+      "id": "C-29",
+      "category": "color",
+      "title": "BtoB配色はコーポレートカラー基軸",
+      "rule": "青・ネイビーは信頼の定番だが同業と同化しやすい。ベース白・ライトグレー、メインはコーポレートカラー、アクセントはCTA専用の1色で信頼と識別性を両立させる。",
+      "specifics": [
+        "ベース（約70%）: 白・ライトグレー",
+        "メイン（約25%）: 青・ネイビー・グリーン、または自社コーポレートカラー",
+        "アクセント（約5%）: オレンジ・紫・ターコイズなどで革新性を出しCTAに使う",
+        "コーポレートカラーが青でなければ無理に青へ寄せない",
+        "コーポレートカラーとCTA色が近い場合はCTA専用の補色系を別に定める",
+        "プロダクトUIの配色とLPの配色をそろえるとスクリーンショットがなじむ"
+      ],
+      "why": "青は信頼の連想が強い（冷たい印象も伴う）。業界慣習はカテゴリー認識を助け、アクセント色はCTAの孤立効果とブランド識別に効く。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoBの配色ルールとしてそのまま採用する。",
+      "caution": "青＝信頼は定説、白・青最多は出現頻度データ（CVR相関ではない）、配色のCVR効果は実証データなし。",
+      "sources": [
+        {"label": "itto-create", "url": "https://itto-create.co.jp/column/koukoku-sikisai_sinrigaku/"},
+        {"label": "the-bridge", "url": "https://the-bridge.jp/homepage-color-impression/"},
+        {"label": "ddm-cosmo", "url": "https://ddm-cosmo.com/hp_column/22509/"},
+        {"label": "coosy", "url": "https://coosy.co.jp/blog/corporate-site-color/"},
+        {"label": "g-hill", "url": "https://g-hill.jp/lp/4940/"},
+        {"label": "g-hill", "url": "https://g-hill.jp/homepage/5260/"},
+        {"label": "web-tantou", "url": "https://web-tantou.com/article/article16/"},
+        {"label": "RDLP", "url": "https://rdlp.jp/lp-article/200317/"}
+      ]
+    },
+    {
+      "id": "C-30",
+      "category": "layout",
+      "title": "プロダクトUIの見せ方",
+      "rule": "「何ができるか」を実際の画面で証明する。FVの画面は1枚に絞り、他の画面はその画面が証明する主張（機能説明）の隣に置く。",
+      "specifics": [
+        "FVに複数のUI画像を並べない（ノイズになる）",
+        "強いドロップシャドウ、光彩、傾けた3D、派手なグラデーション背景を避ける",
+        "見てほしい箇所だけに注釈（枠・番号・吹き出し）を入れる",
+        "機密データはデモ環境のサンプルデータに置き換える",
+        "操作フローは短い動画にし、FVに置く場合はミュート自動再生",
+        "LPのトンマナを実際のプロダクトUIに合わせる",
+        "小さな文字がつぶれないよう2倍解像度で書き出す",
+        "動画はポスター画像を設定し軽量形式（MP4/WebM）にする"
+      ],
+      "why": "BtoBの購買者は本当に使えるか・現場で操作できるかを確かめたく、実画面は抽象的なコピーより信頼される具体的証拠になる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "SaaS・ツール系BtoBの中核ビジュアル。見せる画面がないコンサル・SIは図解・イラストで代替する。",
+      "caution": "「1枚に絞る・装飾を抑える」は単一ソース（海外のLPデザイン解説）、動画の効果は経験則。自動再生動画・GIFはLCPを悪化させ、古いUIの放置は不信感につながるため更新運用を決めておく。",
+      "sources": [
+        {"label": "We Design Landing Pages", "url": "https://wedesignlandingpages.com/blog/saas-lp-no-product-screenshot"},
+        {"label": "ジオコード", "url": "https://www.geo-code.co.jp/webdev/mag/saas-landing-page-basics/"},
+        {"label": "local-mp", "url": "https://local-mp.co.jp/media/columns/saas-lp-design/"},
+        {"label": "flagout", "url": "https://flagout.co.jp/btob-saas-lp-design/"},
+        {"label": "grill", "url": "https://grill.co.jp/marketing-log/10054/"},
+        {"label": "nocoderi", "url": "https://nocoderi.co.jp/2025/05/01/"}
+      ]
+    },
+    {
+      "id": "C-31",
+      "category": "law",
+      "title": "画像内注釈・No.1表記・人物写真の法務リスク",
+      "rule": "注釈を小さくしすぎない、「No.1」等は根拠を表示する、体験談に架空人物写真を使わない。画像内の文字も広告審査で確認される前提で管理する。",
+      "specifics": [
+        "薬機法・景表法の注釈を小さくしすぎると打消し表示として不適切とされるリスク（画像化した「※個人の感想です」等も同様）",
+        "「No.1」リボンなどは根拠の表示がないと景表法上のリスク",
+        "体験談に架空の人物写真を使うことは景表法・ステマ規制の論点",
+        "AI生成の人物画像は商用利用条件や実在人物と誤認されるリスク",
+        "広告審査では画像内の文字もOCRなどで確認される"
+      ],
+      "why": "表示の大きさや根拠の有無そのものが法令上の適否に関わる。",
+      "evidence": "heuristic",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBでも「導入社数No.1」「シェアNo.1」の根拠表示、導入事例の実在性（社名・人物の許諾）が必要。詳細は法務担当の資料で確認する。",
+      "caution": "元調査では法務論点は「詳細は別担当」としており、法令の原典は確認していない。",
+      "sources": [
+        {"label": "leango", "url": "https://leango.co.jp/dejam/blog/article0375/"}
+      ]
+    }
+  ],
+  "debates": [
+    {
+      "topic": "CTAの色（緑・オレンジ・赤のどれが勝つか）",
+      "positions": [
+        "緑・オレンジが効果的（国内記事の多く: Web学、naoq、SwipeKit等）",
+        "普遍的な勝ち色はなく、周囲とのコントラストと孤立で決まる（Mida、CXL）",
+        "赤は目立つから良い／エラーを連想させるから避ける、で意見が割れる"
+      ],
+      "takeaway": "色を指定せず「アクセント色をCTA専用にし背景とのコントラストを確保する」をルールにする。BtoBではコーポレートカラーと被らない1色を決めて全CTAで統一。"
+    },
+    {
+      "topic": "スマホ本文の最小サイズ（14pxか16pxか）",
+      "positions": [
+        "16pxを最低とする派（RDLP、STS Digital等）",
+        "14pxを許容する派",
+        "画像書き出しLPではデータ上のpxと表示pxの混同がさらに混乱を招いている"
+      ],
+      "takeaway": "PCメインのBtoBでは本文16px以上（16〜18px）とし議論を回避する。スマホ流入用も16pxを採用する。"
+    },
+    {
+      "topic": "字間（letter-spacing）の値",
+      "positions": [
+        "本文0.05em派",
+        "本文0〜0.02em派（フォント・ウェイトで最適値が変わる）"
+      ],
+      "takeaway": "0〜0.05emの範囲で、採用フォント（Windows表示含む）で実機確認して決める。"
+    },
+    {
+      "topic": "縦長LP vs FV完結",
+      "positions": [
+        "縦の長さとCVRは無相関、FV完結LPがCVR 1.64倍（WACUL、BtoB 30件）",
+        "縦長のほうがROASが高い（通販系制作会社、1200回以上のA/Bテストと主張）"
+      ],
+      "takeaway": "業態・購買関与度・流入元で答えが変わる。BtoBはWACULのBtoBデータを優先し、FVで価値を完結させたうえで比較検討用の情報を下に網羅する。"
+    },
+    {
+      "topic": "画像LP vs HTML LP",
+      "positions": [
+        "画像LPの運用性（差し替え・A/Bテストの速さ）を重視（制作会社・LPツール側）",
+        "Core Web Vitals・SEO・アクセシビリティの観点からHTML（技術側）"
+      ],
+      "takeaway": "CVRの直接比較データはなく、定説は折衷。BtoB・PCではテキストはHTML、ビジュアル（UI・図解）のみ最適化画像にする。"
+    },
+    {
+      "topic": "強調の量",
+      "positions": [
+        "強調は1割以下・見出しごとに1つ（デザイン系）",
+        "マーカー・赤太字の多用で拾い読みに対応（単品通販の記事LP）"
+      ],
+      "takeaway": "ターゲット（年齢・リテラシー）次第。BtoBでは少数・役割固定（数字と結論のみ）を採用する。"
+    },
+    {
+      "topic": "配色比率の呼び方と比率",
+      "positions": [
+        "70:25:5の5%を「メイン」と呼ぶ（The News Lens）",
+        "5%を「アクセント」と呼ぶ（HP）",
+        "比率は70:25:5と6:3:1が並存"
+      ],
+      "takeaway": "社内デザインシステムでは「役割名（ベース/メイン/アクセント）＋比率」で定義し、アクセント＝CTA専用と明記する。"
+    },
+    {
+      "topic": "「日本人は情報量の多さを好む」",
+      "positions": [
+        "ハイコンテクスト文化説（論理的に逆向きで裏付けなし）",
+        "紙文化の継承・リスク回避・社内事情・和文フォントの技術制約といった複合要因説（いずれも定量検証なし）"
+      ],
+      "takeaway": "BtoBでも比較表・料金・セキュリティ・FAQの網羅性は必要。情報は削らず余白でグループ化して整理する。"
+    },
+    {
+      "topic": "Z型・F型の普遍性",
+      "positions": [
+        "定番の知識として広く流通（F型はNN/g）",
+        "アイトラッキングでは条件で効き方が変わり、配置が配色より優先される（NeUro+）",
+        "スマホ縦1カラムでは適用範囲が限られる"
+      ],
+      "takeaway": "横幅のあるPCのFV・2カラムレイアウトでは有効な前提として使い、絶対視せずヒートマップ等で検証する。"
+    },
+    {
+      "topic": "BtoBでの「青＝信頼」と差別化、フォーム一体型FV",
+      "positions": [
+        "青は定番で信頼を得やすいが競合と同化しやすい",
+        "コーポレートカラーとの一貫性を優先すべき",
+        "フォーム一体型FVは「CV直結」だが「検討初期の訪問者に押しつけ感」とのトレードオフ"
+      ],
+      "takeaway": "コーポレートカラーをメインにしCTA専用アクセントで識別性を確保。フォーム一体型は資料DLなど軽いCVと組み合わせる。"
+    }
+  ]
+}

@@ -1,0 +1,1189 @@
+{
+  "source_file": "G_btob_pc.md",
+  "rules": [
+    {
+      "id": "G-01",
+      "category": "strategy",
+      "title": "読み手（担当者）と決め手（決裁者）の分離",
+      "rule": "LPを読むのは担当者、決めるのは上長・決裁者。URLや資料が上長に転送される前提で、1枚のLPに担当者向けと決裁者向けの2レイヤーを置く。",
+      "specifics": [
+        "担当者向け: 課題への共感と機能／決裁者向け: 金額・効果（ROI）・リスク・導入実績",
+        "ネオマーケティング2026年調査（BtoB稟議関与者540名、2026年8月）: 直近の稟議で差し戻し経験57.2%、過去1年に稟議不通過で導入断念57.8%【要原典確認】",
+        "同調査: 稟議を動かす根拠の上位は「営業提案書」と「自社の実績データ」【要原典確認】",
+        "アイティメディア2023年調査: 約9割が提供会社以外のサイトからも情報収集、8割以上が同僚や上司と情報共有【要原典確認】"
+      ],
+      "why": "稟議の差し戻し・却下理由（なぜ今か、何と比べたか、ROI、失敗リスク）にLPと配布資料の段階で先回りして答えられる。転送しやすさが社内伝播の起点になる。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB LPの設計前提そのもの。各セクションを「担当者の問い」と「決裁者の問い」に割り当てて構成する。",
+      "caution": "少額SaaSや部門決裁で完結する商材は担当者＝決裁者になるため、決裁者向け情報を厚くしすぎずトライアル導線を優先する。",
+      "sources": [
+        {
+          "label": "MarkeZine（ネオマーケティング 稟議実態調査2026）",
+          "url": "https://markezine.jp/news/detail/77609"
+        },
+        {
+          "label": "一創 BtoB LP制作",
+          "url": "https://www.issoh.co.jp/column/details/16288/"
+        },
+        {
+          "label": "財経新聞（アイティメディア調査）",
+          "url": "https://www.zaikei.co.jp/releases/2146159/"
+        },
+        {
+          "label": "funnel-ai 稟議資料",
+          "url": "https://funnel-ai.jp/media/crm-ringi-doc/"
+        }
+      ]
+    },
+    {
+      "id": "G-02",
+      "category": "trust",
+      "title": "稟議キット（社内共有素材）の提供",
+      "rule": "「説明しやすさ」も成果物として扱い、担当者が社内で使える素材をLPからダウンロードできるようにする。",
+      "specifics": [
+        "稟議資料の推奨構造: 課題 → 比較結果 → 投資対効果 → 移行リスク → 運用体制（funnel-ai）【要原典確認】",
+        "素材例: サービス紹介資料（PDF 10〜20枚程度）、競合・従来手段との比較表、ROI試算（シミュレーター／Excelテンプレート）、セキュリティチェックシート回答集、導入スケジュール表、料金表",
+        "詳細検証は2〜3社に絞るのが一般的（ITセレクト）【要原典確認】",
+        "比較表は「候補2〜3社＋現状維持」前提で作ると稟議資料に転記しやすい（推論）"
+      ],
+      "why": "担当者は複数人に同じ説明を繰り返す。資料化しておけば営業不在の場面でも説得が進む。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB特有の要素。資料DLをオファー兼稟議支援として設計する。",
+      "caution": "競合の名指し比較は景表法の比較広告ルール・品位の面でリスクが高い。「従来手段（Excel・紙）との比較」や機能観点別比較にとどめる。",
+      "sources": [
+        {
+          "label": "funnel-ai 稟議資料",
+          "url": "https://funnel-ai.jp/media/crm-ringi-doc/"
+        },
+        {
+          "label": "ITmedia オルタナティブ・ブログ（営業提案書）",
+          "url": "https://blogs.itmedia.co.jp/three-view/2024/04/salesproposal-template.html"
+        },
+        {
+          "label": "Web担当者Forum（Cone 営業資料調査）",
+          "url": "https://webtan.impress.co.jp/n/2026/04/06/52431"
+        },
+        {
+          "label": "ITセレクト 製品選定",
+          "url": "https://www.itmedia.co.jp/itselect/article/news/9374/"
+        }
+      ]
+    },
+    {
+      "id": "G-03",
+      "category": "cta",
+      "title": "検討段階別のオファー設計",
+      "rule": "検討期間は数週間〜数か月。1種類のCTAで受け止めず、検討の温度ごとにCV地点を用意する。",
+      "specifics": [
+        "課題認知・情報収集: お役立ち資料・ホワイトペーパー、録画ウェビナー（マイクロCV、フォーム4〜6項目）",
+        "比較検討: サービス紹介資料DL、料金表DL、事例集、比較資料（中、5〜7項目）",
+        "選定・評価: 無料トライアル、デモ予約、個別相談会、見積もり依頼（本CV、7〜10項目＋日程予約）",
+        "稟議・社内調整: セキュリティ資料、稟議用資料、導入スケジュール（既存リードに送る）",
+        "WACUL（2020年、有効回答47社）: 資料請求・WP DLの件数は受注率の高低で差がなく、差はその後のフォローで出た【要原典確認・母数小】",
+        "ホワイトペーパー実態調査（2026年）: 約63%の企業でDL数増加、WP経由リードの商談化率は約7割の企業で5%未満【要原典確認】",
+        "Navattic（米B2B SaaS 5,625社のCTA分析）: デモ型約40.1%、トライアル型約12.2%。デモはCVR、トライアルはCTRが高い傾向（Martech.org）【海外データ】",
+        "TorchUp: 4つの導入負荷（初期設定、データ連携、権限設計、業務変更）でトライアルかデモ・個別相談かを判断【要原典確認】"
+      ],
+      "why": "温度の低い層は営業されない軽いオファーなら連絡先を出す。温度の高い層に資料DLしか出さないと商談化までが長引く。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoBのCTA設計の中核。オファーの段階とフォーム項目数をセットで設計する。",
+      "caution": "広告LP（特にリスティング）は1LP・1オファーが原則。複数オファーはサービスサイトやオーガニック流入LP向きで、広告LPは「主CTA＋控えめな副CTA1つ」まで。",
+      "sources": [
+        {
+          "label": "Web担当者Forum（WACUL 資料請求・WP 47社）",
+          "url": "https://webtan.impress.co.jp/n/2020/09/18/37532"
+        },
+        {
+          "label": "PR TIMES（ホワイトペーパー実態調査2026）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000166.000149156.html"
+        },
+        {
+          "label": "Navattic",
+          "url": "https://navattic.com/blog/trial-demo-product-tour"
+        },
+        {
+          "label": "Martech.org",
+          "url": "https://martech.org/free-trial-vs-demo-whats-more-effective-in-b2b-saas-ads"
+        },
+        {
+          "label": "テレ東プラス（TorchUp）",
+          "url": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/305193.html"
+        },
+        {
+          "label": "stock-sun BtoBホワイトペーパー",
+          "url": "https://stock-sun.com/column/btob-company-white-paper/"
+        }
+      ]
+    },
+    {
+      "id": "G-04",
+      "category": "cta",
+      "title": "主CTA＋副CTAの二層構成",
+      "rule": "主CTA（本CV: 資料請求・デモ予約）と副CTA（マイクロCV: 料金表DL・録画ウェビナー）を、見た目の強弱をつけて最大2つ並べる。",
+      "specifics": [
+        "主CTA: 塗りボタン（ブランドのアクセント色）／副CTA: アウトラインかテキストリンク。並べるのは最大2つ（経験則）",
+        "文言は「今すぐ申し込む」より「資料をダウンロード（無料）」「3分でわかるサービス資料」のように行動と中身を示す（kwm、start-link）【要原典確認】",
+        "SaaS LPは「1サービス・1目的」に絞り、次の一歩（資料請求、無料トライアル）を促すページ（onamae.com）"
+      ],
+      "why": "検討初期の訪問者が多いBtoBでは、強いCTAだけだと「まだ早い」と感じた層がそのまま離脱する。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "CTAコンポーネントを primary（塗り）／secondary（アウトライン）の2種で定義する。",
+      "caution": "マイクロCVのリードは商談化率が低い。KPIはCV数ではなく商談化率・受注で見る。",
+      "sources": [
+        {
+          "label": "kwm LPヘッダー",
+          "url": "https://www.kwm.co.jp/blog/lp-header"
+        },
+        {
+          "label": "start-link BtoB LP最適化ガイド",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/btob-lp-optimization-guide"
+        },
+        {
+          "label": "onamae.com SaaS LP",
+          "url": "https://www.onamae.com/business/article/335567/"
+        }
+      ]
+    },
+    {
+      "id": "G-05",
+      "category": "strategy",
+      "title": "セルフサーブで自己完結できる情報量",
+      "rule": "買い手は営業接触前に自分で調べを進める。料金感・事例・デモ映像・セキュリティ情報までLP上で自己完結できるようにする。",
+      "specifics": [
+        "Gartner（2025年6月発表、B2Bバイヤー632名）: 61%が営業担当者を介さない購買体験を好む【海外データ・要原典確認】",
+        "同: 73%が的外れなアプローチをしてくる売り手を意図的に避ける【海外データ・要原典確認】"
+      ],
+      "why": "「資料を落とすとすぐ電話が来る」警戒がフォーム送信を妨げる。情報の自己完結性を上げると本CVの質が上がる。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "営業を排除せず「呼べば来る」状態にしつつ、判断材料はLP上で先に出す。",
+      "caution": "日本の高額商材では営業担当者が情報源の最上位という国内調査もある。IDEATECH調査ではDL直後のテレアポは逆効果との指摘あり【要原典確認】。",
+      "sources": [
+        {
+          "label": "Gartner（2025年6月）",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience"
+        },
+        {
+          "label": "ITmedia オルタナティブ・ブログ（Gartner解説）",
+          "url": "https://blogs.itmedia.co.jp/business20/2025/07/b2b.html"
+        }
+      ]
+    },
+    {
+      "id": "G-06",
+      "category": "structure",
+      "title": "BtoB LPの標準セクション順",
+      "rule": "ヘッダー → FV → 課題 → 解決策 → 機能・特徴 → 導入効果 → 事例（＋中間CTA） → 料金 → 導入の流れ・サポート → セキュリティ → FAQ → 最終CTA → 会社情報。担当者の問いから決裁者の問いへ順に並べる。",
+      "specifics": [
+        "1 ヘッダー: ロゴ、アンカーナビ3〜5項目、CTA 1〜2個、追従",
+        "2 FV: 2カラム（左コピー＋CTA、右プロダクトUI）、下部に導入社数・継続率・ロゴ帯",
+        "3 課題提起: 「こんなお悩みありませんか」3〜4項目、ペルソナの業務名で書く",
+        "4 解決策・コンセプト: 1文と図／5 主要機能・特徴: 3〜6個、スクリーンショットと説明を交互配置",
+        "6 導入効果・数値: 削減時間・削減コストなど定量KPI／7 導入事例: 業種・規模・課題・定量効果、ロゴと担当者写真＋中間CTA",
+        "8 料金（公開・レンジ表示・料金表DL）／9 導入の流れ（3〜5ステップ＋期間目安）＋サポート体制",
+        "10 セキュリティ・認証／11 FAQ（アコーディオン6〜12問）／12 最終CTA（資料DLフォーム埋め込みも多い）／13 会社情報・フッター",
+        "start-linkのテンプレートでは事例は2〜3社が目安【要原典確認】"
+      ],
+      "why": "担当者の「自分の課題か」から決裁者の「安全か・いくらか」まで、問いの順番に沿っている。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoB・PC LPのページテンプレートとしてそのまま採用できる。",
+      "caution": "長く作ること自体に価値はない（WACUL: 長さとCVRの相関ほぼなし）。FVで完結させ、下部は「辞書」と位置づける。",
+      "sources": [
+        {
+          "label": "start-link BtoB LP最適化ガイド",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/btob-lp-optimization-guide"
+        },
+        {
+          "label": "一創 BtoB LP制作",
+          "url": "https://www.issoh.co.jp/column/details/16288/"
+        },
+        {
+          "label": "funnel-ai BtoB LPワイヤー",
+          "url": "https://funnel-ai.jp/media/btob-lp-wireframe-cvr-improvement/"
+        },
+        {
+          "label": "onamae.com SaaS LP",
+          "url": "https://www.onamae.com/business/article/335567/"
+        },
+        {
+          "label": "ferret One LPO資料",
+          "url": "https://ferret-one.com/__/download/60b45889ae9af85c85ddec3a/ferretOne-LPO.pdf"
+        }
+      ]
+    },
+    {
+      "id": "G-07",
+      "category": "strategy",
+      "title": "長さよりFVの完結性",
+      "rule": "LPの長さ自体はCVRと相関しない。FVだけで「何のサービスか・誰向けか・CTA」をそろえ、下部は検討を深める層の参照用とする。",
+      "specifics": [
+        "WACUL（2019年、B2B LP 30件ランダム抽出）: ページの長さとCVRの相関はほぼなし（相関係数 約-0.23）【要原典確認・母数小】",
+        "同: FVで完結しているLPはそうでないLPよりCVRが1.64倍【要原典確認・母数小】",
+        "WACUL（2020年、B2Bサイト21件）: 直帰率38.2%、直行CV率58.0%【要原典確認・母数小】"
+      ],
+      "why": "すでに興味を持った人を迷わせずCVさせることが、BtoBの成果の中心だから。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "FVを最優先で設計し、下部セクションは決裁者向けの参照情報として置く。",
+      "caution": "「縦長LPは不要」と読むのは誤り。一社の調査で母数が小さく、決定的な証拠ではない。",
+      "sources": [
+        {
+          "label": "Web担当者Forum（WACUL B2B LP 30件）",
+          "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"
+        },
+        {
+          "label": "ECのミカタ（WACUL B2B LP）",
+          "url": "https://ecnomikata.com/ecnews/24023/"
+        },
+        {
+          "label": "Web担当者Forum（WACUL B2Bサイト21件）",
+          "url": "https://webtan.impress.co.jp/n/2020/08/19/37145"
+        }
+      ]
+    },
+    {
+      "id": "G-08",
+      "category": "fv",
+      "title": "FVの必須要素",
+      "rule": "FVで「誰の・どんな課題を・どう解決するサービスか」と「次の行動」を完結させる。",
+      "specifics": [
+        "必須: サービス名とカテゴリ（例: 「クラウド人事労務ソフト」）",
+        "ベネフィットのコピー: 30字前後の見出し＋60〜80字のサブコピー",
+        "主CTA（＋副CTA）、実績の数字（導入社数・継続率・シェア。注記つき）、ロゴ帯（6〜10社）",
+        "WACUL: FVでサービス名・概要・CTAボタンがそろうLPほどCVRが高い傾向【要原典確認】",
+        "「誰に」を明示すると対象顧客が自分ごととして読む（coconala ほか）"
+      ],
+      "why": "指名検索や広告から来た訪問者の多くは、スクロール前に「対象内かどうか」を判断する。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoCのFV完結にカテゴリ名と「誰向けか」を足して使う。",
+      "caution": "「No.1」「シェアトップ」は調査機関・時期・対象範囲の注記が必須（景表法・優良誤認）。継続率は算出方法（金額か社数か、期間）を注記する。",
+      "sources": [
+        {
+          "label": "Web担当者Forum（WACUL B2B LP 30件）",
+          "url": "https://webtan.impress.co.jp/n/2019/10/28/34329"
+        },
+        {
+          "label": "ECのミカタ（WACUL B2B LP）",
+          "url": "https://ecnomikata.com/ecnews/24023/"
+        },
+        {
+          "label": "Web担当者Forum（WACUL B2Bサイト21件）",
+          "url": "https://webtan.impress.co.jp/n/2020/08/19/37145"
+        },
+        {
+          "label": "coconala ブログ",
+          "url": "https://coconala.com/blogs/3851/784450"
+        }
+      ]
+    },
+    {
+      "id": "G-09",
+      "category": "trust",
+      "title": "導入企業ロゴ帯と導入社数",
+      "rule": "ロゴは導入の事実を示す社会的証明。FV直下に並べ、事例や定量効果と組み合わせて説得力を出す。",
+      "specifics": [
+        "FV直下に横一列のロゴ帯（PCで6〜10社）。グレースケールで統一するのが慣例（統一は経験則）",
+        "業種別に並べ替えるか、訪問者の業種に近い企業を前に出す",
+        "導入社数は「○○社以上」＋時点の注記",
+        "ロゴ単体の効果を示す国内の定量データは見つからなかった"
+      ],
+      "why": "稟議では同業他社・大手での実績が通りやすい（稟議の根拠の上位が「実績データ」）。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "個人の口コミの代わりに企業ロゴ・導入社数で社会的証明を示す。",
+      "caution": "ロゴ掲載には顧客の許諾が必要。取れない場合は「業種名＋規模」で匿名表記する。",
+      "sources": [
+        {
+          "label": "funnel-ai LP CVR",
+          "url": "https://funnel-ai.jp/media/lp-cvr/"
+        },
+        {
+          "label": "start-link CVR改善",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/cvr-improvement-btob-15"
+        },
+        {
+          "label": "MarkeZine（ネオマーケティング 稟議実態調査2026）",
+          "url": "https://markezine.jp/news/detail/77609"
+        }
+      ]
+    },
+    {
+      "id": "G-10",
+      "category": "trust",
+      "title": "導入事例カード（業種・規模・定量効果）",
+      "rule": "「自社と似た会社が、どんな課題を、どれだけ改善したか」を数値で示し、業種・規模で探せるようにする。",
+      "specifics": [
+        "WACUL Lab（BtoB SaaSの事例ページ調査）: 事例12件超でCVRが急上昇、最低12件推奨。30件超で1件あたりの改善は逓減【要原典確認】",
+        "同: 事例の近くに資料請求導線を置き、業界・課題別に探せるUIを用意することを提言",
+        "LP内は2〜3社をカード表示し、「事例をもっと見る（業種別）」で事例一覧か事例集PDF DLへつなぐ",
+        "カード要素: 企業ロゴ、業種、従業員規模、導入前の課題（1行）、定量効果（大きな数字。例「工数 70%削減」）、担当者の顔写真・役職・コメント",
+        "ベーシック調査（2025年、BtoBマーケ担当者330名）: 約8割が導入事例でROIを実感。事例の記事広告は平均滞在時間2倍以上との報告【要原典確認】"
+      ],
+      "why": "稟議では同規模・同業での成功が最も強い材料になり、数字は社内資料にそのまま転記できる。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoCの体験談を「役職・企業名・定量成果つきの事例」に置き換える。",
+      "caution": "「12件」はWACULの単一調査で、1枚のLPではなくサイト全体（事例一覧）の件数と読むのが妥当。",
+      "sources": [
+        {
+          "label": "MarkeZine（WACUL Lab SaaS事例数）",
+          "url": "https://markezine.jp/news/detail/30744"
+        },
+        {
+          "label": "みんかぶ（WACUL Lab）",
+          "url": "https://minkabu.jp/news/4169519"
+        },
+        {
+          "label": "Web担当者Forum（ベーシック調査）",
+          "url": "https://webtan.impress.co.jp/r/prtimes/items/000000604.000006585"
+        },
+        {
+          "label": "Web担当者Forum 導入事例ページ",
+          "url": "https://webtan.impress.co.jp/u/2020/04/20/35835"
+        }
+      ]
+    },
+    {
+      "id": "G-11",
+      "category": "structure",
+      "title": "料金の公開・非公開の判断",
+      "rule": "顧客規模で決める。SMB向け・セルフサーブなら公開、エンタープライズ向けなら下限価格の提示か料金表DLのハイブリッド。",
+      "specifics": [
+        "海外分析（2018年、SaaS 250社）: 約80%が具体的な料金を非公開（古いデータ）【要原典確認】",
+        "非公開の理由: 安さだけで比較されるのを避ける、値引きの柔軟性、プランが複雑",
+        "中間策: 「月額○万円〜」の下限表示、初期費用＋月額の内訳だけ公開、料金表DL（本CVへの入口にもなる）",
+        "評価は受注率・商談期間・リード品質・獲得コストで四半期ごとに見直す",
+        "国内の公開・非公開別の定量データは見つからなかった"
+      ],
+      "why": "予算感の不一致による無駄な商談を減らせる。決裁者は金額がないと判断を始められない。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "料金セクションは「公開／レンジ表示／料金表DL」の3パターンを用意しておく。",
+      "caution": "「お問い合わせください」だけで終わるとSMBの見込み客は離脱しやすい。非公開なら料金表DLのマイクロCVに変える。",
+      "sources": [
+        {
+          "label": "SaaStr",
+          "url": "https://www.saastr.com/dear-saastr-why-do-so-many-b2b-vendors-not-show-prices-for-enterprise-plans"
+        },
+        {
+          "label": "G2",
+          "url": "https://learn.g2.com/software-pricing-transparency"
+        },
+        {
+          "label": "Nexaflow",
+          "url": "https://nexaflow.io/blog/pricing/pricing-transparency-strategy"
+        },
+        {
+          "label": "クロス・マーケティング BtoB価格設定",
+          "url": "https://www.cross-m.co.jp/report_all/btob-pricing-strategy"
+        }
+      ]
+    },
+    {
+      "id": "G-12",
+      "category": "trust",
+      "title": "セキュリティ・認証セクション",
+      "rule": "情報システム部門と稟議の審査を通すため、セキュリティを独立したセクション（または専用ページ）として出す。",
+      "specifics": [
+        "認証候補: ISMS（ISO/IEC 27001）、ISO/IEC 27017・27018、プライバシーマーク（JIS Q 15001）、SOC2 Type2、ISMAP（官公庁向け）",
+        "機能面: 通信・保存データの暗号化、IPアドレス制限、SSO/SAML、2要素認証、権限管理、ログ監査、データセンター所在国、稼働率（SLA）",
+        "認証マークはアイコン＋取得範囲＋登録番号で示す",
+        "「セキュリティチェックシート回答済み資料」をDL可能にする（個別回答はベンダー負担が大きく、標準回答の公開が推奨されている）"
+      ],
+      "why": "導入可否の最終関門が情報システム部門のチェックであることが多く、先に出せば稟議の差し戻しを減らせる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "BtoB固有の必須セクション。認証バッジのコンポーネントを用意する。",
+      "caution": "認証は導入の必須条件とは限らない（浜松市のチェックリストは参考扱い）。取得範囲が一部に限られる場合は正直に書く。",
+      "sources": [
+        {
+          "label": "ITreview SaaSセキュアチェック",
+          "url": "https://www.itreview.jp/saas-securecheck/products/salesforce-sales-cloud"
+        },
+        {
+          "label": "Docswell セキュリティ講演資料",
+          "url": "https://docswell.com/slide/5MXY1W/7RG91E4K/download"
+        },
+        {
+          "label": "浜松市 ASP・SaaSチェックリスト",
+          "url": "https://www.city.hamamatsu.shizuoka.jp/documents/171272/09_aspsaaschekkrisuto.pdf"
+        }
+      ]
+    },
+    {
+      "id": "G-13",
+      "category": "structure",
+      "title": "導入ステップとサポート体制",
+      "rule": "導入後の不安（移行の手間、定着、社内教育）を時間軸と担当体制で見せる。",
+      "specifics": [
+        "3〜5ステップ（お問い合わせ → ヒアリング → デモ・トライアル → 契約 → 初期設定支援 → 運用開始）",
+        "各ステップに期間の目安（例: 最短2週間）",
+        "サポートは「専任CS、チャット・電話、ヘルプセンター、オンボーディング研修」をアイコンで示す"
+      ],
+      "why": "稟議で問われる「移行リスク」と「運用体制」への回答になる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "稟議資料の構造（移行リスク→運用体制）と対応させて配置する。",
+      "caution": "「最短○日」は条件を注記する。",
+      "sources": [
+        {
+          "label": "funnel-ai 稟議資料",
+          "url": "https://funnel-ai.jp/media/crm-ringi-doc/"
+        },
+        {
+          "label": "start-link BtoB LP最適化ガイド",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/btob-lp-optimization-guide"
+        }
+      ]
+    },
+    {
+      "id": "G-14",
+      "category": "structure",
+      "title": "FAQと会社情報",
+      "rule": "FAQは導入可否の判断に必要な疑問に絞り、会社情報で運営主体の実在性を示す。",
+      "specifics": [
+        "FAQは6〜12問（料金・契約期間・解約、最低利用人数、既存システム連携、データ移行、セキュリティ、サポート時間、トライアル条件）",
+        "アコーディオンにし、最初の1〜2問だけ開いておく",
+        "会社情報: 社名、所在地、設立、代表者、資本金、上場区分、認証"
+      ],
+      "why": "担当者が上長から受ける質問への想定回答集になる。BtoCのFAQ（不安解消）の役割がそのまま転用できる。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "稟議の想定問答として、セキュリティ・契約・連携を厚くする。",
+      "caution": "回答が「お問い合わせください」ばかりのFAQは逆効果（経験則）。",
+      "sources": [
+        {
+          "label": "start-link BtoB LP最適化ガイド",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/btob-lp-optimization-guide"
+        },
+        {
+          "label": "onamae.com SaaS LP",
+          "url": "https://www.onamae.com/business/article/335567/"
+        }
+      ]
+    },
+    {
+      "id": "G-15",
+      "category": "form",
+      "title": "フォーム項目は最小限、質は後工程で取る",
+      "rule": "項目数はリードの量と質のつまみだが、質の判定は後工程・エンリッチメントでもできるため、まず項目を減らすのが定説。",
+      "specifics": [
+        "国内BtoBコラム: 必須項目は会社名・氏名・メール・種別・内容の5つ程度が基準。部署・役職・従業員数は必須にしない【要原典確認】",
+        "WACUL: フォーム通過後（サンクスページ）のアンケートに約6割が回答。必須でない項目は送信後に回す【要原典確認・自社データ】",
+        "Clearbit事例: Gongがフォームを短くし裏側で企業情報を補完・振り分ける方式に変え、デモ申込CVが70%増【海外・ベンダー事例】",
+        "用途（資料請求・問い合わせ・セミナー申込）ごとにフォームを分け、項目と通知先を変える",
+        "EFO記事: 離脱要因「項目数が多すぎる」35%（出典不明確）"
+      ],
+      "why": "項目数は離脱要因の上位で、質の情報は後から取れる。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "BtoCのEFO最小主義をそのまま使い、会社名などBtoB必須項目だけ足す。",
+      "caution": "営業リソースが少なく全リードに架電できない場合は、従業員規模や導入時期を必須にして絞る判断もありうる（経験則）。",
+      "sources": [
+        {
+          "label": "MarkeZine（WACUL フォーム）",
+          "url": "https://markezine.jp/news/detail/31320"
+        },
+        {
+          "label": "才流 Speaker Deck（フォームページ作成・改善のポイント）",
+          "url": "https://speakerdeck.com/sairu_inc/btobsaitonohuomupezizuo-cheng-gai-shan-nopointo"
+        },
+        {
+          "label": "Clearbit",
+          "url": "https://clearbit.com/blog/lead-forms"
+        },
+        {
+          "label": "ZoomInfo",
+          "url": "https://pipeline.zoominfo.com/marketing/web-form-optimization"
+        },
+        {
+          "label": "start-link EFO",
+          "url": "https://start-link.jp/hubspot-ai/btob-marketing/website-cro/efo-form-optimization-20"
+        }
+      ]
+    },
+    {
+      "id": "G-16",
+      "category": "form",
+      "title": "オファー別の推奨項目セット",
+      "rule": "フォーム項目数はオファーのハードルに比例させる。",
+      "specifics": [
+        "ホワイトペーパー・お役立ち資料: 会社名、氏名、会社メール、（電話番号）、（従業員規模プルダウン）。4〜5項目",
+        "サービス資料DL: 上記＋部署・役職（プルダウン）、電話番号。5〜7項目",
+        "デモ・相談・トライアル: 上記＋導入検討時期、課題（チェックボックス）、自由記述（任意）、日程予約。7〜10項目",
+        "共通: 確認画面を挟まない。フォームページではヘッダー・フッターのリンクを外し、「何のフォームか」の見出しは残す",
+        "最初の項目は迷わず答えられるもの（会社名・メール）。氏名は1欄か姓・名横並び。役職・従業員規模はプルダウン",
+        "才流 Speaker Deck抜粋でも「入力内容確認のページは作らない」「ヘッダーやフッターのリンクを外す」【要原典確認】",
+        "項目の配分は経験則"
+      ],
+      "why": "離脱を減らしつつ、営業が最低限必要とする連絡先と振り分け情報は確保できる。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "フォームコンポーネントをオファー3段階のプリセットとして定義する。",
+      "caution": "電話番号を必須にするかは議論が分かれ、架電前提の組織かどうかで決まる。",
+      "sources": [
+        {
+          "label": "才流 Speaker Deck（フォームページ作成・改善のポイント）",
+          "url": "https://speakerdeck.com/sairu_inc/btobsaitonohuomupezizuo-cheng-gai-shan-nopointo"
+        },
+        {
+          "label": "Web担当者Forum「勝手にEFO分析」",
+          "url": "https://webtan.impress.co.jp/e/2015/04/17/17004"
+        },
+        {
+          "label": "MarkeZine（WACUL フォーム）",
+          "url": "https://markezine.jp/news/detail/31320"
+        }
+      ]
+    },
+    {
+      "id": "G-17",
+      "category": "form",
+      "title": "フリーメールは一律に弾かず段階運用",
+      "rule": "フリーメールは一律に弾かずフラグを付けて別扱いにする。ホワイトペーパーでは許可し、デモ・見積もりでは会社ドメインを要求する。",
+      "specifics": [
+        "HubSpotはフォーム設定で無料メールプロバイダーや特定ドメインをブロック可能",
+        "Marketoはフリーメールのドメインを条件にアラート・削除などの処理を組める（競合ドメインにも適用可）",
+        "弾く場合は入力時のエラー文で「会社のメールアドレスをご入力ください」と明示し、送信後に黙って捨てない",
+        "フォーム営業対策: 受信後にフリーメール、URL件数、テンプレ文面などでフラグを立てて隔離する運用",
+        "国内でCVRや商談化率への影響を測ったデータは見つからなかった"
+      ],
+      "why": "個人事業主・小規模企業・個人Gmailで調べる担当者もおり、一律に弾くと取りこぼす。一方でデモ枠を競合や営業メールに消費されるのは防げる。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "オファーの段階ごとにドメイン制限の強さを変える。",
+      "caution": "士業や中小企業向け商材では顧客自身がフリーメールを使うことが多く、弾くと母集団を失う。",
+      "sources": [
+        {
+          "label": "HubSpot ナレッジベース",
+          "url": "https://knowledge.hubspot.com/ja/forms/block-form-submissions-from-specific-email-domains"
+        },
+        {
+          "label": "Marketo コミュニティ",
+          "url": "https://experienceleaguecommunities.adobe.com/marketo-japan-31/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%85%A5%E5%8A%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E7%89%B9%E5%AE%9A%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E5%85%A5%E5%8A%9B%E5%88%B6%E9%99%90%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B%E6%96%B9%E6%B3%95-233908"
+        },
+        {
+          "label": "funnel-ai フォーム営業ブロック",
+          "url": "https://funnel-ai.jp/media/contact-form-sales-block/"
+        },
+        {
+          "label": "契約ウォッチ",
+          "url": "https://keiyaku-watch.jp/download/01012_32/"
+        }
+      ]
+    },
+    {
+      "id": "G-18",
+      "category": "measure",
+      "title": "MA連携とリード属性の記録",
+      "rule": "LPのフォームはMAのネイティブ／連携フォームで受け、流入元・閲覧ページ・DL資料をリード属性として記録する。",
+      "specifics": [
+        "隠しフィールドで utm_source、utm_campaign、LP名、オファー名を渡す",
+        "資料DLは「サンクスページで即DL表示」と「メールでDLリンク送付」を併用（メール到達で連絡先の正しさを確認）",
+        "広告流入から受注までをID（GCLIDなど）で突き合わせないと、A/Bテストが「クリックされやすいデザイン」の選別に終わる（aurant）【要原典確認】",
+        "ウェビナーは視聴ログ（視聴時間）をMA・SFAに連携し検討度の判断に使う（Salesforce）"
+      ],
+      "why": "BtoBのLP評価はCV数ではなく商談化率・受注率で行う必要があり、その前提がデータ連携だから。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "LP設計時にフォームの隠しフィールド仕様まで決めておく。",
+      "caution": "埋め込みフォームはMA側の制約を受けやすく（iframe型はCSSが効かない場合あり）、「MAフォームの上書きCSS」をトークンとして用意するとよい（経験則）。",
+      "sources": [
+        {
+          "label": "aurant",
+          "url": "https://aurant-technologies.com/?p=3273"
+        },
+        {
+          "label": "Salesforce",
+          "url": "https://www.salesforce.com/jp/small-business/btob-marketing/"
+        },
+        {
+          "label": "ferret One MA紹介資料",
+          "url": "https://ferret-one.com/__/download/63bf637bd4c47d26d1e3893c/ferret%20One%20MA-ご紹介資料.pdf"
+        }
+      ]
+    },
+    {
+      "id": "G-19",
+      "category": "form",
+      "title": "フォーム送信直後のカレンダー予約",
+      "rule": "本CV（デモ・相談）のフォーム送信直後に、その場で日程予約まで完了させる。条件に合うリードにだけ出し分ける。",
+      "specifics": [
+        "immedio: 条件（企業規模など）に合うリードにだけ送信直後のポップアップで日程調整を出す。ベンダー公表値で商談化率を最大33%向上【ベンダーPR・要原典確認】",
+        "導入事例: タイミーのSDR商談化率が最大97.8%（導入前は全体46%）、rakumoは商談数が初年度に144%【ベンダーPR・要原典確認】",
+        "実装パターン: (a) フォーム下にカレンダー埋め込み、(b) サンクスページにカレンダー、(c) 条件分岐のモーダル",
+        "資料DLフォームでは (b) か (c) を使い、DL完了を優先する"
+      ],
+      "why": "資料を渡してから電話までのタイムラグで温度が下がりつながらなくなる。予約を即時に確定させればそのロスが消える。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "本CVフォームのサンクス画面に日程予約を組み込む設計を標準にする。",
+      "caution": "数値はベンダー自社発表のみで独立検証はない。全リードに出すと情報収集段階の人には負担になるため、規模・検討時期・相談希望で出し分ける。",
+      "sources": [
+        {
+          "label": "Web担当者Forum（immedio PR）",
+          "url": "https://webtan.impress.co.jp/r/prtimes/items/000000235.000106428"
+        },
+        {
+          "label": "Web担当者Forum（immedio PR 2）",
+          "url": "https://webtan.impress.co.jp/r/prtimes/items/000000240.000106428"
+        },
+        {
+          "label": "アイミツSaaS",
+          "url": "https://saas.imitsu.jp/cate-scheduling-tool/service/4385"
+        },
+        {
+          "label": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/401/4401636/"
+        }
+      ]
+    },
+    {
+      "id": "G-20",
+      "category": "layout",
+      "title": "PCファースト＋SP両対応",
+      "rule": "BtoBの最終CVと社内共有はPCで行われやすいが検討段階のSP閲覧も多い。PCファーストでデザインし、SPでも破綻しないことを品質基準にする。",
+      "specifics": [
+        "ITコミュニケーションズ調査（2018年、意思決定関与者445名）: 検討段階でのSPによるWebサイト閲覧が約5割（49.7%）【要原典確認・古い】",
+        "BtoBサービス提供企業の注力先: PCのみ82%、PCとSPの両方14%（企業側の施策重点で閲覧比率ではない）【要原典確認】"
+      ],
+      "why": "移動中にSPで見つけ、社内のPCで読み込み・CV・共有するクロスデバイス行動に合う。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "設計の主役はPC、SPは最低限CVできることを必須の品質基準として扱う。",
+      "caution": "SNS広告（Facebook・LinkedIn・X）経由のLPはSP比率が高くなりやすい。流入チャネルごとに実測し、SP主体なら優先度を入れ替える。",
+      "sources": [
+        {
+          "label": "MarkeZine（ITコミュニケーションズ調査）",
+          "url": "https://markezine.jp/news/detail/30175"
+        },
+        {
+          "label": "NewsCast",
+          "url": "https://newscast.jp/smart/news/0888048"
+        },
+        {
+          "label": "ECのミカタ（デバイス注力先）",
+          "url": "https://ecnomikata.com/pr/13074/"
+        },
+        {
+          "label": "Web担当者Forum クロスデバイス",
+          "url": "https://webtan.impress.co.jp/u/2020/06/29/36538"
+        }
+      ]
+    },
+    {
+      "id": "G-21",
+      "category": "layout",
+      "title": "「BtoBはPC7割・SP3割」は俗説",
+      "rule": "定番の「BtoBサイトはPC 7割・SP 3割」という比率は一次出典が見つからない。前提にせず、自社データで確認する。",
+      "specifics": [
+        "一次出典は見つからなかった（俗説扱い）",
+        "参考になるのは検討段階のSP閲覧約5割（2018年）や企業の注力先（PCのみ82%）といった別の指標のみ"
+      ],
+      "why": "根拠のない比率でSP対応の優先度を下げると、SPで「見つける」段階を取りこぼす。",
+      "evidence": "myth",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "デバイス比率は流入チャネル別にGA4などで実測して判断する。",
+      "sources": [
+        {
+          "label": "MarkeZine（ITコミュニケーションズ調査）",
+          "url": "https://markezine.jp/news/detail/30175"
+        },
+        {
+          "label": "ECのミカタ（デバイス注力先）",
+          "url": "https://ecnomikata.com/pr/13074/"
+        }
+      ]
+    },
+    {
+      "id": "G-22",
+      "category": "layout",
+      "title": "想定ビューポートとコンテンツ幅",
+      "rule": "1920×1080が最多だが、1366〜1536px級のノートPCでもFVのCTAが見えることを確認する。コンテンツ幅は1080〜1200px。",
+      "specifics": [
+        "StatCounter（日本のデスクトップ、2026年7月）: 1920×1080 23.32%、1536×864 7.5%、2560×1440 5.85%、1366×768 4.36%【要原典確認・月ごとに変動】",
+        "1536×864は1920×1080のノートを表示倍率125%で使うケースに当たり、実CSS幅は1536px級が多いと考えるのが妥当（推論）",
+        "検証すべきビューポート: 1280 / 1366 / 1440 / 1536 / 1920",
+        "1366×768ではブラウザUIを引くと表示領域は約650〜680px。FVの主要要素（見出し・CTA・実績）はこの高さに収める（推論、経験則）",
+        "max-width 1080〜1200px、左右余白は最低24〜40px。背景色・画像はフルブリード、テキストは中央コンテナ",
+        "ブレークポイント例: 1200 / 992 / 768 / 576px"
+      ],
+      "why": "大画面で行が伸びすぎると読みにくく、小さいノートPCではFVのCTAが折り返しより下に落ちる。その両方を防ぐ。",
+      "evidence": "data",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "PCメインLPのグリッド・コンテナ幅のトークンとしてそのまま使う。",
+      "caution": "1080〜1200pxは業界慣習で公的基準ではない。StatCounterはスマホ相当の解像度が混ざることもあり、最終的には自社GA4で確認する。",
+      "sources": [
+        {
+          "label": "StatCounter",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/japan"
+        },
+        {
+          "label": "Zenn コンテンツ幅",
+          "url": "https://zenn.dev/waka25/articles/ecfa01453ecf1e"
+        },
+        {
+          "label": "All About",
+          "url": "https://allabout.co.jp/gm/gc/454493/3"
+        },
+        {
+          "label": "Seahawk Media",
+          "url": "https://seahawkmedia.com/ja/"
+        }
+      ]
+    },
+    {
+      "id": "G-23",
+      "category": "type",
+      "title": "PC本文タイポグラフィ（16px・40字以内）",
+      "rule": "本文はブラウザ標準の16pxを基準にし、日本語横組みは1行35〜40字以内、行間1.7〜1.9にする。",
+      "specifics": [
+        "本文16px（PCでは16〜18px）、補足文14px、注記は12px以上",
+        "行長: 1行あたり全角35〜40字以内。JLREQは横組みで最大40字程度、WCAG（1.4.8）はCJKで40字以内",
+        "16pxで40字なら本文の段は最大約640px。1200pxのコンテナを本文だけで使い切らない",
+        "行間: 日本語本文1.7〜1.9（行長が長いほど広げる）、見出し1.3〜1.5（具体値は経験則）",
+        "見出しの目安（PC）: H1 32〜44px、H2 28〜36px、H3 20〜24px（経験則）"
+      ],
+      "why": "行が長すぎると行頭に戻るときに目が迷う。BtoBは読み込む量が多く、読みやすさが離脱率に直結する。",
+      "evidence": "consensus",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "タイプスケールと本文の段幅（max 約640px）をトークン化する。",
+      "caution": "「16px・35字・1.8」を一体で推奨した一次資料はなく、要素ごとの根拠を組み合わせたもの。",
+      "sources": [
+        {
+          "label": "JLREQ・WCAG（行長）",
+          "url": "https://github.com/w3c/jlreq-d/discussions/110"
+        },
+        {
+          "label": "web.dev タイポグラフィ",
+          "url": "https://web.dev/learn/accessibility/typography?hl=ja"
+        },
+        {
+          "label": "環境省 ウェブサイト作成ガイドライン",
+          "url": "https://www.env.go.jp/other/gyosei-johoka/web_gl/02_2.html"
+        }
+      ]
+    },
+    {
+      "id": "G-24",
+      "category": "fv",
+      "title": "2カラムFVと実際のプロダクトUI",
+      "rule": "FVは左にコピー・CTA・実績、右にプロダクトの実際の画面を置く。BtoB SaaSでは「実際にどう見えるか」を見せることが期待されている。",
+      "specifics": [
+        "比率はテキスト5：ビジュアル7、または1：1（経験則）",
+        "CTAは左カラムのコピー直下に置く（F型の視線の始点）",
+        "Baymard: テストしたSaaS販売サイトはすべてスクリーンショットか動画でUIを提示【海外・要原典確認】",
+        "UIはブラウザ・PCフレームに入れ、要所に注釈（吹き出し）、架空データで見せる。簡略化した「デフォルメUI」も可",
+        "動画デモ: FVでは5〜15秒のミュートループ（自動再生・無音・字幕）。詳しいデモ（1〜3分）は機能セクションか「デモ動画を見る」モーダルに（経験則）"
+      ],
+      "why": "画面を見せることで、担当者は自社で使えるかを想像でき、決裁者は現場で回るかを判断できる。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "PC FVの標準レイアウトとして採用する。",
+      "caution": "動画はLCPが悪化しやすく、ポスター画像・遅延読み込み・圧縮が必須。UIのない商材（コンサル、人材、製造業の部材など）は人物写真・図解・成果の数字を主役にする。",
+      "sources": [
+        {
+          "label": "Baymard",
+          "url": "https://baymard.com/blog/highlight-saas-ui"
+        },
+        {
+          "label": "Seedance",
+          "url": "https://www.seedance.tv/ja/blog/seedance-saas-hero-videos-2026"
+        },
+        {
+          "label": "Framia",
+          "url": "https://framia.converge.ai/page/ja-JP/blog/saas-demo-seisaku-gaido"
+        },
+        {
+          "label": "Insivia",
+          "url": "https://insivia.com/saas-screenshots-product-tours-for-conversion"
+        }
+      ]
+    },
+    {
+      "id": "G-25",
+      "category": "layout",
+      "title": "F型・Z型の視線とスキャンしやすさ",
+      "rule": "テキストの多い領域はF型、要素の少ないFVはZ型を前提に配置し、見出し・段落・箇条書きの冒頭に情報を担う語を置く。",
+      "specifics": [
+        "NN/g（2006年に232名でアイトラッキング、11年後に再確認、PCとSP）: 注視は上部と左側に集中",
+        "F型は「強い手がかりがないときのデフォルト」で、デザインで防ぐべきもの",
+        "実装: 左揃えの見出し、太字のキーワード、箇条書き、数字の強調",
+        "機能紹介の交互配置（画像左・文字右 → 逆）は3〜4ブロックまで（経験則）"
+      ],
+      "why": "BtoBの読み手は流し読みで自分に関係する箇所だけを探す。",
+      "evidence": "data",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "長文の機能・事例セクションのスキャン性設計に使う。",
+      "caution": "Z型についてはF型ほど強い実証データは見つからなかった（定説扱い）。",
+      "sources": [
+        {
+          "label": "NN/g F型パターン",
+          "url": "https://www.nngroup.com/articles/F-shaped-pattern-reading-web-content/"
+        },
+        {
+          "label": "NN/g テキストのスキャンパターン",
+          "url": "https://nngroup.com/articles/text-scanning-patterns-eyetracking/"
+        }
+      ]
+    },
+    {
+      "id": "G-26",
+      "category": "layout",
+      "title": "追従ヘッダーCTAとアンカーナビ",
+      "rule": "PCではヘッダーを追従させCTA（資料DL）を常時表示し、長いLPにはLP内アンカーナビを付ける。",
+      "specifics": [
+        "ヘッダー高さ56〜72px（追従時は縮めてもよい）（経験則）",
+        "要素: ロゴ＋アンカーナビ（機能・事例・料金・FAQ）＋副CTA（アウトライン）＋主CTA（塗り）",
+        "ホバー: ボタンは色の濃淡と影の変化（150〜200ms）。カード全体をクリック可能にし、ホバーでわずかに浮かせる",
+        "ホバーでしか見えない情報は作らない（タッチ端末にホバーはない）",
+        "ヒートマップ（Microsoft Clarityなど）でCTAクリック率とスクロール到達率を確認。CTAクリックが全体の2%未満だった事例もある【要原典確認】",
+        "追従ヘッダーの効果を検証したA/Bデータは見つからなかった"
+      ],
+      "why": "BtoBの読み手は料金・事例など必要な箇所へ飛ぶため探す手間が減り、追従CTAは読み終わった場所からすぐCVできる。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "PCヘッダーコンポーネントの標準仕様にする。",
+      "caution": "広告LPに外部リンクの多いグローバルナビを置くと離脱が増えるため、LP内アンカーに限る。フォームページではナビを外す。",
+      "sources": [
+        {
+          "label": "kwm LPヘッダー",
+          "url": "https://www.kwm.co.jp/blog/lp-header"
+        },
+        {
+          "label": "stock-sun ヒートマップ",
+          "url": "https://stock-sun.com/column/lp-heatmap/"
+        }
+      ]
+    },
+    {
+      "id": "G-27",
+      "category": "measure",
+      "title": "評価指標はCVRでなく商談化率・受注",
+      "rule": "BtoB LPは商談化率から逆算して評価する。CVRだけを最適化すると商談につながらないリードが増える。",
+      "specifics": [
+        "BtoB LPの平均CVRは2〜5%程度、最適化されたもので10%超（start-link。出典不明確、参考値）【要原典確認】",
+        "BtoBサイトのCVR目標は1%以上（NTTドコモビジネス）",
+        "ホワイトペーパー経由の商談化率は約7割の企業で5%未満（2026年調査）【要原典確認】",
+        "IDEATECH調査: DLした資料に「がっかり」した人が9割弱（タイトルと中身の乖離）【要原典確認】",
+        "ferret One配布の調査: 月間DL 501件以上の企業は年10本以上・1本30万円以上の制作をしている傾向【要原典確認】"
+      ],
+      "why": "BtoBは受注単価が大きく、CV数より質のほうが売上に直結する。",
+      "evidence": "consensus",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "LPのKPIを商談化率・受注で設定し、CV数は中間指標にとどめる。",
+      "caution": "ホワイトペーパーLPでは「タイトル詐欺」を避け、目次や中身のサンプル（数ページ）を見せると期待とのずれが減る（推論）。",
+      "sources": [
+        {
+          "label": "一創 BtoB LP制作",
+          "url": "https://www.issoh.co.jp/column/details/16288/"
+        },
+        {
+          "label": "PR TIMES（ホワイトペーパー実態調査2026）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000166.000149156.html"
+        },
+        {
+          "label": "Web担当者Forum（IDEATECH調査）",
+          "url": "https://webtan.impress.co.jp/n/2026/02/17/52160"
+        },
+        {
+          "label": "ferret One BtoBマーケティング調査データ2025",
+          "url": "https://ferret-one.com/__/download/68087bfd4135b726ff4edcad/BtoBマーケティング%20調査データ2025%20ホワイトペーパー編.pdf"
+        },
+        {
+          "label": "NTTドコモビジネス BizOn",
+          "url": "https://www.ntt.com/bizon/d/00649.html"
+        }
+      ]
+    },
+    {
+      "id": "G-28",
+      "category": "strategy",
+      "title": "事業成果から逆算し、資料とフォームを型で作る（才流）",
+      "rule": "BtoBサイト・LPは商談・受注から逆算し、フォームと資料（営業資料・お役立ち資料）を型に沿って作る。",
+      "specifics": [
+        "才流 Speaker Deck「BtoBサイトのフォームページ作成・改善のポイント」: 確認画面を作らない、フォームページでヘッダー・フッターのリンクを外す等のEFOチェック項目【要原典確認】",
+        "「営業資料のチェックリスト」「お役立ち資料の作成テンプレート」など資料の型を公開。LPと資料DLの連動が前提",
+        "e-BOOK『BtoBサイト改善ガイドブック2024』（NTTドコモビジネス記事の執筆者紹介で言及）"
+      ],
+      "why": "型があれば制作の属人性を減らし、成果を再現できる。",
+      "evidence": "heuristic",
+      "verify": true,
+      "btob": "core",
+      "btob_note": "LPと配布資料をセットで型化する方針として使う。",
+      "caution": "「才流のBtoB LP勝ちパターン」の全体像（セクションやコピーの型）は今回検証できていない。一次資料（sairu.co.jp/method）の確認が必要。",
+      "sources": [
+        {
+          "label": "才流 Speaker Deck（フォームページ作成・改善のポイント）",
+          "url": "https://speakerdeck.com/sairu_inc/btobsaitonohuomupezizuo-cheng-gai-shan-nopointo"
+        },
+        {
+          "label": "才流 Speaker Deck（営業資料チェックリスト）",
+          "url": "https://speakerdeck.com/sairu_inc/document-sales-material-checklist"
+        },
+        {
+          "label": "才流 Speaker Deck（お役立ち資料テンプレート）",
+          "url": "https://speakerdeck.com/sairu_inc/oyi-li-tizi-liao-falsezuo-cheng-tenhureto-zong-xing"
+        },
+        {
+          "label": "NTTドコモビジネス BizOn",
+          "url": "https://www.ntt.com/bizon/d/00649.html"
+        }
+      ]
+    },
+    {
+      "id": "G-29",
+      "category": "measure",
+      "title": "個社LPは「観察に基づく」と明記",
+      "rule": "SmartHR・freee・kintone・ベルフェイス・ストックマークのLP改善の定量事例は見つからなかった。参考デザインとして目視分析はできるが、「○○社の勝ちパターン」と書く場合は観察に基づくものと明記する。",
+      "specifics": [
+        "上記各社のCVRやA/B結果は公開されていない（今回の検索範囲）",
+        "Sansanは KARTE を Sansan事業で小さく検証し、成果確認後に Bill One・Contract One に横展開した進め方の事例のみ（MarkeZine）",
+        "目視分析の観点: FVの2カラム、導入社数、ロゴ帯、セキュリティのページなど"
+      ],
+      "why": "成果データのない事例を「勝ちパターン」と断定すると根拠の強さを誤って伝える。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "デザインシステムの参考事例欄では、データあり／観察のみを区別して表記する。",
+      "sources": [
+        {
+          "label": "MarkeZine（Sansan KARTE）",
+          "url": "https://markezine.jp/article/detail/46934"
+        }
+      ]
+    },
+    {
+      "id": "G-30",
+      "category": "psychology",
+      "title": "煽り・偽の限定性は使わない",
+      "rule": "BtoBの判断は論理・ROI・リスクに寄るため、偽の緊急性や煽り文句は信頼を損ないやすい。使うのは「理由のある期限」だけにする。",
+      "specifics": [
+        "BtoBはシンプルなデザイン、BtoCはターゲット層に合わせた装飾という対比が一般的（stock-sun）",
+        "Gartner: 73%が的外れな売り手を避ける【海外データ・要原典確認】",
+        "正当な緊急性: キャンペーンの締め切り、ウェビナー開催日、補助金・助成金（IT導入補助金など）の申請期限、価格改定の告知",
+        "BtoBで限定訴求が逆効果になることを示すA/Bデータは見つからなかった"
+      ],
+      "why": "稟議では「なぜ今か」を論理で説明する必要があり、煽り文句は社内資料に転記できない。",
+      "evidence": "heuristic",
+      "verify": true,
+      "btob": "avoid",
+      "btob_note": "BtoCの「残りわずか・今だけ」は原則不可。客観的な期限（法改正対応、補助金、開催日）のみ使う。",
+      "caution": "根拠は経験則・俗説レベルで、A/B検証はない。",
+      "sources": [
+        {
+          "label": "stock-sun BtoB LP",
+          "url": "https://stock-sun.com/column/btob-company-lp/"
+        },
+        {
+          "label": "一創 BtoB LP制作",
+          "url": "https://www.issoh.co.jp/column/details/16288/"
+        }
+      ]
+    },
+    {
+      "id": "G-31",
+      "category": "color",
+      "title": "落ち着いた配色と強調はアクセント1色",
+      "rule": "派手な装飾・手書き風・赤黄の強調は避け、信頼感重視の落ち着いた配色にする。強調はアクセント色1色＋数字の大きさで行う。",
+      "specifics": [
+        "BtoBはシンプルなデザイン、BtoCはターゲット層に合わせた装飾という対比が一般的（stock-sun）",
+        "主CTAの塗りボタンにブランドのアクセント色を使う",
+        "強調はアクセント色1色＋数字の大きさで（転用マトリクス、経験則）"
+      ],
+      "why": "BtoBの判断は論理・ROI・リスクに寄り、過剰な装飾は信頼を損なう方向に働きやすい。",
+      "evidence": "heuristic",
+      "verify": false,
+      "btob": "core",
+      "btob_note": "カラートークンはアクセント1色を基本に設計し、BtoC的な多色強調は使わない。",
+      "caution": "派手な装飾が逆効果になることを示すデータは見つかっていない（経験則）。",
+      "sources": [
+        {
+          "label": "stock-sun BtoB LP",
+          "url": "https://stock-sun.com/column/btob-company-lp/"
+        }
+      ]
+    }
+  ],
+  "debates": [
+    {
+      "topic": "LPの長さ: 縦長で網羅か、FVで完結か",
+      "positions": [
+        "制作会社のテンプレートは10セクション以上の網羅型が主流（start-link、一創ほか）",
+        "長さとCVRの相関はほぼない（-0.23）、FV完結で1.64倍（WACUL、B2B LP 30件）"
+      ],
+      "takeaway": "両立できる。FVでCVできる状態を作り、下部は決裁者向けの参照用として置く。WACULの母数は小さく決定的な証拠ではない。"
+    },
+    {
+      "topic": "フォームの項目数: 量か質か",
+      "positions": [
+        "5項目程度に絞る（国内コラム、WACUL）",
+        "役職・規模を取らないと営業が回らない（現場の実務）"
+      ],
+      "takeaway": "送信後アンケート（約6割が回答）、データ補完、オファーごとの段階設計で緩和する。電話番号必須は架電前提の組織かどうかで決まり、統一した正解はない。"
+    },
+    {
+      "topic": "フリーメールを弾くか",
+      "positions": [
+        "弾けば商談の効率が上がる",
+        "弾くと取りこぼしが出る（国内で影響を測ったデータはない）"
+      ],
+      "takeaway": "ホワイトペーパーは許可してフラグ付け、デモ・見積もりでは会社ドメインを要求する段階運用。ターゲットがSMBや士業なら弾かない。"
+    },
+    {
+      "topic": "料金を公開するか",
+      "positions": [
+        "公開は予算不一致の商談を減らす",
+        "非公開は大型案件の柔軟性と値引き余地を守る（海外ではエンタープライズの約8割が非公開、古いデータ）"
+      ],
+      "takeaway": "国内データはない。下限表示か料金表DLのハイブリッドにする。"
+    },
+    {
+      "topic": "ホワイトペーパーを量産するか",
+      "positions": [
+        "DLは増える（約63%の企業でDL数増加、2026年調査）",
+        "WP経由の商談化率5%未満が約7割、DL後の電話は逆効果との指摘（IDEATECH）"
+      ],
+      "takeaway": "評価をDL数から商談化率に変え、本CV（デモ予約）への即時導線（カレンダー）を併設する。"
+    },
+    {
+      "topic": "SPの重要度",
+      "positions": [
+        "BtoBはPC中心（企業の82%がPCに注力）",
+        "検討段階ではSP閲覧が約5割（ITコミュニケーションズ、2018年）"
+      ],
+      "takeaway": "「PC 7割」という定番の数字は一次出典なし。PCでデザインし、SPは必須の品質基準として扱い、流入チャネル別の実測で判断する。"
+    },
+    {
+      "topic": "無料トライアルかデモか",
+      "positions": [
+        "トライアルはCTRが高く、デモはCVRが高い。CTA数はデモ型約40%、トライアル型約12%（Navattic、Martech.org）",
+        "導入負荷が高い商材にトライアルは不向き（TorchUp）"
+      ],
+      "takeaway": "初期設定やデータ連携の負荷で選ぶ。併記する場合は主と副を明確に分ける。"
+    },
+    {
+      "topic": "カレンダー即時予約の効果",
+      "positions": [
+        "商談化率97.8%、最大33%向上など（immedioのベンダープレスリリース）",
+        "独立した検証はない"
+      ],
+      "takeaway": "効果の数値はベンダー発表として扱い、条件分岐で出し分けたうえで自社で商談化率を計測して判断する。"
+    }
+  ],
+  "transfer": [
+    {
+      "technique": "FVで完結させる（ベネフィット＋CTA）",
+      "verdict": "core",
+      "how": "そのまま転用（WACULの1.64倍、データあり）。サービスのカテゴリ名と「誰向けか」を足す。"
+    },
+    {
+      "technique": "社会的証明（利用者数・ロゴ・レビュー）",
+      "verdict": "core",
+      "how": "強化して転用。個人の口コミではなく企業ロゴ・導入社数・業種別事例・定量効果で示す。"
+    },
+    {
+      "technique": "権威（受賞・メディア掲載・No.1）",
+      "verdict": "adapt",
+      "how": "ITreview Grid Award、BOXILなどの第三者評価や認証に置き換える。No.1表記は注記が必須。"
+    },
+    {
+      "technique": "FAQ",
+      "verdict": "core",
+      "how": "稟議の想定問答として転用。セキュリティ・契約・連携を厚くする。"
+    },
+    {
+      "technique": "EFO（項目削減・確認画面なし・ナビ除去）",
+      "verdict": "core",
+      "how": "会社名・部署は追加するが最小主義は同じ。任意項目は送信後へ回す（データあり）。"
+    },
+    {
+      "technique": "CTAの反復配置・追従CTA",
+      "verdict": "adapt",
+      "how": "PCヘッダーに追従させる。文言は「資料DL（無料）」など低圧に（経験則）。"
+    },
+    {
+      "technique": "限定性・希少性（残りわずか・今だけ）",
+      "verdict": "avoid",
+      "how": "原則不可。理由のある期限（補助金・開催日・価格改定）のみ可（経験則）。"
+    },
+    {
+      "technique": "煽り・恐怖訴求（「損してます」）",
+      "verdict": "adapt",
+      "how": "慎重に。課題提起は業務の課題を事実ベースで。法改正対応（インボイス・電帳法）のような客観的な期限は有効（経験則）。"
+    },
+    {
+      "technique": "派手な装飾・手書き風・赤黄の強調",
+      "verdict": "avoid",
+      "how": "逆効果になりやすい。信頼感重視の落ち着いた配色にし、強調はアクセント色1色＋数字の大きさで（経験則）。"
+    },
+    {
+      "technique": "体験談（顧客の声・顔写真）",
+      "verdict": "adapt",
+      "how": "個人の感想ではなく、役職・企業名・定量成果つきの事例にする。"
+    },
+    {
+      "technique": "価格の訴求（割引・初回無料）",
+      "verdict": "adapt",
+      "how": "無料トライアルや初期費用無料は有効。値引き訴求は安さだけで比較されるリスク（経験則）。"
+    },
+    {
+      "technique": "即時購入・カート",
+      "verdict": "avoid",
+      "how": "使わず「資料DL／デモ予約／トライアル」の多段CVに置き換える。"
+    },
+    {
+      "technique": "縦長ストーリーLP（漫画・物語）",
+      "verdict": "adapt",
+      "how": "長さとCVRに相関なし（WACUL）。ストーリーは「事例」の形で語る。"
+    },
+    {
+      "technique": "退出時ポップアップ",
+      "verdict": "adapt",
+      "how": "「資料だけでも」のマイクロCVなら可。過剰な表示は品位を損なう（経験則）。"
+    },
+    {
+      "technique": "チャットボット",
+      "verdict": "adapt",
+      "how": "導入相談・料金質問の窓口として使う。営業時間外の対応を明示する（経験則）。"
+    },
+    {
+      "technique": "SPファーストの1カラム",
+      "verdict": "adapt",
+      "how": "PCファースト＋レスポンシブに置き換える。SPでも最低限CVできること（SP閲覧5割のデータあり）。"
+    }
+  ]
+}
