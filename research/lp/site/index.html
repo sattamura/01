@@ -270,7 +270,7 @@ td.why { color: var(--muted); font-size: 13px; }
 .obs h4 { font-size: 15px; margin-bottom: 10px; }
 .obs .wide { grid-column: 1 / -1; }
 .bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.bars li { display: grid; grid-template-columns: minmax(0, 9em) minmax(0, 1fr) 4.5em; gap: 10px; align-items: center; font-size: 13px; }
+.bars li { display: grid; grid-template-columns: minmax(0, 13em) minmax(0, 1fr) 4.5em; gap: 10px; align-items: center; font-size: 13px; }
 .bl-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .bl-track { height: 10px; background: var(--paper); border-radius: 5px; overflow: hidden; }
 .bl-fill { display: block; height: 100%; background: var(--accent); border-radius: 5px; }
@@ -317,6 +317,7 @@ td.why { color: var(--muted); font-size: 13px; }
     <li><a href="#structure">標準構成</a></li>
     <li><a href="#tokens">PCデザイン基準値</a></li>
     <li><a href="#cv">CVとフォーム設計</a></li>
+    <li><a href="#midcta">中間CTAの位置</a></li>
     <li><a href="#transfer">BtoCから持ち込むもの</a></li>
     <li><a href="#rules">全ルール一覧</a></li>
     <li><a href="#debates">割れている論点</a></li>
@@ -331,9 +332,10 @@ td.why { color: var(--muted); font-size: 13px; }
   <h1>BtoB LP設計ルールブック</h1>
   <p class="lead">国内LPのセオリーを7つの観点（構成、FV・CTA、ビジュアル、信頼・法規制、EFO・計測、業種別、BtoB・PC）で並行調査し、企業向け・PCメインのLPで使える設計ルールに整理しました。BtoCのLPで磨かれた手法も、BtoBでの使い方に読み替えて収録しています。各ルールには根拠の強さを付けています。</p>
   <div class="stats">
-    <div class="stat"><b id="stat-total">166</b><span>設計ルール</span></div>
+    <div class="stat"><b id="stat-total">171</b><span>設計ルール</span></div>
     <div class="stat"><b id="stat-core">107</b><span>BtoBの核になるルール</span></div>
     <div class="stat"><b id="stat-sources">515</b><span>参照した出典URL</span></div>
+    <div class="stat"><b id="stat-checked">0</b><span>原典・実地で確認済みのルール</span></div>
     <div class="stat"><b id="stat-verify">81</b><span>要原典確認の数値を含むルール</span></div>
   </div>
   <div class="evbar">
@@ -452,6 +454,29 @@ td.why { color: var(--muted); font-size: 13px; }
   </table>
   </div>
   <p class="note">どの段階でも共通: 確認画面は作らない。フォームのページではヘッダーとフッターのリンクを外す。最初の項目は迷わず答えられるもの（会社名かメール）にする。必須でない項目は送信後のアンケートで聞く。デモ予約は、送信した直後にその場でカレンダーから日程を確定させる。</p>
+</section>
+
+<section class="block" id="midcta">
+  <h2>中間CTAはどこに置くか（17社の観察）</h2>
+  <p class="intro">国内のBtoB SaaS 17社のトップページを1366×768で開き、見出しとCTAの位置を上から順に記録しました（2026年12月2日）。中間CTAの多くは、課題提起の直後ではなく、読み手の理解が1段進んだ直後に置かれていました。<span class="ref"><a href="#r-K-01">K-01</a> <a href="#r-K-02">K-02</a> <a href="#r-K-05">K-05</a></span></p>
+  <div class="obs">
+    <div class="wide">
+      <h4>中間CTAの直前にあるセクション（<span id="obs-n">17</span>社中の社数）</h4>
+      <ul class="bars" id="obs-mid"></ul>
+      <p class="note">1社の中で同じ位置に複数あっても1回と数えています。FVとページ末尾の最終CTAは含みません。</p>
+    </div>
+    <div>
+      <h4>FV・ヘッダー・本文で使われるCTAの種類</h4>
+      <ul class="bars" id="obs-labels"></ul>
+    </div>
+    <div>
+      <h4>セクションの出現率</h4>
+      <ul class="bars" id="obs-presence"></ul>
+    </div>
+  </div>
+  <div class="kd" style="margin-bottom:24px"><div><h4>読み方</h4><p class="sides">BtoCの通販LPで定番の「悩みに共感させた直後にCTA」は、ジョブカンの1社だけでした。多かったのは、サービス概要・機能・選ばれる理由・料金の直後（各5社）です。中間CTAは「見出し1行＋主副2つのボタン」の帯にし、FVと同じ組み合わせを繰り返すのが定型でした。</p></div><div class="call"><span class="label">設計への落とし込み</span>中間CTAは「解決策の直後」「機能の直後」「選ばれる理由か事例の直後」から1〜2か所を選び、料金セクションの中にも置きます。主副はセルフサーブなら「資料DL＋無料トライアル」、営業を介すなら「資料DL＋相談・見積」です。</div></div>
+  <details class="debate"><summary><strong>会社ごとのセクション順とCTAの位置を見る</strong></summary><div id="obs-sites" style="padding:8px 0 16px"></div></details>
+  <p class="note">観察したのは企業のトップページで、広告用のLPとは構成が違うことがあります。CTAの効果（CVR）を測ったものではなく、多くの会社がどうしているかの記録です。KARTEとSalesforceは描画内容を取得できず、楽楽精算は接続できなかったため除いています。</p>
 </section>
 
 <section class="block" id="transfer">

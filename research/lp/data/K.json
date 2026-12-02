@@ -1,0 +1,1322 @@
+{
+ "source_file": "K_btob_observation.md",
+ "rules": [
+  {
+   "id": "K-01",
+   "category": "cta",
+   "title": "中間CTAは「理解した直後」に置く",
+   "rule": "中間CTAは、読み手が「何のサービスか分かった」「機能を見た」「選ぶ理由が分かった」直後に置かれることが多い。課題提起の直後に置く例は少ない。",
+   "specifics": [
+    "17社の中間CTAの直前セクション: 解決策・サービス概要 5社、機能・特徴 5社、選ばれる理由 5社、料金 5社、導入事例 3社、FV直下の独立CTA帯 3社、FAQ 2社、課題提起 1社、実績・メディア掲載 1社",
+    "1社あたりの中間CTAブロックは中央値1〜2（最多はSansan 4、Chatwork・クラウドサイン・Backlog 3）",
+    "BtoCの通販LPで定番の「悩み共感 → CTA」型（課題提起の直後）はジョブカンの1社だけ"
+   ],
+   "why": "疑問が1つ解消して関心が高まったところで、次の行動を差し出すと摩擦が小さい。BtoBでは課題を共有しただけでは資料請求の動機が弱い。",
+   "evidence": "data",
+   "verify": false,
+   "btob": "core",
+   "btob_note": "最低限、解決策の直後・機能の直後・選ばれる理由の直後のいずれか1〜2か所と、料金セクションの中に置く。",
+   "caution": "観察対象は企業のトップページで、広告用のLPとは構成が異なる場合がある。CTAの効果を測ったデータではない。",
+   "sources": [
+    {
+     "label": "SmartHR",
+     "url": "https://smarthr.jp/"
+    },
+    {
+     "label": "freee会計",
+     "url": "https://www.freee.co.jp/"
+    },
+    {
+     "label": "kintone",
+     "url": "https://kintone.cybozu.co.jp/"
+    },
+    {
+     "label": "Sansan",
+     "url": "https://jp.sansan.com/"
+    },
+    {
+     "label": "マネーフォワード クラウド",
+     "url": "https://biz.moneyforward.com/"
+    },
+    {
+     "label": "bellFace",
+     "url": "https://bell-face.com/"
+    },
+    {
+     "label": "Chatwork",
+     "url": "https://go.chatwork.com/ja/"
+    },
+    {
+     "label": "カオナビ",
+     "url": "https://www.kaonavi.jp/"
+    },
+    {
+     "label": "ジョブカン勤怠管理",
+     "url": "https://jobcan.ne.jp/"
+    },
+    {
+     "label": "クラウドサイン",
+     "url": "https://www.cloudsign.jp/"
+    },
+    {
+     "label": "Backlog",
+     "url": "https://backlog.com/ja/"
+    },
+    {
+     "label": "SATORI",
+     "url": "https://satori.marketing/"
+    },
+    {
+     "label": "HRMOS",
+     "url": "https://hrmos.co/"
+    },
+    {
+     "label": "HubSpot",
+     "url": "https://www.hubspot.jp/"
+    },
+    {
+     "label": "Tayori",
+     "url": "https://tayori.com/"
+    },
+    {
+     "label": "弥生",
+     "url": "https://www.yayoi-kk.co.jp/"
+    },
+    {
+     "label": "ferret One",
+     "url": "https://www.ferret-one.com/"
+    }
+   ],
+   "check": {
+    "status": "confirmed",
+    "note": "2026-12-02に各社トップページを実際に描画して観察・集計した（n=17）。",
+    "url": "https://smarthr.jp/",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": "K-02",
+   "category": "cta",
+   "title": "FVとヘッダーのCTAは「資料DL＋無料トライアル」",
+   "rule": "FV・ヘッダーのCTAは「資料ダウンロード」と「無料トライアル（無料で始める）」の組み合わせが最多。資料DLは17社中15社がFVかヘッダーに置いている。",
+   "specifics": [
+    "資料DL＋無料トライアル系: SmartHR、freee、マネーフォワード、Chatwork、ジョブカン、Backlog、Tayori、弥生（8社）",
+    "資料DL＋問い合わせ・見積・相談: Sansan、bellFace、クラウドサイン、SATORI（4社）",
+    "その他: HubSpot（デモ＋無料）、kintone（体験＋セミナー）、HRMOS（資料＋価格表）",
+    "ヘッダーのCTA数: 2つが10社、1つが4社、3つが1社（SmartHR）"
+   ],
+   "why": "検討の温度が違う2層（まだ情報収集中の人＝資料、すぐ触りたい人＝トライアル）を同時に受け止めている。",
+   "evidence": "data",
+   "verify": false,
+   "btob": "core",
+   "btob_note": "セルフサーブで試せる製品なら「資料DL＋無料トライアル」、営業を介する製品なら「資料DL＋相談・見積」を主副にする。",
+   "caution": "",
+   "sources": [
+    {
+     "label": "SmartHR",
+     "url": "https://smarthr.jp/"
+    },
+    {
+     "label": "freee会計",
+     "url": "https://www.freee.co.jp/"
+    },
+    {
+     "label": "kintone",
+     "url": "https://kintone.cybozu.co.jp/"
+    },
+    {
+     "label": "Sansan",
+     "url": "https://jp.sansan.com/"
+    },
+    {
+     "label": "マネーフォワード クラウド",
+     "url": "https://biz.moneyforward.com/"
+    },
+    {
+     "label": "bellFace",
+     "url": "https://bell-face.com/"
+    },
+    {
+     "label": "Chatwork",
+     "url": "https://go.chatwork.com/ja/"
+    },
+    {
+     "label": "カオナビ",
+     "url": "https://www.kaonavi.jp/"
+    },
+    {
+     "label": "ジョブカン勤怠管理",
+     "url": "https://jobcan.ne.jp/"
+    },
+    {
+     "label": "クラウドサイン",
+     "url": "https://www.cloudsign.jp/"
+    },
+    {
+     "label": "Backlog",
+     "url": "https://backlog.com/ja/"
+    },
+    {
+     "label": "SATORI",
+     "url": "https://satori.marketing/"
+    },
+    {
+     "label": "HRMOS",
+     "url": "https://hrmos.co/"
+    },
+    {
+     "label": "HubSpot",
+     "url": "https://www.hubspot.jp/"
+    },
+    {
+     "label": "Tayori",
+     "url": "https://tayori.com/"
+    },
+    {
+     "label": "弥生",
+     "url": "https://www.yayoi-kk.co.jp/"
+    },
+    {
+     "label": "ferret One",
+     "url": "https://www.ferret-one.com/"
+    }
+   ],
+   "check": {
+    "status": "confirmed",
+    "note": "2026-12-02に各社トップページを実際に描画して観察・集計した（n=17）。",
+    "url": "https://smarthr.jp/",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": "K-03",
+   "category": "structure",
+   "title": "最終CTAブロックと事例はほぼ全社にある",
+   "rule": "セクションの出現率は、最終CTAブロック15社、導入事例14社、お役立ち資料・セミナー12社、実績数字・ロゴ帯10社、料金9社。",
+   "specifics": [
+    "選ばれる理由・サポート体制・FAQは各7社、課題提起5社",
+    "独立したセキュリティのセクションは2社（SmartHR、kintone）、導入の流れは1社（ジョブカン）だけ。トップページでは専用ページに逃がしていると考えられる",
+    "お役立ち資料・セミナーの一覧（マイクロCVの受け皿）を本文中に持つ会社が12社と多い"
+   ],
+   "why": "事例と最終CTAは、どの検討段階の読者にも効く要素として残されている。",
+   "evidence": "data",
+   "verify": false,
+   "btob": "core",
+   "btob_note": "広告用LPではセキュリティ・導入の流れを1ブロックに凝縮して入れる（トップページで省略されがちな分、LPでは不足しやすい）。",
+   "caution": "",
+   "sources": [
+    {
+     "label": "SmartHR",
+     "url": "https://smarthr.jp/"
+    },
+    {
+     "label": "freee会計",
+     "url": "https://www.freee.co.jp/"
+    },
+    {
+     "label": "kintone",
+     "url": "https://kintone.cybozu.co.jp/"
+    },
+    {
+     "label": "Sansan",
+     "url": "https://jp.sansan.com/"
+    },
+    {
+     "label": "マネーフォワード クラウド",
+     "url": "https://biz.moneyforward.com/"
+    },
+    {
+     "label": "bellFace",
+     "url": "https://bell-face.com/"
+    },
+    {
+     "label": "Chatwork",
+     "url": "https://go.chatwork.com/ja/"
+    },
+    {
+     "label": "カオナビ",
+     "url": "https://www.kaonavi.jp/"
+    },
+    {
+     "label": "ジョブカン勤怠管理",
+     "url": "https://jobcan.ne.jp/"
+    },
+    {
+     "label": "クラウドサイン",
+     "url": "https://www.cloudsign.jp/"
+    },
+    {
+     "label": "Backlog",
+     "url": "https://backlog.com/ja/"
+    },
+    {
+     "label": "SATORI",
+     "url": "https://satori.marketing/"
+    },
+    {
+     "label": "HRMOS",
+     "url": "https://hrmos.co/"
+    },
+    {
+     "label": "HubSpot",
+     "url": "https://www.hubspot.jp/"
+    },
+    {
+     "label": "Tayori",
+     "url": "https://tayori.com/"
+    },
+    {
+     "label": "弥生",
+     "url": "https://www.yayoi-kk.co.jp/"
+    },
+    {
+     "label": "ferret One",
+     "url": "https://www.ferret-one.com/"
+    }
+   ],
+   "check": {
+    "status": "confirmed",
+    "note": "2026-12-02に各社トップページを実際に描画して観察・集計した（n=17）。",
+    "url": "https://smarthr.jp/",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": "K-04",
+   "category": "microcopy",
+   "title": "CTA文言は「中身・時間・負担なし」を添える",
+   "rule": "CTAのボタンや見出しに、資料の中身、読む時間、負担がないことを書き添える例が多い。",
+   "specifics": [
+    "中身・時間: 「3分でわかるSansan」「3分でわかるカオナビ資料」「5分でわかるサービス資料」「全体像がわかる 資料ダウンロード」「プランがわかる 価格表ダウンロード」「資料3点セット」",
+    "負担なし: 「支払い情報の入力不要 まずは無料で試してみる」（Backlog）「クレカ登録不要・自動課金なしで1ヶ月使える」（マネーフォワード）「ご利用登録は1分で完了！」（ジョブカン）「資料ダウンロード（無料）」（クラウドサイン）",
+    "目的の明示: 「比較検討に使える資料をダウンロードしたい」（Sansan）「プランや料金について相談する」（クラウドサイン）「実際の画面を見られる・触れる デモ・トライアルを希望」（カオナビ）"
+   ],
+   "why": "クリックの直前にある「何がもらえるか」「どれだけ手間か」の不安に答えている。",
+   "evidence": "data",
+   "verify": false,
+   "btob": "core",
+   "btob_note": "ボタン本体は短い行動語（資料をダウンロード）にし、ボタンの上の一行に中身・時間・負担なしを書く。",
+   "caution": "",
+   "sources": [
+    {
+     "label": "SmartHR",
+     "url": "https://smarthr.jp/"
+    },
+    {
+     "label": "freee会計",
+     "url": "https://www.freee.co.jp/"
+    },
+    {
+     "label": "kintone",
+     "url": "https://kintone.cybozu.co.jp/"
+    },
+    {
+     "label": "Sansan",
+     "url": "https://jp.sansan.com/"
+    },
+    {
+     "label": "マネーフォワード クラウド",
+     "url": "https://biz.moneyforward.com/"
+    },
+    {
+     "label": "bellFace",
+     "url": "https://bell-face.com/"
+    },
+    {
+     "label": "Chatwork",
+     "url": "https://go.chatwork.com/ja/"
+    },
+    {
+     "label": "カオナビ",
+     "url": "https://www.kaonavi.jp/"
+    },
+    {
+     "label": "ジョブカン勤怠管理",
+     "url": "https://jobcan.ne.jp/"
+    },
+    {
+     "label": "クラウドサイン",
+     "url": "https://www.cloudsign.jp/"
+    },
+    {
+     "label": "Backlog",
+     "url": "https://backlog.com/ja/"
+    },
+    {
+     "label": "SATORI",
+     "url": "https://satori.marketing/"
+    },
+    {
+     "label": "HRMOS",
+     "url": "https://hrmos.co/"
+    },
+    {
+     "label": "HubSpot",
+     "url": "https://www.hubspot.jp/"
+    },
+    {
+     "label": "Tayori",
+     "url": "https://tayori.com/"
+    },
+    {
+     "label": "弥生",
+     "url": "https://www.yayoi-kk.co.jp/"
+    },
+    {
+     "label": "ferret One",
+     "url": "https://www.ferret-one.com/"
+    }
+   ],
+   "check": {
+    "status": "confirmed",
+    "note": "2026-12-02に各社トップページを実際に描画して観察・集計した（n=17）。",
+    "url": "https://smarthr.jp/",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": "K-05",
+   "category": "cta",
+   "title": "CTA帯は同じ組み合わせを繰り返す",
+   "rule": "中間CTAとして独立した帯を作り、FVと同じ主副の組み合わせを繰り返す会社が多い（ジョブカン、クラウドサイン、Backlog、Chatwork）。",
+   "specifics": [
+    "ジョブカン: 「ご利用登録は1分で完了！すぐに30日間の無料お試しが可能です。」の帯を3回、毎回「無料で試してみる／まずは資料請求」",
+    "クラウドサイン: 「機能や料金について、詳しく知りたい方はこちら」の帯を2回",
+    "Sansan・カオナビ・SmartHR・bellFaceは「◯分でわかる資料」「資料セット」を独立セクションとして本文中に置く"
+   ],
+   "why": "どこで決心しても同じ選択肢が同じ見た目で現れるので、迷わずに押せる。",
+   "evidence": "data",
+   "verify": false,
+   "btob": "core",
+   "btob_note": "中間CTA帯は見出し1行（誰向け・何が分かるか）＋主副ボタン2つの定型パーツとしてデザインシステムに入れる。",
+   "caution": "",
+   "sources": [
+    {
+     "label": "SmartHR",
+     "url": "https://smarthr.jp/"
+    },
+    {
+     "label": "freee会計",
+     "url": "https://www.freee.co.jp/"
+    },
+    {
+     "label": "kintone",
+     "url": "https://kintone.cybozu.co.jp/"
+    },
+    {
+     "label": "Sansan",
+     "url": "https://jp.sansan.com/"
+    },
+    {
+     "label": "マネーフォワード クラウド",
+     "url": "https://biz.moneyforward.com/"
+    },
+    {
+     "label": "bellFace",
+     "url": "https://bell-face.com/"
+    },
+    {
+     "label": "Chatwork",
+     "url": "https://go.chatwork.com/ja/"
+    },
+    {
+     "label": "カオナビ",
+     "url": "https://www.kaonavi.jp/"
+    },
+    {
+     "label": "ジョブカン勤怠管理",
+     "url": "https://jobcan.ne.jp/"
+    },
+    {
+     "label": "クラウドサイン",
+     "url": "https://www.cloudsign.jp/"
+    },
+    {
+     "label": "Backlog",
+     "url": "https://backlog.com/ja/"
+    },
+    {
+     "label": "SATORI",
+     "url": "https://satori.marketing/"
+    },
+    {
+     "label": "HRMOS",
+     "url": "https://hrmos.co/"
+    },
+    {
+     "label": "HubSpot",
+     "url": "https://www.hubspot.jp/"
+    },
+    {
+     "label": "Tayori",
+     "url": "https://tayori.com/"
+    },
+    {
+     "label": "弥生",
+     "url": "https://www.yayoi-kk.co.jp/"
+    },
+    {
+     "label": "ferret One",
+     "url": "https://www.ferret-one.com/"
+    }
+   ],
+   "check": {
+    "status": "confirmed",
+    "note": "2026-12-02に各社トップページを実際に描画して観察・集計した（n=17）。",
+    "url": "https://smarthr.jp/",
+    "date": "2026-12-02"
+   }
+  }
+ ],
+ "debates": [
+  {
+   "topic": "中間CTAは課題提起の後か、解決策・機能の後か",
+   "positions": [
+    "BtoCの定番: 悩みに共感させた直後にCTA（PASONA型）",
+    "観察: BtoB 17社では課題提起直後のCTAは1社のみ。解決策・機能・選ばれる理由・料金の直後が各5社"
+   ],
+   "takeaway": "BtoBでは「理解が1段進んだ直後」に置く。課題提起の直後は資料DLの動機が弱い。"
+  }
+ ],
+ "observation": {
+  "date": "2026-12-02",
+  "n_sites": 17,
+  "scope": "各社トップページ（1366×768、Playwrightで描画後のh1〜h3とCTA文言を抽出）。KARTE・Salesforceは描画内容を取得できず、楽楽精算は接続不可のため除外",
+  "sites": [
+   {
+    "name": "SmartHR",
+    "url": "https://smarthr.jp/",
+    "sections": [
+     "FV",
+     "価値・解決策",
+     "実績・ロゴ",
+     "機能",
+     "課題",
+     "事例",
+     "選ばれる理由",
+     "資料セット(CTA)",
+     "お役立ち資料",
+     "セミナー・コラム",
+     "お知らせ",
+     "サポート",
+     "セキュリティ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "資料ダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "無料トライアル",
+      "role": "secondary"
+     },
+     {
+      "after": "選ばれる理由",
+      "label": "資料ダウンロード（資料3点セット）",
+      "role": "primary"
+     },
+     {
+      "after": "セキュリティ",
+      "label": "まるわかり資料3点セット",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "AIに相談する",
+     "お役立ち資料",
+     "お問い合わせ"
+    ]
+   },
+   {
+    "name": "freee会計",
+    "url": "https://www.freee.co.jp/",
+    "sections": [
+     "FV",
+     "解決策",
+     "課題別の手段",
+     "製品一覧"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "無料で始める",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "資料をダウンロード",
+      "role": "secondary"
+     },
+     {
+      "after": "解決策",
+      "label": "無料で始める／資料ダウンロード",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "無料ではじめる"
+    ]
+   },
+   {
+    "name": "kintone",
+    "url": "https://kintone.cybozu.co.jp/",
+    "sections": [
+     "FV",
+     "AIに聞く",
+     "解決策",
+     "機能",
+     "事例",
+     "体験CTA",
+     "お役立ち資料",
+     "セキュリティ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "アプリ作成体験",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "セミナー",
+      "role": "secondary"
+     },
+     {
+      "after": "事例",
+      "label": "30日間無料お試し／アプリ作成体験",
+      "role": "primary"
+     },
+     {
+      "after": "セキュリティ",
+      "label": "導入相談・お問い合わせ／30日間無料お試し",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "さくっと体験",
+     "無料お試し"
+    ]
+   },
+   {
+    "name": "Sansan",
+    "url": "https://jp.sansan.com/",
+    "sections": [
+     "FV",
+     "導入効果",
+     "選ばれる理由",
+     "3分でわかる資料(CTA)",
+     "事例",
+     "料金",
+     "FAQ",
+     "セミナー",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "3分でわかるSansan（資料）",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "見積もりを依頼",
+      "role": "secondary"
+     },
+     {
+      "after": "FV",
+      "label": "比較検討に使える資料をダウンロード",
+      "role": "secondary"
+     },
+     {
+      "after": "選ばれる理由",
+      "label": "今すぐダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "料金",
+      "label": "見積もりを依頼",
+      "role": "secondary"
+     },
+     {
+      "after": "FAQ",
+      "label": "お問い合わせ",
+      "role": "secondary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "資料をダウンロード／見積もりを依頼／お問い合わせ",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "資料ダウンロード",
+     "お問い合わせ"
+    ]
+   },
+   {
+    "name": "マネーフォワード クラウド",
+    "url": "https://biz.moneyforward.com/",
+    "sections": [
+     "FV",
+     "FV2(課題訴求)",
+     "プラン",
+     "導入について",
+     "サービス一覧",
+     "連携",
+     "選ばれる理由",
+     "サポート",
+     "事例",
+     "お役立ち資料",
+     "セミナー"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "無料で使ってみる（クレカ登録不要）",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "5分でわかるサービス資料をダウンロード",
+      "role": "secondary"
+     }
+    ],
+    "header_cta": [
+     "無料で使ってみる"
+    ]
+   },
+   {
+    "name": "bellFace",
+    "url": "https://bell-face.com/",
+    "sections": [
+     "FV",
+     "解決策",
+     "機能",
+     "資料セット(CTA)",
+     "事例",
+     "メディア掲載",
+     "業界別資料",
+     "最終CTA(フォーム)",
+     "FAQ"
+    ],
+    "ctas": [
+     {
+      "after": "機能",
+      "label": "資料を無料ダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "資料請求フォーム",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "サービス資料をダウンロード",
+     "お問い合わせ"
+    ]
+   },
+   {
+    "name": "Chatwork",
+    "url": "https://go.chatwork.com/ja/",
+    "sections": [
+     "FV",
+     "実績",
+     "解決策",
+     "問い合わせ導線",
+     "機能",
+     "料金",
+     "選ばれる理由",
+     "事例",
+     "お役立ち資料",
+     "FAQ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "無料登録して使う",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "説明資料ダウンロード",
+      "role": "secondary"
+     },
+     {
+      "after": "解決策",
+      "label": "お問い合わせ",
+      "role": "secondary"
+     },
+     {
+      "after": "機能",
+      "label": "資料ダウンロード",
+      "role": "secondary"
+     },
+     {
+      "after": "選ばれる理由",
+      "label": "資料ダウンロード／無料登録して使う",
+      "role": "primary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "新規登録（無料）／説明資料ダウンロード",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "無料登録して使う"
+    ]
+   },
+   {
+    "name": "カオナビ",
+    "url": "https://www.kaonavi.jp/",
+    "sections": [
+     "FV",
+     "課題",
+     "解決策",
+     "実績",
+     "料金",
+     "活用シーン",
+     "事例",
+     "3分でわかる資料(CTA)",
+     "お役立ち資料",
+     "機能",
+     "サポート",
+     "コミュニティ",
+     "セミナー",
+     "最終CTA",
+     "会社概要"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "まずは資料をダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "料金",
+      "label": "見積もりしてみる",
+      "role": "secondary"
+     },
+     {
+      "after": "事例",
+      "label": "3分でわかるカオナビ資料",
+      "role": "primary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "資料をダウンロード／デモ・トライアルを希望",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "お役立ち資料",
+     "お問い合わせ"
+    ]
+   },
+   {
+    "name": "ジョブカン勤怠管理",
+    "url": "https://jobcan.ne.jp/",
+    "sections": [
+     "FV",
+     "概要",
+     "課題",
+     "CTA帯",
+     "機能",
+     "連携",
+     "料金",
+     "事例",
+     "利用者の声",
+     "実績",
+     "メディア掲載",
+     "CTA帯",
+     "導入の流れ",
+     "サポート",
+     "FAQ",
+     "CTA帯",
+     "シリーズ",
+     "お問い合わせ"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "無料で試してみる",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "まずは資料請求",
+      "role": "secondary"
+     },
+     {
+      "after": "課題",
+      "label": "無料で試してみる／まずは資料請求",
+      "role": "primary"
+     },
+     {
+      "after": "メディア掲載",
+      "label": "無料で試してみる／まずは資料請求",
+      "role": "primary"
+     },
+     {
+      "after": "FAQ",
+      "label": "無料で試してみる／まずは資料請求",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "資料請求",
+     "無料お試し"
+    ]
+   },
+   {
+    "name": "クラウドサイン",
+    "url": "https://www.cloudsign.jp/",
+    "sections": [
+     "FV",
+     "解決策",
+     "CTA帯",
+     "実績",
+     "選ばれる理由",
+     "CTA帯",
+     "料金",
+     "お役立ち資料",
+     "FAQ",
+     "お知らせ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "資料ダウンロード（無料）",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "プランや料金について相談する",
+      "role": "secondary"
+     },
+     {
+      "after": "解決策",
+      "label": "資料ダウンロード（無料）／プランや料金について相談する",
+      "role": "primary"
+     },
+     {
+      "after": "選ばれる理由",
+      "label": "資料ダウンロード（無料）／プランや料金について相談する",
+      "role": "primary"
+     },
+     {
+      "after": "料金",
+      "label": "お申し込み／お問い合わせ",
+      "role": "secondary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "資料ダウンロード／問い合わせる／見積もりを依頼する",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "資料ダウンロード（無料）"
+    ]
+   },
+   {
+    "name": "Backlog",
+    "url": "https://backlog.com/ja/",
+    "sections": [
+     "FV",
+     "実績・ロゴ",
+     "解決策",
+     "特徴",
+     "機能",
+     "事例",
+     "料金",
+     "サポート",
+     "お知らせ",
+     "最終CTA",
+     "企業情報"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "まずは無料で試してみる（支払い情報の入力不要）",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "資料をダウンロードする",
+      "role": "secondary"
+     },
+     {
+      "after": "解決策",
+      "label": "まずは無料で試してみる／資料をダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "機能",
+      "label": "まずは無料で試してみる／資料をダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "料金",
+      "label": "まずは無料で試す（プラン別）",
+      "role": "primary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "まずは無料で試してみる／資料をダウンロード",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "無料で試す",
+     "資料ダウンロード"
+    ]
+   },
+   {
+    "name": "SATORI",
+    "url": "https://satori.marketing/",
+    "sections": [
+     "FV",
+     "解決策",
+     "実績",
+     "特徴",
+     "サポート",
+     "導入支援",
+     "機能",
+     "事例",
+     "お役立ち資料",
+     "お知らせ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "「SATORI」製品資料",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "お見積・お問い合わせ",
+      "role": "secondary"
+     },
+     {
+      "after": "選ばれる理由",
+      "label": "セミナー／お問い合わせ",
+      "role": "secondary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "資料ダウンロード／セミナー申し込み／お問い合わせ",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "資料ダウンロード",
+     "お問い合わせ"
+    ]
+   },
+   {
+    "name": "HRMOS",
+    "url": "https://hrmos.co/",
+    "sections": [
+     "FV",
+     "製品ラインナップ",
+     "概要",
+     "サービス一覧",
+     "担当者別",
+     "お知らせ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "全体像がわかる 資料ダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "プランがわかる 価格表ダウンロード",
+      "role": "secondary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "ハーモスまるわかり資料",
+      "role": "primary"
+     }
+    ],
+    "header_cta": []
+   },
+   {
+    "name": "HubSpot",
+    "url": "https://www.hubspot.jp/",
+    "sections": [
+     "FV",
+     "価値",
+     "概要",
+     "解決策",
+     "AI機能",
+     "成果・事例",
+     "FAQ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "デモを申し込む",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "無料で試してみる",
+      "role": "secondary"
+     },
+     {
+      "after": "解決策",
+      "label": "デモを申し込む／無料で試してみる",
+      "role": "primary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "デモを申し込む／無料で試してみる",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "デモを申し込む",
+     "無料で試してみる"
+    ]
+   },
+   {
+    "name": "Tayori",
+    "url": "https://tayori.com/",
+    "sections": [
+     "FV",
+     "FV直下CTA",
+     "機能",
+     "料金",
+     "比較表",
+     "事例",
+     "FAQ",
+     "お役立ち資料",
+     "コラム",
+     "お知らせ",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "FV",
+      "label": "資料ダウンロード",
+      "role": "primary"
+     },
+     {
+      "after": "FV",
+      "label": "無料でスタート",
+      "role": "secondary"
+     },
+     {
+      "after": "機能",
+      "label": "資料ダウンロード／無料でスタート",
+      "role": "primary"
+     },
+     {
+      "after": "料金",
+      "label": "14日間無料で試してみる",
+      "role": "primary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "無料でスタート／資料ダウンロード",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "無料でスタート",
+     "資料ダウンロード"
+    ]
+   },
+   {
+    "name": "弥生",
+    "url": "https://www.yayoi-kk.co.jp/",
+    "sections": [
+     "FV",
+     "製品選択",
+     "製品一覧",
+     "起業支援",
+     "お悩み解決",
+     "お客様の声",
+     "事例",
+     "導入される方へ",
+     "サポート",
+     "お知らせ"
+    ],
+    "ctas": [
+     {
+      "after": "事例",
+      "label": "無料体験する",
+      "role": "primary"
+     }
+    ],
+    "header_cta": [
+     "無料で試す",
+     "資料請求"
+    ]
+   },
+   {
+    "name": "ferret One",
+    "url": "https://www.ferret-one.com/",
+    "sections": [
+     "FV",
+     "概要",
+     "課題",
+     "できること",
+     "支援内容",
+     "選ばれる理由",
+     "他ツールとの違い",
+     "製品紹介",
+     "実績",
+     "セミナー",
+     "最終CTA"
+    ],
+    "ctas": [
+     {
+      "after": "支援内容",
+      "label": "まずは相談してみる",
+      "role": "primary"
+     },
+     {
+      "after": "製品紹介",
+      "label": "まずは相談してみる",
+      "role": "primary"
+     },
+     {
+      "after": "最終CTA",
+      "label": "見積もりをする／無料デモに申し込む／まずは相談してみる",
+      "role": "primary"
+     }
+    ],
+    "header_cta": []
+   }
+  ],
+  "mid_cta_after": [
+   {
+    "section": "選ばれる理由・特徴",
+    "count": 5
+   },
+   {
+    "section": "解決策・サービス概要",
+    "count": 5
+   },
+   {
+    "section": "料金",
+    "count": 5
+   },
+   {
+    "section": "機能・特徴",
+    "count": 5
+   },
+   {
+    "section": "導入事例",
+    "count": 3
+   },
+   {
+    "section": "FV直下（独立CTA帯）",
+    "count": 3
+   },
+   {
+    "section": "FAQ",
+    "count": 2
+   },
+   {
+    "section": "課題提起",
+    "count": 1
+   },
+   {
+    "section": "実績・メディア掲載",
+    "count": 1
+   }
+  ],
+  "cta_labels": [
+   {
+    "label": "資料ダウンロード／資料請求",
+    "count": 15
+   },
+   {
+    "label": "無料で試す／無料トライアル／無料で始める",
+    "count": 10
+   },
+   {
+    "label": "お問い合わせ",
+    "count": 9
+   },
+   {
+    "label": "見積もり依頼",
+    "count": 5
+   },
+   {
+    "label": "相談する（導入相談・料金相談）",
+    "count": 4
+   },
+   {
+    "label": "デモ申込・デモ体験",
+    "count": 4
+   },
+   {
+    "label": "セミナー申込",
+    "count": 4
+   }
+  ],
+  "section_presence": [
+   {
+    "section": "導入事例・お客様の声",
+    "count": 14
+   },
+   {
+    "section": "最終CTAブロック",
+    "count": 15
+   },
+   {
+    "section": "お役立ち資料・セミナー",
+    "count": 12
+   },
+   {
+    "section": "実績数字・ロゴ帯",
+    "count": 10
+   },
+   {
+    "section": "料金・プラン",
+    "count": 9
+   },
+   {
+    "section": "選ばれる理由",
+    "count": 7
+   },
+   {
+    "section": "サポート体制",
+    "count": 7
+   },
+   {
+    "section": "FAQ",
+    "count": 7
+   },
+   {
+    "section": "課題提起",
+    "count": 5
+   },
+   {
+    "section": "セキュリティ",
+    "count": 2
+   },
+   {
+    "section": "導入の流れ",
+    "count": 1
+   }
+  ]
+ }
+}

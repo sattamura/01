@@ -361,7 +361,7 @@
   function renderObservation(o) {
     if (!o) return;
     var n = document.getElementById("obs-n"); if (n) n.textContent = o.n_sites;
-    barList("obs-mid", (o.mid_cta_after || []).slice(0, 10), "section", null, "回");
+    barList("obs-mid", (o.mid_cta_after || []).slice(0, 10), "section", null, "社");
     barList("obs-labels", (o.cta_labels || []).slice(0, 10), "label", null, "社");
     barList("obs-presence", (o.section_presence || []).slice(0, 14), "section", o.n_sites, "");
     var box = document.getElementById("obs-sites");
