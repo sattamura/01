@@ -9,7 +9,8 @@
         "von Restorff（1933）の記憶実験: 同質なリスト中で1つだけ異なる項目が想起されやすい",
         "主CTA色はリンク色・見出し装飾・アイコン・図版ハイライトにも使わない",
         "効くのは相対的な孤立。周囲のノイズが多いと効果は打ち消される。余白で孤立を作る",
-        "「CVが2倍」等の数値は出典不明の体験談で、CTAへの効果量を切り出した対照実験は見当たらない"
+        "「CVが2倍」等の数値は出典不明の体験談で、CTAへの効果量を切り出した対照実験は見当たらない",
+        "（本文確認）NN/g: すべてをコントラストすると何も目立たない"
       ],
       "why": "異物は前注意的に目に入る。同じ色が他にあると異物でなくなり探索コストが上がる。",
       "evidence": "consensus",
@@ -28,11 +29,15 @@
         {
           "label": "UX Planet",
           "url": "https://uxplanet.org/memorable-ui-elements-are-those-that-stand-out-from-the-rest-851841264c5"
+        },
+        {
+          "label": "NN/g Visual Hierarchy",
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
         }
       ],
       "check": {
         "status": "unreachable",
-        "note": "本文未取得（WebFetch不可の環境）。検索抜粋で1933年の実験・乱用注意を確認。",
+        "note": "convertize.com等は許可外で未読。許可ドメインでは、NN/g本文の「すべてをコントラストすると何も目立たない」、CXL本文の「ボタン色が周囲とどれだけコントラストするかが重要」のみ確認。1933年の実験への言及は許可ドメインで見つからず。",
         "url": "https://www.convertize.com/von-restorff-effect",
         "date": "2026-12-02"
       },
@@ -46,7 +51,9 @@
       "specifics": [
         "NN/g: 階層は明度と彩度の差から生まれ、色相自体からではない",
         "CXL: CVを動かすのは色相ではなくページ内でどれだけ際立つか（コントラスト）",
-        "EyeQuant: 色の影響はページの視覚階層への影響次第"
+        "EyeQuant: 色の影響はページの視覚階層への影響次第",
+        "（本文確認）NN/g: 明るい色は自然に目立つので重要項目に、彩度の低い色は重要度の低い項目に使う",
+        "（本文確認）CXL: 赤が緑に勝った等の事例はほぼ交絡しており、勝ったボタンは単に視認性・コントラストが高かった。色相より先にコントラスト・コピー・オファーをテストせよ"
       ],
       "why": "周辺視野やぼかした状態では色相差は弱く明暗差が残る。色覚多様性やグレースケールでも明度差は保たれる。",
       "evidence": "consensus",
@@ -65,16 +72,20 @@
         {
           "label": "EyeQuant",
           "url": "https://www.eyequant.com/blog/button-color-on-websites"
+        },
+        {
+          "label": "NN/g Visual Hierarchy",
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
-        "url": "https://www.nngroup.com/videos/visual-principle-contrast/",
+        "status": "confirmed",
+        "note": "NN/g本文で「階層を作るのは要素の色そのものではなく、文脈との明度・彩度のコントラスト」、CXL本文（https://cxl.com/blog/which-color-converts-the-best/）で「CVを動かすのはコントラスト。色相ではない」を確認。",
+        "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-03",
@@ -83,11 +94,12 @@
       "specifics": [
         "NN/g: 階層の道具は色とコントラスト・スケール・グルーピング。大きいほど注意を引く",
         "段階例: L1主CTA・主見出し（大・最高彩度/最大明度差・広い余白）／L2セクション見出し・実績数字（中・メイン色/濃色）／L3本文・注記（黒〜濃グレーで4.5:1以上）",
-        "「3段階」は本調査の整理による経験則",
-        "全部を強調すると全部が弱くなる"
+        "（本文確認）NN/g: サイズは小・中・大の3つまでにする（見出し・小見出し・本文）。3つで変化は十分、階層関係も明確に保てる",
+        "全部を強調すると全部が弱くなる",
+        "（本文確認）NN/g: 色だけで階層を伝えない。色覚多様性の人は特定の色の組み合わせを区別できない"
       ],
       "why": "複数軸が同じ方向を指すと、縮小・ぼかしでも順位が崩れない。",
-      "evidence": "heuristic",
+      "evidence": "consensus",
       "btob": "core",
       "btob_note": "PCの広い画面では余白で孤立させやすく、落ち着いたBtoBトーンのまま主CTAを立てられる。",
       "caution": "NN/gは意図どおりに読まれるかをターゲットユーザーで確認するよう勧めている。",
@@ -106,13 +118,13 @@
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "status": "confirmed",
+        "note": "NN/g本文で道具（色とコントラスト・スケール・グルーピング）と「サイズは3つまで」「すべてをコントラストすると何も目立たない」を確認。下書きで経験則としていた3段階はNN/gの推奨と一致したため evidence を heuristic→consensus に変更。",
         "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-04",
@@ -139,13 +151,13 @@
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "status": "confirmed",
+        "note": "NN/g本文（Katie Sherwin, 2015-06-07）で「低コントラスト文字は流行だが、判読できず、見つけられず、アクセシブルでない」「大手がやっているので検証済みと思い込んで広がる」を確認。",
         "url": "https://www.nngroup.com/articles/low-contrast/",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-05",
@@ -183,16 +195,20 @@
         {
           "label": "デジタル庁",
           "url": "https://www.digital.go.jp/policies/servicedesign/designsystem"
+        },
+        {
+          "label": "web.dev Learn Accessibility",
+          "url": "https://web.dev/learn/accessibility/color-contrast"
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "w3.org・web.devはWebFetch不可（ENOTFOUND）。閾値はWebAIM・MDN・Stanford・EU出版局の検索抜粋で一致を確認。",
-        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "status": "confirmed",
+        "note": "web.dev本文で4.5:1（約20/40視力相当の補償）、AAA 7:1推奨、web.dev Learn（https://web.dev/learn/accessibility/color-contrast）で大きな文字3:1＝18pt/24px以上または14pt/18.5px以上の太字、ロゴ・装飾は対象外を確認。WebAIMの丸め禁止とDADSの記述は本文未確認（w3.org・他ドメイン許可外）。",
+        "url": "https://web.dev/articles/color-and-contrast-accessibility",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-06",
@@ -217,12 +233,16 @@
         {
           "label": "デジタル庁 DADS資料",
           "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/79b783f4-5265-4044-a374-f8f6ccd6e5da/d3abed7f/20260806_meeting_How-to-use-DADS_outline_04.pdf"
+        },
+        {
+          "label": "web.dev Learn Accessibility",
+          "url": "https://web.dev/learn/accessibility/color-contrast"
         }
       ],
       "check": {
         "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
-        "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+        "note": "W3C 1.4.11は許可外で未読。web.dev Learn本文で「大きな文字と必須アイコンは3:1」までは確認したが、ボタン境界・入力枠の3:1とDADSのボーダー規定は未確認。",
+        "url": "https://web.dev/learn/accessibility/color-contrast",
         "date": "2026-12-02"
       },
       "category": "color",
@@ -236,7 +256,8 @@
         "Myndex: 本文カラムLc75以上（18px/400以上）、流暢な本文はLc90推奨、非本文Lc60、大見出しLc45。必要Lcはサイズ・ウェイトで変わる",
         "目安: Lc45≒3:1、Lc75≒7:1（作者）。二次解説ではLc60≒4.5:1とする例もあり資料で揺れる",
         "作者の主張: WCAG 2.xは黒に近い暗色で過大評価（不当合格）、白文字で過小評価（不当不合格）。オレンジ系の例でWCAG 2.97:1不合格、APCA Lc61で可読",
-        "W3CはWCAG 3草案を権威あるものとして扱わないよう注記"
+        "W3CはWCAG 3草案を権威あるものとして扱わないよう注記",
+        "（本文確認）web.dev: APCAはWCAGのAA/AAAより文脈依存で、フォントの太さ・サイズ、知覚明度差、周囲環境・用途から算出する。ChromeにAPCAの実験機能がある"
       ],
       "why": "白文字＋オレンジCTAやダーク帯上の暗色文字など、LPで頻出する組み合わせの数値と実感のズレを説明できる。",
       "evidence": "heuristic",
@@ -259,12 +280,16 @@
         {
           "label": "Dan Hollick",
           "url": "https://typefully.com/DanHollick/wcag-3-and-apca-sle13GMW2Brp"
+        },
+        {
+          "label": "web.dev",
+          "url": "https://web.dev/articles/color-and-contrast-accessibility"
         }
       ],
       "check": {
         "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
-        "url": "https://github.com/Myndex/apca-introduction",
+        "note": "Myndex（github）・w3.orgは許可外で未読のためLc値は未確認。web.dev本文ではAPCAが文字サイズ・ウェイト・明度差・文脈で計算されること、ChromeにAA/AAAをAPCAに置き換える実験機能があることのみ確認。",
+        "url": "https://web.dev/articles/color-and-contrast-accessibility",
         "date": "2026-12-02"
       },
       "category": "color",
@@ -297,7 +322,7 @@
       ],
       "check": {
         "status": "unreachable",
-        "note": "本文未取得（WebFetch不可の環境のため試行せず）。検索抜粋で主張を確認。",
+        "note": "anthonyhobday.comは許可ドメイン外のため未読。検索抜粋のみ。",
         "url": "https://anthonyhobday.com/sideprojects/visualtechniques/techniques/background/change-background-to-contrast-content",
         "date": "2026-12-02"
       },
@@ -311,7 +336,8 @@
       "specifics": [
         "NN/gの文献レビュー: 通常視力では明るい背景（ポジティブ極性）の方が一般に読みやすく、文字が小さいほど差が出る",
         "Material: ダーク面は#121212推奨（純黒ではない）。アクセント色は彩度を落とす。主色を低不透明度（例8%）で重ねてブランド色味を出す",
-        "ダーク帯の文字は4.5:1以上、暗色×暗色はAPCAでも確認"
+        "ダーク帯の文字は4.5:1以上、暗色×暗色はAPCAでも確認",
+        "（本文確認）NN/g: 長期間ライトモードで読むことは近視と関連する可能性もある（だからといって長文をダークにする根拠にはならない）"
       ],
       "why": "明るいページ中の暗い帯は明度の孤立を起こし、スクロール中でも重要ブロックと知覚される。",
       "evidence": "consensus",
@@ -333,13 +359,13 @@
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "status": "confirmed",
+        "note": "NN/g本文（2020-02-02）で「通常視力ではライトモードの方が視覚パフォーマンスが良い傾向、白内障等の一部はダークモードが有利」「ポジティブ極性の優位は文字が小さいほど線形に増す」を確認。Materialの#121212・8%重ねは本文未確認（material.io許可外）。",
         "url": "https://www.nngroup.com/articles/dark-mode/",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-10",
@@ -367,7 +393,7 @@
       ],
       "check": {
         "status": "unreachable",
-        "note": "stock-sunは403のため未取得。数字を大きく掲示する実例は検索抜粋で確認したが、サイズ比・色の使い分けの記述はない。",
+        "note": "stock-sun.comは403、redhat.comは許可外で未読。サイズ比は経験則のまま。",
         "url": "https://stock-sun.com/service/lp-consulting/",
         "date": "2026-12-02"
       },
@@ -383,7 +409,9 @@
         "英国赤十字DS: 主ボタンはページ/セクションに1つ",
         "UW Medicine: 同じ視覚領域に複数の塗りボタンを置かない",
         "Red Hat: 1構成で使う二次色は1〜2色まで",
-        "副ボタンはアウトライン・淡い塗り・グレースケールで差をつける（Balsamiq）"
+        "副ボタンはアウトライン・淡い塗り・グレースケールで差をつける（Balsamiq）",
+        "（本文確認）Baymard: ユーザーはボタンの文言を読まないことが多く、色と配置という視覚的手がかりだけで次の一手を判断する人が多い",
+        "（本文確認）NN/g: 色を使いすぎない。明度・彩度が近い色が多すぎると、何が重要かの知覚が乱れる"
       ],
       "why": "孤立効果は他に同じものがないことに依存し、強調の総量が増えると相対差が縮む。",
       "evidence": "data",
@@ -410,16 +438,20 @@
         {
           "label": "Balsamiq",
           "url": "https://balsamiq.com/blog/button-design-best-practices/"
+        },
+        {
+          "label": "NN/g Visual Hierarchy",
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "本文未取得（同セッションで他ドメインがENOTFOUNDのため試行停止）。48%と対象4要素は検索抜粋で確認。",
+        "status": "confirmed",
+        "note": "Baymard本文で「固有のスタイル・目立ち・一貫した配置・説明的マイクロコピーが主ボタンに必要で、48%のECサイトがいずれかを欠く」「完璧な色はなく、色は主ボタンを他から際立たせる重要な手がかり」を確認。各デザインシステム・Red Hatの規定は未確認。",
         "url": "https://baymard.com/blog/button-design",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-12",
@@ -430,7 +462,8 @@
         "男性ではP型約1.5%、D型約3.5%（自治体CUDガイド）",
         "P型は赤、D型は緑の感じ方に影響。赤と緑の組み合わせは避ける",
         "WCAG 1.4.1: 色だけで情報を伝えない。色だけで区別するリンクは周囲文字と3:1以上＋ホバー/フォーカスで追加手がかり",
-        "シミュレーション画像は見分けにくさの再現で、実際の見え方の完全再現ではない"
+        "シミュレーション画像は見分けにくさの再現で、実際の見え方の完全再現ではない",
+        "（本文確認）web.dev: 「緑のボタンを押して」のように色だけで指示する、グラフ・表を色だけで塗り分けるのは色覚多様性の人に伝わらない"
       ],
       "why": "明度差は色覚タイプに関係なく保たれる。男性比率の高い決裁層では該当者が一定数いる。",
       "evidence": "data",
@@ -457,12 +490,16 @@
         {
           "label": "W3C 1.4.1",
           "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+        },
+        {
+          "label": "web.dev Learn Accessibility",
+          "url": "https://web.dev/learn/accessibility/color-contrast"
         }
       ],
       "check": {
         "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
-        "url": "https://www.pref.tottori.lg.jp/secure/954753/CUD01_08.pdf",
+        "note": "色弱の割合（男性5%・P型1.5%・D型3.5%）は自治体PDF等で許可外のため未確認。web.dev Learn本文で「色だけで情報を伝えない。パターン・テキスト・アイコンを加える」「グレースケールで確認するのが早い」は確認。",
+        "url": "https://web.dev/learn/accessibility/color-contrast",
         "date": "2026-12-02"
       },
       "category": "color",
@@ -477,7 +514,9 @@
         "Creative Bloq: スクリーンショットに5〜10pxのガウスぼかし（CSS filter: blur()でも可）",
         "Polypane: 主たる焦点が明確か、関連要素がぼかしても関連して見えるか",
         "Dribbble: 色なしで設計し、コントラストだけで階層が強くなければ色を足す前に直す",
-        "filter: grayscale(1)は明度差の有無＝色覚多様性の簡易確認にもなる"
+        "filter: grayscale(1)は明度差の有無＝色覚多様性の簡易確認にもなる",
+        "（本文確認）NN/g: 20pxぼかしで、強い色のせいで1つのアイテムがページで最も目立つという意図しない階層が見つかった例",
+        "（本文確認）web.dev Learn: グレースケールで見直すと色の問題を素早く発見できる"
       ],
       "why": "ぼかしは周辺視野・流し見を近似し、色相に頼った強調を無効化する。",
       "evidence": "consensus",
@@ -500,16 +539,24 @@
         {
           "label": "Dribbble",
           "url": "https://dribbble.com/shots/3424644-Blur-Test"
+        },
+        {
+          "label": "NN/g Visual Hierarchy",
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
+        },
+        {
+          "label": "web.dev Learn Accessibility",
+          "url": "https://web.dev/learn/accessibility/color-contrast"
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "status": "confirmed",
+        "note": "NN/g動画ページの要約（squint testで注意を引く要素を特定し階層を評価、高優先コンテンツが目立つか確認）とNN/g Visual Hierarchy本文（目を細める/軽くぼかす、20pxぼかしで意図しない階層を発見した例）を確認。Creative Bloqの5〜10pxは未確認。",
         "url": "https://www.nngroup.com/videos/squint-test/",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-14",
@@ -519,7 +566,8 @@
         "Material: primary/secondaryとは別にerror役割を持ち、各色に「on」色（上に載る文字色）を対で定義",
         "エラー色はコントラストを満たし、警告・成功と区別できること（Wear Material 3）",
         "successはMaterial標準ロールではなく、多くのデザインシステムがカスタム追加",
-        "黄色の警告文字は白背景でほぼ4.5:1を満たさない"
+        "黄色の警告文字は白背景でほぼ4.5:1を満たさない",
+        "（本文確認）NN/g: 赤のような暖色の明るい色は警告・エラー用に取っておく"
       ],
       "why": "色の意味が一貫すると学習コストが下がる。CTAと同色のエラーは押すべきか避けるべきか迷わせる。",
       "evidence": "consensus",
@@ -538,16 +586,20 @@
         {
           "label": "Dubai Design System",
           "url": "https://designsystem.dubai.ae/foundations/colors"
+        },
+        {
+          "label": "NN/g Visual Hierarchy",
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
         }
       ],
       "check": {
-        "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
-        "url": "https://developer.android.com/design/ui/wear/guides/styles/color/roles-tokens",
+        "status": "confirmed",
+        "note": "NN/g本文で「赤のような暖色の明るい色は警告・エラー用に取っておく」を確認（機能色の分離の根拠）。Material/Android/Dubaiのロール定義はドメイン許可外で未確認。",
+        "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
         "date": "2026-12-02"
       },
       "category": "color",
-      "verify": true
+      "verify": false
     },
     {
       "id": "I-15",
@@ -585,7 +637,7 @@
       ],
       "check": {
         "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "note": "w3.org・sarasoueidan.com等は許可外で未読。検索抜粋のみ。",
         "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance",
         "date": "2026-12-02"
       },
@@ -623,7 +675,7 @@
       ],
       "check": {
         "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "note": "saasframe.io等は許可外で未読。検索抜粋のみ。",
         "url": "https://www.saasframe.io/landing-page-examples/devops",
         "date": "2026-12-02"
       },
@@ -666,7 +718,7 @@
       ],
       "check": {
         "status": "unreachable",
-        "note": "WebFetchが本セッションのネットワーク許可外（ENOTFOUND）で本文未読。WebSearch抜粋でのみ確認。",
+        "note": "zoho.com・hubspot.com等は許可外で未読。検索抜粋のみ。",
         "url": "https://www.zoho.com/landingpage/cta-button-tips.html",
         "date": "2026-12-02"
       },
